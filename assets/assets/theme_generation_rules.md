@@ -17,10 +17,9 @@ theme.zip
     ├── button_texture.webp
     ├── tile_texture.webp
     ├── navigation_texture.webp
-    ├── item_loading.webp
     ├── image_1.webp          # 선택
-    └── image_2.webp          # 선택
-    └── image_3.webp          # 선택
+    ├── image_2.webp          # 선택
+    ├── image_3.webp          # 선택
     └── image_4.webp          # 선택
 ```
 
@@ -50,7 +49,6 @@ ZIP을 열었을 때 `manifest.json`이 바로 보여야 한다. 테마 이름�
 | `button_texture.webp` | 288×144 | 투명 무손실 WebP | ElevatedButton 등의 표면 |
 | `tile_texture.webp` | 360×216 | 투명 무손실 WebP | ListTile과 GridItem의 표면 |
 | `navigation_texture.webp` | 360×240 | 투명 무손실 WebP | 하단 내비게이션의 표면 |
-| `item_loading.webp` | 360×540 | WebP (품질 90) | 목록 썸네일 로딩 placeholder |
 | `image_1.webp` | 432×432 | 투명 무손실 WebP | 첫 번째 대표 캐릭터·장식 이미지 (선택) |
 | `image_2.webp` | 432×432 | 투명 무손실 WebP | 두 번째 대표 캐릭터·장식 이미지 (선택) |
 | `image_3.webp` | 432×432 | 투명 무손실 WebP | 하단에 접지된 캐릭터·사물 장식 이미지 (선택) |
@@ -84,12 +82,6 @@ ZIP을 열었을 때 `manifest.json`이 바로 보여야 한다. 테마 이름�
 - 진행된 영역은 `colors.sliderFill`, 진행되지 않은 영역은
   `colors.sliderTrack`의 단색으로 표시한다.
 - 모서리와 외곽선은 앱에서 `radius.button`과 `colors.outline`로 그린다.
-
-### item_loading.webp
-
-- 책 표지 등에 사용할 수 있도록 2:3 비율로 만든다.
-- 특정 책 제목, 작가, 로고, 문자를 넣지 않는다.
-- 이미지 중앙에는 Flutter 로딩 인디케이터가 올라갈 수 있도록 여백을 둔다.
 
 ### image_1.webp, image_2.webp
 
@@ -233,7 +225,6 @@ center-slice 안쪽 영역은 가로와 세로로 늘어날 수 있다. 테두�
     "buttonTexture": "images/button_texture.webp",
     "tileTexture": "images/tile_texture.webp",
     "navigationTexture": "images/navigation_texture.webp",
-    "itemLoading": "images/item_loading.webp",
     "image1": "images/image_1.webp",
     "image2": "images/image_2.webp",
     "image3": "images/image_3.webp",
@@ -318,7 +309,7 @@ center-slice 안쪽 영역은 가로와 세로로 늘어날 수 있다. 테두�
 ## 9. 최종 검사 목록
 
 - [ ] ZIP 최상단에 `manifest.json`과 `theme.json`이 있다.
-- [ ] `images/` 안에 필수 WebP 이미지 9개가 있다.
+- [ ] `images/` 안에 규격표의 필수 WebP 이미지 6개가 있다.
 - [ ] 장식 이미지를 사용한다면 `image_1.webp`~`image_4.webp`와 assets 키가 서로 일치한다.
 - [ ] 대표 이미지 캔버스는 432×432이고 네 모서리가 완전히 투명하다.
 - [ ] 대표 이미지의 실제 alpha 영역 긴 변은 360px이며 캔버스 중앙에 있다.

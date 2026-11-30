@@ -1,350 +1,215 @@
 <ar>
-- أضفنا التشغيل والإيقاف إلى إعدادات اللمس ووحدة التحكم.
-- أضفنا خيارًا لإظهار شريط الأدوات أو إخفائه في وضع ملء الشاشة.
-- أصبحت نتائج البحث في القارئ تُحتفظ بها.
-- أصبح البحث في مكتبتي يشمل محتويات المجلدات.
-- أضفنا إمكانية الانتقال إلى موضع آخر في القراءة بالضغط مطولًا على زر التشغيل في تبويب القارئ.
-- أصلحنا أخطاء أخرى.
-
-أعدنا كتابة منطق التطبيق من الصفر. ظهرت بعض الأخطاء الجديدة خلال هذه العملية، ونضيف تباعًا بمساعدة الذكاء الاصطناعي ميزات سبق أن خططنا لها.
-
-سنراجع الأخطاء التي تبلغوننا عنها ونصلحها، وننشر تحديثًا كل يوم أو كل يومين خلال الفترة المقبلة. نعتذر عن الإزعاج الذي تسببه كثرة التحديثات.
+- أصلحنا أخطاء في القارئ.
+- أضفنا أداة لتنظيف العناصر المكررة في قسم التخزين ضمن مكتبتي.
+- أضفنا خيارًا لتحديد عرض النص وتوسيطه على الشاشات العريضة.
+- أصلحنا أخطاء في وضع تقسيم الشاشة.
+- يستخرج التطبيق العناوين من أسماء الملفات وفقًا لأنماط محددة ويعرض العناوين المشابهة من سجل القراءة.
 </ar>
 
 <de-DE>
-- Wiedergabe und Stopp zu den Touch- und Controller-Einstellungen hinzugefügt.
-- Neue Option zum Ein- oder Ausblenden der Symbolleiste im Vollbildmodus.
-- Suchergebnisse im Reader bleiben erhalten.
-- Die Suche in „Meine Bibliothek“ erfasst jetzt auch Ordnerinhalte.
-- Im Reader-Tab kann man jetzt die Wiedergabetaste gedrückt halten, um zu einer anderen Leseposition zu springen.
-- Weitere Fehler behoben.
-
-Wir haben die App-Logik von Grund auf neu geschrieben. Dabei sind einige neue Fehler aufgetreten. Mit Unterstützung von KI setzen wir nach und nach Funktionen um, die wir bisher nur geplant hatten.
-
-In nächster Zeit prüfen und beheben wir die von euch gemeldeten Fehler und veröffentlichen täglich oder alle zwei Tage ein Update. Wir entschuldigen uns für die Unannehmlichkeiten durch die häufigen Updates.
+- Fehler im Reader behoben.
+- Im Speicherbereich von „Meine Bibliothek“ können jetzt Duplikate bereinigt werden.
+- Eine neue Option begrenzt die Textbreite und zentriert den Text auf breiten Bildschirmen.
+- Fehler bei der geteilten Bildschirmansicht behoben.
+- Die App extrahiert Titel anhand von Mustern aus Dateinamen und zeigt ähnliche Titel aus dem Leseverlauf an.
 </de-DE>
 
 <en-US>
-- Added play and stop actions to touch and controller settings.
-- Added an option to show or hide the toolbar in full-screen mode.
-- Search results in the viewer are now retained.
-- Search in My Library now includes items inside folders.
-- You can now press and hold the play button in the viewer tab to jump to a different reading position.
-- Fixed other bugs.
-
-We rewrote the app’s logic from scratch. A few new bugs surfaced along the way, and with help from AI, we’re gradually adding features we’d only planned before.
-
-For a while, we’ll release updates every day or two as we review and fix the bugs you report. We’re sorry for the inconvenience caused by the frequent updates.
+- Fixed bugs in the viewer.
+- Added duplicate cleanup to the Storage section of My Library.
+- Added an option to limit text width and center text on wide screens.
+- Fixed bugs in split-screen mode.
+- The app now uses file name patterns to extract titles and show similar titles from your reading history.
 </en-US>
 
 <es-ES>
-- Se añadieron las acciones de reproducir y detener a los ajustes táctiles y del controlador.
-- Nueva opción para mostrar u ocultar la barra de herramientas en pantalla completa.
-- Ahora se conservan los resultados de búsqueda del visor.
-- La búsqueda en Mi biblioteca incluye el contenido de las carpetas.
-- Ahora puedes mantener pulsado el botón de reproducción en la pestaña del visor para saltar a otra posición de lectura.
-- Se corrigieron otros errores.
-
-Hemos reescrito desde cero la lógica de la aplicación. Durante el proceso han aparecido algunos errores nuevos y, con ayuda de la IA, estamos incorporando poco a poco funciones que hasta ahora solo habíamos planeado.
-
-Durante un tiempo publicaremos actualizaciones a diario o cada dos días, a medida que revisemos y corrijamos los errores que nos comuniquéis. Disculpad las molestias causadas por las actualizaciones frecuentes.
+- Se corrigieron errores del visor.
+- Se añadió una función para limpiar duplicados en la sección de almacenamiento de Mi biblioteca.
+- Se añadió una opción para limitar el ancho del texto y centrarlo en pantallas anchas.
+- Se corrigieron errores en el modo de pantalla dividida.
+- La aplicación extrae títulos de los nombres de archivo según ciertos patrones y muestra títulos similares del historial de lectura.
 </es-ES>
 
 <fa>
-- عملکردهای پخش و توقف به تنظیمات لمس و کنترلر اضافه شد.
-- گزینه‌ای برای نمایش یا پنهان کردن نوار ابزار در حالت تمام‌صفحه اضافه شد.
-- نتایج جست‌وجو در نمایشگر حفظ می‌شوند.
-- جست‌وجو در کتابخانه من اکنون محتوای پوشه‌ها را هم شامل می‌شود.
-- اکنون می‌توانید در زبانهٔ نمایشگر، دکمهٔ پخش را نگه دارید و به موقعیت دیگری در متن بروید.
-- خطاهای دیگری برطرف شدند.
-
-منطق برنامه را از ابتدا بازنویسی کردیم. در این فرایند چند خطای جدید پیش آمد و با کمک هوش مصنوعی، قابلیت‌هایی را که قبلاً فقط در نظر داشتیم، به‌تدریج اضافه می‌کنیم.
-
-تا مدتی، هم‌زمان با بررسی و رفع خطاهایی که گزارش می‌کنید، هر روز یا هر دو روز یک‌بار به‌روزرسانی منتشر می‌کنیم. بابت زحمتی که به‌روزرسانی‌های مکرر ایجاد می‌کنند، پوزش می‌خواهیم.
+- اشکال‌های نمایشگر برطرف شدند.
+- امکان پاک‌سازی موارد تکراری به بخش فضای ذخیره‌سازی در کتابخانهٔ من اضافه شد.
+- گزینه‌ای برای محدود کردن عرض متن و قرار دادن آن در مرکز صفحه‌های عریض اضافه شد.
+- اشکال‌های حالت تقسیم صفحه برطرف شدند.
+- برنامه با استفاده از الگوهای نام فایل، عنوان‌ها را استخراج می‌کند و عنوان‌های مشابه را از تاریخچهٔ مطالعه نشان می‌دهد.
 </fa>
 
 <fil>
-- Idinagdag ang pag-play at paghinto sa mga setting ng touch at controller.
-- May opsyon nang ipakita o itago ang toolbar sa full-screen mode.
-- Nananatili na ang mga resulta ng paghahanap sa viewer.
-- Kasama na sa paghahanap sa Aking Library ang mga item sa loob ng mga folder.
-- Puwede mo nang pindutin nang matagal ang play button sa tab ng viewer para lumipat sa ibang bahagi ng binabasa mo.
-- Inayos ang iba pang mga bug.
-
-Isinulat naming muli mula sa simula ang lohika ng app. May ilang bagong bug na lumitaw, at sa tulong ng AI, unti-unti naming idinaragdag ang mga feature na dati ay nasa plano pa lang.
-
-Sa mga susunod na araw, maglalabas kami ng update araw-araw o kada dalawang araw habang sinusuri at inaayos namin ang mga bug na iniuulat ninyo. Paumanhin sa abalang dulot ng madalas na pag-update.
+- Inayos ang mga problema sa viewer.
+- Nagdagdag ng tool para linisin ang mga duplicate sa seksyon ng Storage ng Aking Library.
+- Nagdagdag ng opsyon para limitahan ang lapad ng teksto at igitna ito sa malalapad na screen.
+- Inayos ang mga problema sa split-screen mode.
+- Gumagamit na ang app ng mga pattern sa pangalan ng file para kunin ang mga pamagat at ipakita ang mga katulad na pamagat mula sa history ng pagbabasa.
 </fil>
 
 <fr-FR>
-- Ajout des actions de lecture et d’arrêt aux réglages tactiles et de la manette.
-- Nouvelle option pour afficher ou masquer la barre d’outils en plein écran.
-- Les résultats de recherche sont désormais conservés dans la visionneuse.
-- La recherche dans Ma bibliothèque inclut le contenu des dossiers.
-- Vous pouvez désormais appuyer longuement sur le bouton de lecture dans l’onglet de la visionneuse pour accéder à un autre endroit du texte.
-- Correction d’autres bugs.
-
-Nous avons réécrit la logique de l’application de fond en comble. Quelques nouveaux bugs sont apparus au cours de ce travail. Avec l’aide de l’IA, nous ajoutons aussi progressivement des fonctionnalités que nous avions jusque-là seulement envisagées.
-
-Pendant quelque temps, nous publierons des mises à jour tous les jours ou tous les deux jours, au fur et à mesure que nous examinerons et corrigerons les bugs que vous nous signalez. Nous vous prions de nous excuser pour la gêne occasionnée par ces mises à jour fréquentes.
+- Correction de bugs dans la liseuse.
+- Ajout d’un outil de nettoyage des doublons dans la section Stockage de Ma bibliothèque.
+- Ajout d’une option pour limiter la largeur du texte et le centrer sur les écrans larges.
+- Correction de bugs en mode écran partagé.
+- L’application extrait les titres à partir de motifs dans les noms de fichiers et affiche les titres similaires de l’historique de lecture.
 </fr-FR>
 
 <hi-IN>
-- टच और कंट्रोलर सेटिंग में चलाने और रोकने की क्रियाएँ जोड़ी गईं।
-- फ़ुल स्क्रीन में टूलबार दिखाने या छिपाने का विकल्प जोड़ा गया।
-- व्यूअर में खोज के नतीजे अब बने रहते हैं।
-- मेरी लाइब्रेरी में खोज अब फ़ोल्डर के अंदर की सामग्री को भी शामिल करती है।
-- अब आप व्यूअर टैब में चलाने वाले बटन को देर तक दबाकर पढ़ने की जगह बदल सकते हैं।
-- अन्य बग ठीक किए गए।
-
-हमने ऐप की कार्यप्रणाली शुरू से फिर लिखी है। इस दौरान कुछ नए बग सामने आए। AI की मदद से हम धीरे-धीरे वे सुविधाएँ भी जोड़ रहे हैं जिनकी अब तक सिर्फ़ योजना बनाई थी।
-
-कुछ समय तक हम आपके बताए बग की जाँच करके उन्हें ठीक करेंगे और रोज़ या हर दो दिन में एक अपडेट जारी करेंगे। बार-बार अपडेट से होने वाली असुविधा के लिए हमें खेद है।
+- व्यूअर की समस्याएँ ठीक की गईं।
+- मेरी लाइब्रेरी के स्टोरेज सेक्शन में डुप्लिकेट आइटम हटाने की सुविधा जोड़ी गई।
+- चौड़ी स्क्रीन पर टेक्स्ट की चौड़ाई सीमित करने और उसे बीच में रखने का विकल्प जोड़ा गया।
+- स्प्लिट स्क्रीन मोड की समस्याएँ ठीक की गईं।
+- ऐप फ़ाइल नामों के पैटर्न से शीर्षक निकालता है और पढ़ने के इतिहास से मिलते-जुलते शीर्षक दिखाता है।
 </hi-IN>
 
 <id>
-- Tindakan putar dan hentikan ditambahkan ke pengaturan sentuh dan pengontrol.
-- Opsi untuk menampilkan atau menyembunyikan bilah alat dalam mode layar penuh ditambahkan.
-- Hasil pencarian di penampil kini dipertahankan.
-- Pencarian di Perpustakaan Saya kini mencakup isi folder.
-- Kini Anda dapat menekan lama tombol putar di tab penampil untuk berpindah ke posisi baca lain.
-- Memperbaiki bug lainnya.
-
-Kami menulis ulang logika aplikasi dari awal. Beberapa bug baru muncul selama proses ini. Dengan bantuan AI, kami juga mulai menambahkan fitur-fitur yang sebelumnya baru sebatas rencana.
-
-Untuk sementara, kami akan merilis pembaruan setiap hari atau dua hari sekali sembari memeriksa dan memperbaiki bug yang Anda laporkan. Mohon maaf atas ketidaknyamanan akibat pembaruan yang sering.
+- Memperbaiki bug pada pembaca.
+- Menambahkan fitur pembersihan duplikat di bagian Penyimpanan pada Perpustakaan Saya.
+- Menambahkan opsi untuk membatasi lebar teks dan menempatkannya di tengah layar lebar.
+- Memperbaiki bug pada mode layar terbagi.
+- Aplikasi mengekstrak judul berdasarkan pola nama file dan menampilkan judul serupa dari riwayat baca.
 </id>
 
 <it-IT>
-- Aggiunte le azioni Riproduci e Interrompi alle impostazioni touch e del controller.
-- Nuova opzione per mostrare o nascondere la barra degli strumenti a schermo intero.
-- I risultati di ricerca nel visualizzatore vengono ora conservati.
-- La ricerca in La mia libreria include ora il contenuto delle cartelle.
-- Ora puoi tenere premuto il pulsante di riproduzione nella scheda del visualizzatore per spostarti in un altro punto del testo.
-- Corretti altri bug.
-
-Abbiamo riscritto da zero la logica dell’app. Durante il lavoro sono emersi alcuni nuovi bug e, con l’aiuto dell’IA, stiamo introducendo gradualmente funzionalità che finora avevamo solo immaginato.
-
-Per un po’ pubblicheremo aggiornamenti ogni giorno o ogni due giorni, man mano che analizzeremo e correggeremo i bug che ci segnalate. Ci scusiamo per il disagio causato dalla frequenza degli aggiornamenti.
+- Risolti alcuni problemi nel lettore.
+- Aggiunta la rimozione dei duplicati nella sezione Archiviazione della Mia biblioteca.
+- Aggiunta un’opzione per limitare la larghezza del testo e centrarlo sugli schermi ampi.
+- Risolti alcuni problemi nella modalità schermo diviso.
+- L’app estrae i titoli in base a schemi nei nomi dei file e mostra i titoli simili presenti nella cronologia di lettura.
 </it-IT>
 
 <ja-JP>
-- タッチとコントローラーの設定に再生・停止の操作を追加しました。
-- 全画面表示時にツールバーの表示・非表示を選べるようにしました。
-- ビューアーの検索結果が保持されるようにしました。
-- マイライブラリでフォルダー内の項目も検索できるようにしました。
-- ビューアータブの再生ボタンを長押しして、読書位置を移動できるようになりました。
-- その他の不具合を修正しました。
-
-今回、アプリのロジックを一から書き直しました。その過程で新たな不具合が発生することもありましたが、AIの助けを借りて、これまで構想していた機能も少しずつ追加しています。
-
-しばらくの間、皆さまからご報告いただいた不具合を確認・修正しながら、毎日または一日おきにアップデートする予定です。頻繁なアップデートでご不便をおかけし、申し訳ありません。
+- ビューアーの不具合を修正しました。
+- 「マイライブラリ」のストレージに重複整理機能を追加しました。
+- 横幅の広い画面で、テキストの幅を制限して中央に表示できるようにしました。
+- 分割画面での不具合を修正しました。
+- ファイル名のパターンに基づいてタイトルを抽出し、閲覧履歴から似たタイトルを表示する機能を追加しました。
 </ja-JP>
 
 <ko-KR>
-- 터치 및 컨트롤러 설정에 재생/정지 기능을 추가했습니다.
-- 전체 화면에서 툴바를 표시하거나 숨길 수 있는 설정을 추가했습니다.
-- 뷰어에서 검색 결과가 유지되도록 수정했습니다.
-- 내 서재 검색에 폴더 안의 항목도 포함됩니다.
-- 뷰어 탭에서 재생 버튼을 길게 눌러 읽기 위치를 이동할 수 있는 기능을 추가했습니다.
-- 기타 버그를 수정했습니다.
-
-이번에 앱의 로직을 처음부터 다시 작성했습니다. 그 과정에서 이전에는 없던 버그가 생기기도 했고, AI의 도움을 받아 그동안 구상만 했던 기능도 하나씩 추가하고 있습니다.
-
-당분간 제보해 주시는 버그를 확인하고 수정하면서 매일 또는 이틀에 한 번씩 업데이트할 예정입니다. 잦은 업데이트로 불편을 드려 죄송합니다.
+- 뷰어 오류를 수정했습니다.
+- 내 서재의 저장소에 중복 정리 기능을 추가했습니다.
+- 넓은 화면에서 텍스트 너비를 제한하고 가운데에 표시하는 옵션을 추가했습니다.
+- 분할 화면에서 발생하던 오류를 수정했습니다.
+- 파일명에서 정해진 패턴에 따라 제목을 추출하고, 열람 기록에서 비슷한 제목을 찾아 보여 주는 기능을 추가했습니다.
 </ko-KR>
 
 <mn-MN>
-- Мэдрэгчтэй удирдлага болон контроллерын тохиргоонд тоглуулах, зогсоох үйлдлийг нэмлээ.
-- Бүтэн дэлгэцийн горимд хэрэгслийн мөрийг харуулах эсвэл нуух тохиргоо нэмлээ.
-- Уншигч дахь хайлтын үр дүн одоо хэвээр үлдэнэ.
-- Миний сангийн хайлтад хавтас доторх зүйлсийг хамруулдаг боллоо.
-- Уншигчийн таб дээрх тоглуулах товчийг удаан дарж, уншиж буй хэсгээсээ өөр хэсэг рүү шилжих боломжтой боллоо.
-- Бусад алдааг заслаа.
-
-Аппын ажиллах логикийг эхнээс нь дахин бичлээ. Энэ явцад зарим шинэ алдаа гарсан. Мөн өмнө нь зөвхөн төлөвлөж байсан боломжуудаа хиймэл оюуны тусламжтайгаар бага багаар нэмж байна.
-
-Ойрын хугацаанд та бүхний мэдээлсэн алдааг шалгаж, засахын зэрэгцээ өдөр бүр эсвэл өнжөөд нэг удаа шинэчлэлт гаргана. Ойр ойрхон шинэчилж, төвөг учруулж байгаад хүлцэл өчье.
+- Уншигчийн алдааг заслаа.
+- Миний номын сангийн хадгалах хэсэгт давхардлыг цэгцлэх боломж нэмлээ.
+- Өргөн дэлгэц дээр текстийн өргөнийг хязгаарлаж, голлуулан харуулах сонголт нэмлээ.
+- Дэлгэц хуваах горимын алдааг заслаа.
+- Файлын нэрээс тодорхой загвараар гарчиг ялган авч, уншсан түүхээс төстэй гарчгийг харуулдаг боллоо.
 </mn-MN>
 
 <ms-MY>
-- Tindakan main dan henti ditambahkan pada tetapan sentuhan dan pengawal.
-- Pilihan untuk menunjukkan atau menyembunyikan bar alat dalam mod skrin penuh ditambahkan.
-- Hasil carian dalam pemapar kini dikekalkan.
-- Carian dalam Pustaka Saya kini merangkumi kandungan folder.
-- Kini anda boleh menekan lama butang main pada tab pemapar untuk beralih ke kedudukan bacaan lain.
-- Pepijat lain telah dibetulkan.
-
-Kami menulis semula logik aplikasi dari awal. Beberapa pepijat baharu muncul dalam proses ini. Dengan bantuan AI, kami juga menambah secara berperingkat ciri yang sebelum ini baru dirancang.
-
-Buat sementara waktu, kami akan mengeluarkan kemas kini setiap hari atau setiap dua hari sambil menyemak dan membetulkan pepijat yang anda laporkan. Kami memohon maaf atas kesulitan akibat kemas kini yang kerap.
+- Membaiki pepijat dalam pembaca.
+- Menambah ciri pembersihan pendua di bahagian Storan dalam Pustaka Saya.
+- Menambah pilihan untuk mengehadkan lebar teks dan memusatkannya pada skrin lebar.
+- Membaiki pepijat dalam mod skrin pisah.
+- Apl mengekstrak tajuk mengikut corak nama fail dan memaparkan tajuk serupa daripada sejarah bacaan.
 </ms-MY>
 
 <nl-NL>
-- Afspelen en stoppen toegevoegd aan de instellingen voor aanraking en controllers.
-- Nieuwe optie om de werkbalk op volledig scherm te tonen of te verbergen.
-- Zoekresultaten in de viewer blijven nu behouden.
-- Zoeken in Mijn bibliotheek doorzoekt nu ook de inhoud van mappen.
-- Je kunt nu de afspeelknop op het tabblad van de viewer ingedrukt houden om naar een andere leespositie te springen.
-- Andere bugs opgelost.
-
-We hebben de logica van de app vanaf nul opnieuw geschreven. Daarbij zijn enkele nieuwe bugs opgedoken. Met hulp van AI voegen we geleidelijk functies toe die tot nu toe alleen op de planning stonden.
-
-De komende tijd brengen we elke dag of om de dag een update uit, terwijl we de bugs die jullie melden onderzoeken en oplossen. Onze excuses voor het ongemak door de frequente updates.
+- Problemen in de lezer opgelost.
+- In het opslaggedeelte van Mijn bibliotheek kun je nu duplicaten opruimen.
+- Nieuwe optie om de tekstbreedte te beperken en tekst op brede schermen te centreren.
+- Problemen in de modus voor gesplitst scherm opgelost.
+- De app haalt titels uit bestandsnamen aan de hand van patronen en toont vergelijkbare titels uit de leesgeschiedenis.
 </nl-NL>
 
 <no-NO>
-- La til spill av og stopp i innstillingene for berøring og kontroller.
-- La til et valg for å vise eller skjule verktøylinjen i fullskjermmodus.
-- Søkeresultater i visningen beholdes nå.
-- Søk i Mitt bibliotek omfatter nå innholdet i mapper.
-- Du kan nå holde inne avspillingsknappen på leserfanen for å hoppe til en annen leseposisjon.
-- Rettet andre feil.
-
-Vi har skrevet om appens logikk fra bunnen av. Underveis dukket det opp noen nye feil. Med hjelp fra KI legger vi også gradvis til funksjoner som vi til nå bare har planlagt.
-
-En stund fremover kommer vi til å gi ut oppdateringer hver dag eller annenhver dag mens vi undersøker og retter feilene dere melder inn. Vi beklager ulempene med de hyppige oppdateringene.
+- Rettet feil i leseren.
+- Du kan nå rydde opp i duplikater under Lagring i Mitt bibliotek.
+- Ny innstilling for å begrense tekstbredden og midtstille teksten på brede skjermer.
+- Rettet feil i delt skjerm.
+- Appen henter titler fra filnavn ved hjelp av mønstre og viser lignende titler fra lesehistorikken.
 </no-NO>
 
 <pl-PL>
-- Dodano odtwarzanie i zatrzymywanie do ustawień dotyku i kontrolera.
-- Dodano opcję wyświetlania lub ukrywania paska narzędzi na pełnym ekranie.
-- Wyniki wyszukiwania w przeglądarce są teraz zachowywane.
-- Wyszukiwanie w Mojej bibliotece obejmuje teraz zawartość folderów.
-- Teraz możesz przytrzymać przycisk odtwarzania na karcie czytnika, aby przejść do innego miejsca w tekście.
-- Naprawiono inne błędy.
-
-Napisaliśmy logikę aplikacji od nowa. W trakcie prac pojawiło się kilka nowych błędów. Z pomocą AI stopniowo dodajemy też funkcje, które dotychczas były tylko w planach.
-
-Przez jakiś czas będziemy wydawać aktualizacje codziennie lub co drugi dzień, w miarę sprawdzania i naprawiania zgłaszanych przez Was błędów. Przepraszamy za niedogodności związane z częstymi aktualizacjami.
+- Naprawiono błędy w czytniku.
+- Dodano możliwość usuwania duplikatów w sekcji Pamięć w Mojej bibliotece.
+- Dodano opcję ograniczenia szerokości tekstu i wyśrodkowania go na szerokich ekranach.
+- Naprawiono błędy w trybie podzielonego ekranu.
+- Aplikacja wyodrębnia tytuły z nazw plików według wzorców i pokazuje podobne tytuły z historii czytania.
 </pl-PL>
 
 <pt-BR>
-- Adicionamos ações de reprodução e parada às configurações de toque e controle.
-- Adicionamos uma opção para mostrar ou ocultar a barra de ferramentas em tela cheia.
-- Os resultados de busca no visualizador agora são mantidos.
-- A busca em Minha biblioteca agora inclui o conteúdo das pastas.
-- Agora você pode pressionar e segurar o botão de reprodução na aba do visualizador para ir a outro ponto da leitura.
-- Corrigimos outros bugs.
-
-Reescrevemos do zero a lógica do aplicativo. Alguns bugs novos surgiram durante esse trabalho. Com a ajuda da IA, também estamos adicionando aos poucos recursos que antes estavam apenas nos planos.
-
-Por um tempo, vamos lançar atualizações todos os dias ou a cada dois dias, enquanto analisamos e corrigimos os bugs que vocês nos relatam. Pedimos desculpas pelo transtorno causado pelas atualizações frequentes.
+- Corrigimos erros no leitor.
+- Adicionamos uma ferramenta para limpar duplicatas na seção Armazenamento da Minha Biblioteca.
+- Adicionamos uma opção para limitar a largura do texto e centralizá-lo em telas largas.
+- Corrigimos erros no modo de tela dividida.
+- O app extrai títulos usando padrões nos nomes dos arquivos e mostra títulos semelhantes do histórico de leitura.
 </pt-BR>
 
 <ro>
-- Am adăugat acțiunile de redare și oprire la setările pentru atingere și controler.
-- Am adăugat o opțiune pentru afișarea sau ascunderea barei de instrumente în modul ecran complet.
-- Rezultatele căutării din vizualizator sunt acum păstrate.
-- Căutarea în Biblioteca mea include acum conținutul dosarelor.
-- Acum poți ține apăsat butonul de redare din fila vizualizatorului pentru a trece la altă poziție în text.
-- Am remediat alte erori.
-
-Am rescris de la zero logica aplicației. În acest proces au apărut câteva erori noi. Cu ajutorul IA, adăugăm treptat și funcții pe care până acum doar le aveam în plan.
-
-O perioadă, vom publica actualizări zilnic sau o dată la două zile, pe măsură ce verificăm și remediem erorile pe care ni le semnalați. Ne cerem scuze pentru neplăcerile cauzate de actualizările frecvente.
+- Am remediat erori în cititor.
+- Am adăugat o funcție de eliminare a duplicatelor în secțiunea Stocare din Biblioteca mea.
+- Am adăugat o opțiune pentru limitarea lățimii textului și centrarea lui pe ecrane late.
+- Am remediat erori în modul cu ecran divizat.
+- Aplicația extrage titluri pe baza tiparelor din numele fișierelor și afișează titluri similare din istoricul de lectură.
 </ro>
 
 <ru-RU>
-- В настройки сенсорного управления и контроллера добавлены действия воспроизведения и остановки.
-- Добавлена настройка показа панели инструментов в полноэкранном режиме.
-- Результаты поиска в режиме чтения теперь сохраняются.
-- Поиск в «Моей библиотеке» теперь охватывает содержимое папок.
-- Теперь можно удерживать кнопку воспроизведения на вкладке чтения, чтобы перейти к другому месту в тексте.
-- Исправлены другие ошибки.
-
-Мы переписали логику приложения с нуля. В процессе появилось несколько новых ошибок. С помощью ИИ мы также постепенно добавляем функции, которые до сих пор только планировали.
-
-Некоторое время мы будем выпускать обновления каждый день или через день, проверяя и исправляя ошибки, о которых вы сообщаете. Приносим извинения за неудобства из-за частых обновлений.
+- Исправлены ошибки в читалке.
+- В разделе «Хранилище» в «Моей библиотеке» появилась функция очистки дубликатов.
+- Добавлена настройка для ограничения ширины текста и его размещения по центру широкого экрана.
+- Исправлены ошибки в режиме разделённого экрана.
+- Приложение извлекает названия из имён файлов по шаблонам и показывает похожие названия из истории чтения.
 </ru-RU>
 
 <th>
-- เพิ่มคำสั่งเล่นและหยุดในการตั้งค่าการสัมผัสและคอนโทรลเลอร์
-- เพิ่มตัวเลือกแสดงหรือซ่อนแถบเครื่องมือในโหมดเต็มหน้าจอ
-- ระบบจะเก็บผลการค้นหาในหน้าตัวอ่านไว้
-- การค้นหาในคลังของฉันครอบคลุมรายการในโฟลเดอร์แล้ว
-- ตอนนี้คุณสามารถกดปุ่มเล่นในแท็บตัวอ่านค้างไว้เพื่อย้ายไปยังตำแหน่งอื่นในข้อความได้
-- แก้ไขข้อบกพร่องอื่น ๆ
-
-เราเขียนตรรกะการทำงานของแอปขึ้นใหม่ตั้งแต่ต้น ระหว่างนั้นพบข้อบกพร่องใหม่บางอย่าง และกำลังทยอยเพิ่มฟีเจอร์ที่ก่อนหน้านี้มีเพียงแนวคิด โดยใช้ AI ช่วย
-
-ในช่วงนี้เราจะตรวจสอบและแก้ไขข้อบกพร่องที่คุณแจ้งเข้ามา พร้อมปล่อยอัปเดตทุกวันหรือวันเว้นวัน ขออภัยในความไม่สะดวกจากการอัปเดตบ่อยครั้ง
+- แก้ไขข้อผิดพลาดในตัวอ่าน
+- เพิ่มเครื่องมือจัดการรายการซ้ำในส่วนพื้นที่จัดเก็บของคลังหนังสือของฉัน
+- เพิ่มตัวเลือกจำกัดความกว้างของข้อความและจัดให้อยู่กึ่งกลางบนหน้าจอกว้าง
+- แก้ไขข้อผิดพลาดในโหมดแบ่งหน้าจอ
+- แอปดึงชื่อเรื่องจากรูปแบบชื่อไฟล์และแสดงชื่อเรื่องที่คล้ายกันจากประวัติการอ่าน
 </th>
 
 <tr-TR>
-- Dokunma ve kontrolcü ayarlarına oynatma ve durdurma eylemleri eklendi.
-- Tam ekran modunda araç çubuğunu gösterme veya gizleme seçeneği eklendi.
-- Görüntüleyicideki arama sonuçları artık korunuyor.
-- Kitaplığım bölümündeki arama artık klasör içeriklerini de kapsıyor.
-- Artık görüntüleyici sekmesindeki oynatma düğmesine basılı tutarak başka bir okuma konumuna geçebilirsiniz.
-- Diğer hatalar düzeltildi.
-
-Uygulamanın çalışma mantığını baştan yazdık. Bu süreçte bazı yeni hatalar ortaya çıktı. Yapay zekânın yardımıyla, önceden yalnızca tasarladığımız özellikleri de yavaş yavaş ekliyoruz.
-
-Bir süre, bildirdiğiniz hataları inceleyip düzeltirken her gün veya iki günde bir güncelleme yayımlayacağız. Sık güncellemelerin yol açtığı rahatsızlıktan dolayı özür dileriz.
+- Okuyucudaki hatalar düzeltildi.
+- Kitaplığım’ın Depolama bölümüne yinelenen öğeleri temizleme özelliği eklendi.
+- Geniş ekranlarda metin genişliğini sınırlama ve metni ortalama seçeneği eklendi.
+- Bölünmüş ekran modundaki hatalar düzeltildi.
+- Uygulama, dosya adı kalıplarına göre başlıkları çıkarır ve okuma geçmişindeki benzer başlıkları gösterir.
 </tr-TR>
 
 <uk>
-- До налаштувань дотику й контролера додано дії відтворення та зупинки.
-- Додано параметр показу або приховування панелі інструментів у повноекранному режимі.
-- Результати пошуку в засобі перегляду тепер зберігаються.
-- Пошук у Моїй бібліотеці тепер охоплює вміст папок.
-- Тепер можна натиснути й утримувати кнопку відтворення на вкладці читання, щоб перейти до іншого місця в тексті.
-- Виправлено інші помилки.
-
-Ми переписали логіку застосунку з нуля. У процесі з’явилося кілька нових помилок. За допомогою ШІ ми також поступово додаємо функції, які раніше лише планували.
-
-Певний час ми випускатимемо оновлення щодня або через день, перевіряючи й виправляючи помилки, про які ви повідомляєте. Перепрошуємо за незручності через часті оновлення.
+- Виправлено помилки в читалці.
+- У розділі «Сховище» в «Моїй бібліотеці» додано функцію очищення дублікатів.
+- Додано можливість обмежити ширину тексту й розмістити його по центру на широких екранах.
+- Виправлено помилки в режимі розділеного екрана.
+- Застосунок виділяє назви з імен файлів за шаблонами й показує схожі назви з історії читання.
 </uk>
 
 <vi>
-- Thêm thao tác phát và dừng vào cài đặt cảm ứng và bộ điều khiển.
-- Thêm tùy chọn hiện hoặc ẩn thanh công cụ ở chế độ toàn màn hình.
-- Kết quả tìm kiếm trong trình xem giờ được giữ lại.
-- Tìm kiếm trong Thư viện của tôi giờ bao gồm cả nội dung trong thư mục.
-- Giờ đây, bạn có thể nhấn giữ nút phát trong thẻ trình xem để chuyển đến vị trí đọc khác.
-- Đã sửa các lỗi khác.
-
-Chúng tôi đã viết lại toàn bộ logic của ứng dụng từ đầu. Một số lỗi mới xuất hiện trong quá trình này. Với sự trợ giúp của AI, chúng tôi cũng đang từng bước bổ sung những tính năng trước đây mới chỉ nằm trong kế hoạch.
-
-Trong thời gian tới, chúng tôi sẽ cập nhật hằng ngày hoặc hai ngày một lần trong khi kiểm tra và khắc phục các lỗi mà bạn báo cáo. Chúng tôi xin lỗi vì sự bất tiện do các bản cập nhật thường xuyên gây ra.
+- Đã sửa lỗi trong trình đọc.
+- Thêm công cụ dọn mục trùng lặp trong phần Bộ nhớ của Thư viện của tôi.
+- Thêm tùy chọn giới hạn chiều rộng và căn giữa văn bản trên màn hình rộng.
+- Đã sửa lỗi ở chế độ chia đôi màn hình.
+- Ứng dụng trích xuất tiêu đề theo mẫu tên tệp và hiển thị các tiêu đề tương tự trong lịch sử đọc.
 </vi>
 
 <zh-CN>
-- 在触控和控制器设置中添加了播放和停止操作。
-- 新增全屏模式下显示或隐藏工具栏的选项。
-- 阅读器现在会保留搜索结果。
-- 我的书库现在也能搜索文件夹内的内容。
-- 现在可以长按阅读器标签页中的播放按钮，跳转到其他阅读位置。
-- 修复了其他问题。
-
-这次我们从头重写了应用的逻辑，过程中出现了一些新的问题。借助 AI，我们也在逐步实现过去只停留在构思阶段的功能。
-
-接下来一段时间，我们会检查并修复大家反馈的问题，每天或每隔一天发布一次更新。频繁更新给大家带来了不便，敬请谅解。
+- 修复了阅读器中的问题。
+- 在“我的书库”的存储部分新增了重复项清理功能。
+- 新增文本宽度限制选项，可在宽屏上居中显示文本。
+- 修复了分屏模式下的问题。
+- 新增按文件名规则提取标题并显示阅读记录中相似标题的功能。
 </zh-CN>
 
 <zh-HK>
-- 在觸控和控制器設定中新增播放及停止操作。
-- 新增全螢幕模式下顯示或隱藏工具列的選項。
-- 閱讀器現會保留搜尋結果。
-- 我的書庫現可搜尋資料夾內的項目。
-- 現在可長按閱讀器分頁中的播放按鈕，跳到其他閱讀位置。
-- 修正其他問題。
-
-這次我們從頭重寫了應用程式的運作邏輯，過程中出現了一些新問題。在 AI 的協助下，我們也正逐步加入以往只停留在構思階段的功能。
-
-接下來一段時間，我們會檢查並修正大家回報的問題，每天或隔天推出一次更新。頻繁更新為大家帶來不便，謹此致歉。
+- 修正了閱讀器的問題。
+- 在「我的書庫」的儲存空間加入重複項目清理功能。
+- 新增文字寬度限制選項，可在闊屏幕上置中顯示文字。
+- 修正了分割畫面模式的問題。
+- 新增按檔案名稱格式擷取標題的功能，並顯示閱讀紀錄中的相近標題。
 </zh-HK>
 
 <zh-TW>
-- 在觸控與控制器設定中新增播放和停止操作。
-- 新增全螢幕模式下顯示或隱藏工具列的選項。
-- 閱讀器現在會保留搜尋結果。
-- 我的書庫現在也能搜尋資料夾內的項目。
-- 現在可以長按閱讀器分頁中的播放按鈕，跳到其他閱讀位置。
-- 修正其他問題。
-
-這次我們從頭重寫了應用程式的運作邏輯，過程中出現了一些新問題。我們也在 AI 的協助下，逐步加入先前還在構想階段的功能。
-
-接下來一段時間，我們會檢查並修正大家回報的問題，每天或隔天發布一次更新。很抱歉，頻繁更新造成了不便。
+- 修正了閱讀器的問題。
+- 在「我的書庫」的儲存空間加入重複項目清理功能。
+- 新增文字寬度限制選項，可在寬螢幕上置中顯示文字。
+- 修正了分割畫面模式的問題。
+- 新增依檔名格式擷取標題的功能，並顯示閱讀紀錄中的相似標題。
 </zh-TW>
