@@ -25,7 +25,7 @@
 
                 <div class="row mt-5 text-center">
                     <div class=" align-self-center  ml-mr-auto">
-                        <button id="importBtn" type="button" class="btn btn-primary" onclick="clickevent()">Import</button>
+                        <button id="importBtn" type="button" class="btn btn-primary" onclick="openApp()" disabled>Import</button>
                     </div>
                 </div>
            
@@ -35,73 +35,86 @@
     </body>
 
     <script>
-        var items;
-        var type;
-        var base64data;
+        const maxDecodedShareBytes = 1024 * 1024;
+        let appQuery;
 
-        function clickevent(){
-           open();
+        function openApp() {
+            if (!appQuery) return;
+            window.location.href = isIOS
+                ? `opentextviewer://data?${appQuery}`
+                : `intent://data?${appQuery}#Intent;scheme=opentextviewer;end`;
         }
 
-        function open() {
-            if (isIOS) {
-                window.location.href = `opentextviewer://data?args=${encodeURIComponent(base64data)}`;
-            } else {
-                window.location.href = `intent://data?args=${encodeURIComponent(base64data)}#Intent;scheme=opentextviewer;end`;
-            }
-        
-	    }
-       // base64 encoding using utf-8 character set
-        function utoa(str) {
-            return window.btoa(unescape(encodeURIComponent(str)));
-        }
-        // Parse the base64 string using the utf-8 character set 
-        function atou(str) {
-            return decodeURIComponent(escape(window.atob(str)));
-        }
-
-        function updateContent(){
-            var importBtn = window.document.getElementById("importBtn");
-            importBtn.innerText = i18next.t("Import");
-
-            var p = new URLSearchParams(window.location.search);
-            
-            base64data = p.get("args");
-            
-          
-
-            const strData = atou(base64data)
-          
-            var jsondata =  JSON.parse(strData)
-
-            
-
-            if ((jsondata["t"] == "f" || jsondata["t"] == "b") && jsondata["d"] != undefined) {
-                var listDiv = window.document.getElementById("list");
-                type = jsondata["t"];
-                items = jsondata["d"];
-                
-                for(var k in items){
-                    var item = items[k];
-                
-                    var doc = document.createElement("div")
-                    doc.className = "card";
-                    doc.style = "width: 18rem;margin-right: 10px; margin-top : 10px;"
-                    doc.innerHTML = `
-                    <div class="card-body">
-                        <h5 class="card-title">${item["n"] ?? ""}</h5>
-                        <p class="card-text">${item["f"]} -> ${item["t"]}</p>
-                        <label class="form-check-label" for="flexCheckDefault">
-                            ${i18next.t("Use regular expressions")}
-                        </label>
-                        <input class="form-check-input" type="checkbox" ${item["e"] ? "checked" : ""} >
-                    </div>
-                    `;
-                    listDiv.appendChild(doc);
+        function decodePayload(args, version) {
+            if (version === "2") {
+                if (!/^[A-Za-z0-9_-]+$/.test(args)) throw new Error("Invalid Base64URL");
+                const binary = window.atob(args.replace(/-/g, "+").replace(/_/g, "/"));
+                const input = Uint8Array.from(binary, char => char.charCodeAt(0));
+                const inflater = new pako.Inflate({ windowBits: 31 });
+                const decoder = new TextDecoder("utf-8", { fatal: true });
+                const chunks = [];
+                let length = 0;
+                inflater.onData = chunk => {
+                    length += chunk.byteLength;
+                    if (length > maxDecodedShareBytes) throw new Error("Share payload too large");
+                    chunks.push(decoder.decode(chunk, { stream: true }));
+                };
+                if (!inflater.push(input, true) || !inflater.ended) {
+                    throw new Error("Invalid gzip payload");
                 }
-                open();
+                chunks.push(decoder.decode());
+                return JSON.parse(chunks.join(""));
             }
-            
+            const binary = window.atob(args);
+            const input = Uint8Array.from(binary, char => char.charCodeAt(0));
+            return JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(input));
+        }
+
+        function updateContent() {
+            const importBtn = document.getElementById("importBtn");
+            const listDiv = document.getElementById("list");
+            importBtn.innerText = i18next.t("Import");
+            const params = new URLSearchParams(window.location.search);
+            const version = params.get("v");
+            const args = params.get("args");
+
+            try {
+                if (!args || (version !== null && version !== "1" && version !== "2")) {
+                    throw new Error("Unsupported share link");
+                }
+                const payload = decodePayload(args, version);
+                const supportedType = payload?.t === "f" ||
+                    (version !== "2" && payload?.t === "b");
+                if (!supportedType || !Array.isArray(payload.d)) {
+                    throw new Error("Invalid share payload");
+                }
+                for (const item of payload.d) {
+                    if (!item || typeof item !== "object") continue;
+                    const card = document.createElement("div");
+                    card.className = "card";
+                    card.style = "width: 18rem;margin-right: 10px; margin-top : 10px;";
+                    card.innerHTML = `
+                        <div class="card-body">
+                            <h5 class="card-title"></h5>
+                            <p class="card-text"></p>
+                            <label class="form-check-label"></label>
+                            <input class="form-check-input" type="checkbox">
+                        </div>`;
+                    card.querySelector("h5").textContent = item.n ?? "";
+                    card.querySelector("p").textContent = `${item.f} -> ${item.t}`;
+                    card.querySelector("label").textContent = i18next.t("Use regular expressions");
+                    card.querySelector("input").checked = Boolean(item.e);
+                    listDiv.appendChild(card);
+                }
+                const appParams = new URLSearchParams({ args });
+                if (version === "2") appParams.set("v", version);
+                appQuery = appParams.toString();
+                importBtn.disabled = false;
+                openApp();
+            } catch (error) {
+                console.error(error);
+                listDiv.textContent = i18next.t("Invalid share link");
+            }
         }
 
         var isIOS = (function () {
@@ -133,13 +146,15 @@
                     "en" :{
                         translation: {
                             "Use regular expressions": "Use regular expressions",
-                            "Import": "Import"
+                            "Import": "Import",
+                            "Invalid share link": "Invalid share link"
                         }
                     },
                     "ko" :{
                         translation: {
                             "Use regular expressions": "정규식 사용",
-                            "Import": "가져오기"
+                            "Import": "가져오기",
+                            "Invalid share link": "잘못된 공유 링크입니다."
                         }
                     },
                     "gl" :{
