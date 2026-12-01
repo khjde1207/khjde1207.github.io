@@ -1,215 +1,161 @@
 <ar>
 - أصلحنا أخطاء في القارئ.
-- أضفنا أداة لتنظيف العناصر المكررة في قسم التخزين ضمن مكتبتي.
-- أضفنا خيارًا لتحديد عرض النص وتوسيطه على الشاشات العريضة.
-- أصلحنا أخطاء في وضع تقسيم الشاشة.
-- يستخرج التطبيق العناوين من أسماء الملفات وفقًا لأنماط محددة ويعرض العناوين المشابهة من سجل القراءة.
+- أصلحنا أخطاء في ميزة تحويل النص إلى كلام.
+- أصلحنا أخطاء أخرى.
 </ar>
 
 <de-DE>
 - Fehler im Reader behoben.
-- Im Speicherbereich von „Meine Bibliothek“ können jetzt Duplikate bereinigt werden.
-- Eine neue Option begrenzt die Textbreite und zentriert den Text auf breiten Bildschirmen.
-- Fehler bei der geteilten Bildschirmansicht behoben.
-- Die App extrahiert Titel anhand von Mustern aus Dateinamen und zeigt ähnliche Titel aus dem Leseverlauf an.
+- Fehler bei der Sprachausgabe behoben.
+- Weitere Fehler behoben.
 </de-DE>
 
 <en-US>
 - Fixed bugs in the viewer.
-- Added duplicate cleanup to the Storage section of My Library.
-- Added an option to limit text width and center text on wide screens.
-- Fixed bugs in split-screen mode.
-- The app now uses file name patterns to extract titles and show similar titles from your reading history.
+- Fixed text-to-speech bugs.
+- Fixed other bugs.
 </en-US>
 
 <es-ES>
 - Se corrigieron errores del visor.
-- Se añadió una función para limpiar duplicados en la sección de almacenamiento de Mi biblioteca.
-- Se añadió una opción para limitar el ancho del texto y centrarlo en pantallas anchas.
-- Se corrigieron errores en el modo de pantalla dividida.
-- La aplicación extrae títulos de los nombres de archivo según ciertos patrones y muestra títulos similares del historial de lectura.
+- Se corrigieron errores de la función de lectura en voz alta.
+- Se corrigieron otros errores.
 </es-ES>
 
 <fa>
 - اشکال‌های نمایشگر برطرف شدند.
-- امکان پاک‌سازی موارد تکراری به بخش فضای ذخیره‌سازی در کتابخانهٔ من اضافه شد.
-- گزینه‌ای برای محدود کردن عرض متن و قرار دادن آن در مرکز صفحه‌های عریض اضافه شد.
-- اشکال‌های حالت تقسیم صفحه برطرف شدند.
-- برنامه با استفاده از الگوهای نام فایل، عنوان‌ها را استخراج می‌کند و عنوان‌های مشابه را از تاریخچهٔ مطالعه نشان می‌دهد.
+- اشکال‌های تبدیل متن به گفتار برطرف شدند.
+- اشکال‌های دیگری برطرف شدند.
 </fa>
 
 <fil>
-- Inayos ang mga problema sa viewer.
-- Nagdagdag ng tool para linisin ang mga duplicate sa seksyon ng Storage ng Aking Library.
-- Nagdagdag ng opsyon para limitahan ang lapad ng teksto at igitna ito sa malalapad na screen.
-- Inayos ang mga problema sa split-screen mode.
-- Gumagamit na ang app ng mga pattern sa pangalan ng file para kunin ang mga pamagat at ipakita ang mga katulad na pamagat mula sa history ng pagbabasa.
+- Inayos ang mga error sa viewer.
+- Inayos ang mga error sa pagbasa ng teksto nang malakas.
+- Inayos ang iba pang mga error.
 </fil>
 
 <fr-FR>
 - Correction de bugs dans la liseuse.
-- Ajout d’un outil de nettoyage des doublons dans la section Stockage de Ma bibliothèque.
-- Ajout d’une option pour limiter la largeur du texte et le centrer sur les écrans larges.
-- Correction de bugs en mode écran partagé.
-- L’application extrait les titres à partir de motifs dans les noms de fichiers et affiche les titres similaires de l’historique de lecture.
+- Correction de bugs dans la synthèse vocale.
+- Correction d’autres bugs.
 </fr-FR>
 
 <hi-IN>
 - व्यूअर की समस्याएँ ठीक की गईं।
-- मेरी लाइब्रेरी के स्टोरेज सेक्शन में डुप्लिकेट आइटम हटाने की सुविधा जोड़ी गई।
-- चौड़ी स्क्रीन पर टेक्स्ट की चौड़ाई सीमित करने और उसे बीच में रखने का विकल्प जोड़ा गया।
-- स्प्लिट स्क्रीन मोड की समस्याएँ ठीक की गईं।
-- ऐप फ़ाइल नामों के पैटर्न से शीर्षक निकालता है और पढ़ने के इतिहास से मिलते-जुलते शीर्षक दिखाता है।
+- टेक्स्ट को आवाज़ में पढ़ने की सुविधा की समस्याएँ ठीक की गईं।
+- अन्य समस्याएँ ठीक की गईं।
 </hi-IN>
 
 <id>
-- Memperbaiki bug pada pembaca.
-- Menambahkan fitur pembersihan duplikat di bagian Penyimpanan pada Perpustakaan Saya.
-- Menambahkan opsi untuk membatasi lebar teks dan menempatkannya di tengah layar lebar.
-- Memperbaiki bug pada mode layar terbagi.
-- Aplikasi mengekstrak judul berdasarkan pola nama file dan menampilkan judul serupa dari riwayat baca.
+- Memperbaiki bug pada penampil.
+- Memperbaiki bug pada fitur pembacaan teks.
+- Memperbaiki bug lainnya.
 </id>
 
 <it-IT>
-- Risolti alcuni problemi nel lettore.
-- Aggiunta la rimozione dei duplicati nella sezione Archiviazione della Mia biblioteca.
-- Aggiunta un’opzione per limitare la larghezza del testo e centrarlo sugli schermi ampi.
-- Risolti alcuni problemi nella modalità schermo diviso.
-- L’app estrae i titoli in base a schemi nei nomi dei file e mostra i titoli simili presenti nella cronologia di lettura.
+- Risolti alcuni problemi nel visualizzatore.
+- Risolti alcuni problemi con la sintesi vocale.
+- Risolti altri problemi.
 </it-IT>
 
 <ja-JP>
 - ビューアーの不具合を修正しました。
-- 「マイライブラリ」のストレージに重複整理機能を追加しました。
-- 横幅の広い画面で、テキストの幅を制限して中央に表示できるようにしました。
-- 分割画面での不具合を修正しました。
-- ファイル名のパターンに基づいてタイトルを抽出し、閲覧履歴から似たタイトルを表示する機能を追加しました。
+- 読み上げ機能の不具合を修正しました。
+- その他の不具合を修正しました。
 </ja-JP>
 
 <ko-KR>
 - 뷰어 오류를 수정했습니다.
-- 내 서재의 저장소에 중복 정리 기능을 추가했습니다.
-- 넓은 화면에서 텍스트 너비를 제한하고 가운데에 표시하는 옵션을 추가했습니다.
-- 분할 화면에서 발생하던 오류를 수정했습니다.
-- 파일명에서 정해진 패턴에 따라 제목을 추출하고, 열람 기록에서 비슷한 제목을 찾아 보여 주는 기능을 추가했습니다.
+- 텍스트 음성 변환(TTS) 오류를 수정했습니다.
+- 기타 버그를 수정했습니다.
 </ko-KR>
 
 <mn-MN>
-- Уншигчийн алдааг заслаа.
-- Миний номын сангийн хадгалах хэсэгт давхардлыг цэгцлэх боломж нэмлээ.
-- Өргөн дэлгэц дээр текстийн өргөнийг хязгаарлаж, голлуулан харуулах сонголт нэмлээ.
-- Дэлгэц хуваах горимын алдааг заслаа.
-- Файлын нэрээс тодорхой загвараар гарчиг ялган авч, уншсан түүхээс төстэй гарчгийг харуулдаг боллоо.
+- Уншигчийн алдааг зассан.
+- Текстийг дуугаар унших функцийн алдааг зассан.
+- Бусад алдааг зассан.
 </mn-MN>
 
 <ms-MY>
-- Membaiki pepijat dalam pembaca.
-- Menambah ciri pembersihan pendua di bahagian Storan dalam Pustaka Saya.
-- Menambah pilihan untuk mengehadkan lebar teks dan memusatkannya pada skrin lebar.
-- Membaiki pepijat dalam mod skrin pisah.
-- Apl mengekstrak tajuk mengikut corak nama fail dan memaparkan tajuk serupa daripada sejarah bacaan.
+- Membaiki pepijat pada pemapar.
+- Membaiki pepijat pada ciri teks kepada pertuturan.
+- Membaiki pepijat lain.
 </ms-MY>
 
 <nl-NL>
-- Problemen in de lezer opgelost.
-- In het opslaggedeelte van Mijn bibliotheek kun je nu duplicaten opruimen.
-- Nieuwe optie om de tekstbreedte te beperken en tekst op brede schermen te centreren.
-- Problemen in de modus voor gesplitst scherm opgelost.
-- De app haalt titels uit bestandsnamen aan de hand van patronen en toont vergelijkbare titels uit de leesgeschiedenis.
+- Fouten in de lezer opgelost.
+- Fouten in de voorleesfunctie opgelost.
+- Andere fouten opgelost.
 </nl-NL>
 
 <no-NO>
 - Rettet feil i leseren.
-- Du kan nå rydde opp i duplikater under Lagring i Mitt bibliotek.
-- Ny innstilling for å begrense tekstbredden og midtstille teksten på brede skjermer.
-- Rettet feil i delt skjerm.
-- Appen henter titler fra filnavn ved hjelp av mønstre og viser lignende titler fra lesehistorikken.
+- Rettet feil i opplesingsfunksjonen.
+- Rettet andre feil.
 </no-NO>
 
 <pl-PL>
 - Naprawiono błędy w czytniku.
-- Dodano możliwość usuwania duplikatów w sekcji Pamięć w Mojej bibliotece.
-- Dodano opcję ograniczenia szerokości tekstu i wyśrodkowania go na szerokich ekranach.
-- Naprawiono błędy w trybie podzielonego ekranu.
-- Aplikacja wyodrębnia tytuły z nazw plików według wzorców i pokazuje podobne tytuły z historii czytania.
+- Naprawiono błędy w funkcji czytania na głos.
+- Naprawiono inne błędy.
 </pl-PL>
 
 <pt-BR>
-- Corrigimos erros no leitor.
-- Adicionamos uma ferramenta para limpar duplicatas na seção Armazenamento da Minha Biblioteca.
-- Adicionamos uma opção para limitar a largura do texto e centralizá-lo em telas largas.
-- Corrigimos erros no modo de tela dividida.
-- O app extrai títulos usando padrões nos nomes dos arquivos e mostra títulos semelhantes do histórico de leitura.
+- Corrigimos erros no visualizador.
+- Corrigimos erros na leitura em voz alta.
+- Corrigimos outros erros.
 </pt-BR>
 
 <ro>
-- Am remediat erori în cititor.
-- Am adăugat o funcție de eliminare a duplicatelor în secțiunea Stocare din Biblioteca mea.
-- Am adăugat o opțiune pentru limitarea lățimii textului și centrarea lui pe ecrane late.
-- Am remediat erori în modul cu ecran divizat.
-- Aplicația extrage titluri pe baza tiparelor din numele fișierelor și afișează titluri similare din istoricul de lectură.
+- Am remediat erori în vizualizator.
+- Am remediat erori în funcția de citire cu voce tare.
+- Am remediat alte erori.
 </ro>
 
 <ru-RU>
-- Исправлены ошибки в читалке.
-- В разделе «Хранилище» в «Моей библиотеке» появилась функция очистки дубликатов.
-- Добавлена настройка для ограничения ширины текста и его размещения по центру широкого экрана.
-- Исправлены ошибки в режиме разделённого экрана.
-- Приложение извлекает названия из имён файлов по шаблонам и показывает похожие названия из истории чтения.
+- Исправлены ошибки в режиме чтения.
+- Исправлены ошибки в функции озвучивания текста.
+- Исправлены другие ошибки.
 </ru-RU>
 
 <th>
 - แก้ไขข้อผิดพลาดในตัวอ่าน
-- เพิ่มเครื่องมือจัดการรายการซ้ำในส่วนพื้นที่จัดเก็บของคลังหนังสือของฉัน
-- เพิ่มตัวเลือกจำกัดความกว้างของข้อความและจัดให้อยู่กึ่งกลางบนหน้าจอกว้าง
-- แก้ไขข้อผิดพลาดในโหมดแบ่งหน้าจอ
-- แอปดึงชื่อเรื่องจากรูปแบบชื่อไฟล์และแสดงชื่อเรื่องที่คล้ายกันจากประวัติการอ่าน
+- แก้ไขข้อผิดพลาดของฟีเจอร์อ่านออกเสียง
+- แก้ไขข้อผิดพลาดอื่น ๆ
 </th>
 
 <tr-TR>
-- Okuyucudaki hatalar düzeltildi.
-- Kitaplığım’ın Depolama bölümüne yinelenen öğeleri temizleme özelliği eklendi.
-- Geniş ekranlarda metin genişliğini sınırlama ve metni ortalama seçeneği eklendi.
-- Bölünmüş ekran modundaki hatalar düzeltildi.
-- Uygulama, dosya adı kalıplarına göre başlıkları çıkarır ve okuma geçmişindeki benzer başlıkları gösterir.
+- Görüntüleyicideki hatalar giderildi.
+- Metni sesli okuma özelliğindeki hatalar giderildi.
+- Diğer hatalar giderildi.
 </tr-TR>
 
 <uk>
-- Виправлено помилки в читалці.
-- У розділі «Сховище» в «Моїй бібліотеці» додано функцію очищення дублікатів.
-- Додано можливість обмежити ширину тексту й розмістити його по центру на широких екранах.
-- Виправлено помилки в режимі розділеного екрана.
-- Застосунок виділяє назви з імен файлів за шаблонами й показує схожі назви з історії читання.
+- Виправлено помилки в режимі читання.
+- Виправлено помилки у функції озвучування тексту.
+- Виправлено інші помилки.
 </uk>
 
 <vi>
 - Đã sửa lỗi trong trình đọc.
-- Thêm công cụ dọn mục trùng lặp trong phần Bộ nhớ của Thư viện của tôi.
-- Thêm tùy chọn giới hạn chiều rộng và căn giữa văn bản trên màn hình rộng.
-- Đã sửa lỗi ở chế độ chia đôi màn hình.
-- Ứng dụng trích xuất tiêu đề theo mẫu tên tệp và hiển thị các tiêu đề tương tự trong lịch sử đọc.
+- Đã sửa lỗi ở tính năng đọc văn bản thành tiếng.
+- Đã sửa các lỗi khác.
 </vi>
 
 <zh-CN>
 - 修复了阅读器中的问题。
-- 在“我的书库”的存储部分新增了重复项清理功能。
-- 新增文本宽度限制选项，可在宽屏上居中显示文本。
-- 修复了分屏模式下的问题。
-- 新增按文件名规则提取标题并显示阅读记录中相似标题的功能。
+- 修复了文本朗读功能的问题。
+- 修复了其他问题。
 </zh-CN>
 
 <zh-HK>
 - 修正了閱讀器的問題。
-- 在「我的書庫」的儲存空間加入重複項目清理功能。
-- 新增文字寬度限制選項，可在闊屏幕上置中顯示文字。
-- 修正了分割畫面模式的問題。
-- 新增按檔案名稱格式擷取標題的功能，並顯示閱讀紀錄中的相近標題。
+- 修正了文字朗讀功能的問題。
+- 修正了其他問題。
 </zh-HK>
 
 <zh-TW>
 - 修正了閱讀器的問題。
-- 在「我的書庫」的儲存空間加入重複項目清理功能。
-- 新增文字寬度限制選項，可在寬螢幕上置中顯示文字。
-- 修正了分割畫面模式的問題。
-- 新增依檔名格式擷取標題的功能，並顯示閱讀紀錄中的相似標題。
+- 修正了文字朗讀功能的問題。
+- 修正了其他問題。
 </zh-TW>
