@@ -1,4 +1,9 @@
 {
+  "자동 로그인 시도": "Spróbuj zalogować się automatycznie",
+  "로그인 시도 중 팝업이 잠시 열릴 수 있습니다.": "Podczas próby logowania może na chwilę otworzyć się wyskakujące okno.",
+  "통화중 TTS 정지를 위해 전화 권한 허용": "Zezwól na dostęp do telefonu, aby wstrzymywać odczyt podczas połączeń",
+  "동기화 완료 대기 중": "Oczekiwanie na zakończenie synchronizacji",
+  "편집순 정렬 (오래된 날짜 우선)": "Sortuj według daty modyfikacji (od najstarszych)",
   "로컬 경로": "Ścieżka lokalna",
   "폴더 선택": "Wybierz folder",
   "비슷한 제목 열람기록": "Historia czytania tego samego tytułu",

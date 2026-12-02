@@ -1,4 +1,9 @@
 {
+  "자동 로그인 시도": "Automatische Anmeldung versuchen",
+  "로그인 시도 중 팝업이 잠시 열릴 수 있습니다.": "Beim Anmeldeversuch kann sich kurz ein Pop-up öffnen.",
+  "통화중 TTS 정지를 위해 전화 권한 허용": "Telefonberechtigung erteilen, um die Sprachausgabe bei Anrufen zu pausieren",
+  "동기화 완료 대기 중": "Warten auf Abschluss der Synchronisierung",
+  "편집순 정렬 (오래된 날짜 우선)": "Nach Änderungsdatum sortieren (älteste zuerst)",
   "로컬 경로": "Lokaler Pfad",
   "폴더 선택": "Ordner auswählen",
   "비슷한 제목 열람기록": "Leseverlauf für denselben Titel vorhanden",

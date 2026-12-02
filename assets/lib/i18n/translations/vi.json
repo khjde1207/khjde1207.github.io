@@ -1,4 +1,9 @@
 {
+  "자동 로그인 시도": "Thử đăng nhập tự động",
+  "로그인 시도 중 팝업이 잠시 열릴 수 있습니다.": "Một cửa sổ bật lên có thể xuất hiện trong chốc lát khi thử đăng nhập.",
+  "통화중 TTS 정지를 위해 전화 권한 허용": "Cho phép truy cập điện thoại để tạm dừng đọc văn bản khi có cuộc gọi",
+  "동기화 완료 대기 중": "Đang chờ đồng bộ hóa hoàn tất",
+  "편집순 정렬 (오래된 날짜 우선)": "Sắp xếp theo ngày chỉnh sửa (cũ nhất trước)",
   "로컬 경로": "Đường dẫn cục bộ",
   "폴더 선택": "Chọn thư mục",
   "비슷한 제목 열람기록": "Có lịch sử đọc cho cùng tiêu đề",

@@ -1,4 +1,9 @@
 {
+  "자동 로그인 시도": "Forsøk automatisk pålogging",
+  "로그인 시도 중 팝업이 잠시 열릴 수 있습니다.": "Et popupvindu kan åpnes kort under påloggingsforsøket.",
+  "통화중 TTS 정지를 위해 전화 권한 허용": "Gi telefontillatelse for å sette opplesing på pause under samtaler",
+  "동기화 완료 대기 중": "Venter på at synkroniseringen skal fullføres",
+  "편집순 정렬 (오래된 날짜 우선)": "Sorter etter endringsdato (eldste først)",
   "로컬 경로": "Lokal sti",
   "폴더 선택": "Velg mappe",
   "비슷한 제목 열람기록": "Lesehistorikk for samme tittel",
