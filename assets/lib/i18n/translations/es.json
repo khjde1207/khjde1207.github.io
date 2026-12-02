@@ -1,4 +1,7 @@
 {
+  "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "Para subir a OneDrive, se eliminarán los siguientes caracteres de los nombres de archivos y carpetas. ¿Quieres subirlos a todas las unidades seleccionadas con los nombres resultantes?\n\n{characters}",
+  "지우고 업로드": "Quitar caracteres y subir",
+  "정리한 이름이 비어 있거나 다른 이름과 겹쳐 업로드에서 제외했습니다.\n{names}": "Se omitieron elementos porque sus nombres quedaron vacíos o coincidían con otros.\n{names}",
   "자동 로그인 시도": "Intentar iniciar sesión automáticamente",
   "로그인 시도 중 팝업이 잠시 열릴 수 있습니다.": "Durante el intento de inicio de sesión puede abrirse brevemente una ventana emergente.",
   "통화중 TTS 정지를 위해 전화 권한 허용": "Permitir el acceso al teléfono para pausar la lectura en voz alta durante las llamadas",
@@ -1087,7 +1090,7 @@
   "구간 반복": "Repetir sección",
   "파일 처음부터 끝까지 반복합니다.": "Repita desde el principio hasta el final del archivo.",
   "본문에서 시작점과 끝점을 지정하면 여기에 표시됩니다.": "Establece los puntos de inicio y fin en el texto para verlos aquí.",
-  "본문이나 북마크에서 시작점과 끝점을 지정하세요.": "Establezca los puntos de inicio y fin en el texto o desde los marcadores.",
+  "본문을 길게 눌러 드래그한 뒤 ‘{start}’ 또는 ‘{end}’을 선택하세요.\n북마크는 아래에서 시작점과 끝점을 고르세요.": "Mantén pulsado el texto y arrastra para seleccionarlo. Elige «{start}» o «{end}».\nPara usar marcadores, elige abajo los puntos de inicio y fin.",
   "시작점": "Punto de inicio",
   "끝점": "Punto final",
   "반복 시작점으로 지정": "Establecer como inicio repetido",
