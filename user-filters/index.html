@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사용자 필터 · TTReader</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+    }
+    body {
+      margin: 0;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 40rem;
+      margin-inline: auto;
+      padding: clamp(1.25rem, 5vw, 3rem);
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.6rem, 5vw, 2.25rem);
+    }
+    p {
+      margin: 0;
+      padding: 1.125rem;
+      border: 1px solid color-mix(in srgb, CanvasText 22%, Canvas);
+      border-radius: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>사용자 필터</h1>
+    <p>등록된 사용자 필터가 아직 없습니다.</p>
+  </main>
+  <script>
+    if (!/^ko(?:-|$)/i.test(navigator.language)) {
+      document.documentElement.lang = 'en';
+      document.title = 'User filters · TTReader';
+      document.querySelector('h1').textContent = 'User filters';
+      document.querySelector('main p').textContent = 'No user filters have been published yet.';
+    }
+  </script>
+</body>
+</html>
