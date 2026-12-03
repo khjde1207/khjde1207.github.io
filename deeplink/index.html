@@ -1,45 +1,123 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
     <head>
         <meta charset="utf-8">
-
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
-        
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Shared filters · TTReader</title>
+        <link rel="icon" type="image/png" href="../icons/Icon-192.png">
         <script type="text/javascript" src="https://unpkg.com/i18next@23.7.6/dist/umd/i18next.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js"></script>
+        <style>
+            :root {
+                color-scheme: light dark;
+                font-family: system-ui, -apple-system, sans-serif;
+                --background: #eef4fa;
+                --card: #fff;
+                --ink: #132b45;
+                --muted: #49637d;
+                --line: #d2e1ef;
+                --code: #f1f6fc;
+                --accent: #075cb2;
+                --accent-hover: #074985;
+                --on-accent: #fff;
+            }
+            @media (prefers-color-scheme: dark) {
+                :root {
+                    --background: #101b29;
+                    --card: #192a3d;
+                    --ink: #eff7ff;
+                    --muted: #b4c8dc;
+                    --line: #3a536e;
+                    --code: #142234;
+                    --accent: #94ceff;
+                    --accent-hover: #b5ddff;
+                    --on-accent: #102942;
+                }
+            }
+            * { box-sizing: border-box; }
+            body { margin: 0; background: var(--background); color: var(--ink); line-height: 1.55; }
+            [hidden] { display: none !important; }
+            main { max-width: 73rem; margin: auto; padding: clamp(1rem, 5vw, 3.5rem); }
+            .share-header {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 1.25rem;
+                padding: clamp(1.125rem, 4vw, 2.25rem);
+                border: 1px solid var(--line);
+                border-radius: 1.5rem;
+                background: var(--card);
+            }
+            .brand { display: flex; gap: 1rem; align-items: center; }
+            .app-icon { display: block; width: clamp(3rem, 10vw, 4.5rem); height: auto; border-radius: 23%; }
+            .brand-name { margin: 0; color: var(--muted); font-size: .875rem; font-weight: 650; }
+            h1 { margin: .125rem 0 0; font-size: clamp(1.55rem, 4vw, 2.15rem); line-height: 1.25; }
+            .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18.5rem), 1fr)); gap: 1rem; margin-top: 1.25rem; }
+            .rule-card {
+                display: flex;
+                flex-direction: column;
+                gap: .875rem;
+                min-width: 0;
+                padding: 1.05rem;
+                border: 1px solid var(--line);
+                border-radius: 1rem;
+                background: var(--card);
+            }
+            .rule-card h2 { margin: 0; font-size: 1.075rem; overflow-wrap: anywhere; }
+            .rule-pattern {
+                margin: 0;
+                padding: .65rem .8rem;
+                border-radius: .625rem;
+                background: var(--code);
+                overflow-wrap: anywhere;
+            }
+            .rule-pattern code { white-space: pre-wrap; }
+            .replacement { display: inline-block; max-width: 100%; }
+            .rule-meta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .625rem; margin-top: auto; }
+            .rule-kind { color: var(--muted); font-size: .8rem; }
+            button {
+                min-height: 2.75rem;
+                padding: .55rem .9rem;
+                border: 1px solid var(--accent);
+                border-radius: .65rem;
+                background: transparent;
+                color: var(--accent);
+                font: inherit;
+                font-weight: 700;
+                cursor: pointer;
+            }
+            button:hover { background: var(--code); }
+            button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+            .add-all { background: var(--accent); color: var(--on-accent); }
+            .add-all:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+            button:disabled { opacity: .5; cursor: default; }
+            .share-error { padding: 1rem; border: 1px solid var(--line); border-radius: .875rem; background: var(--card); }
+            @media (max-width: 30rem) { .add-all { width: 100%; } }
+        </style>
     </head>
-
     <body>
-       <div class="container mb-5 pb-5">
-        
-            <div class="row">
-            
-                <div class="row mt-2 justify-content-center">
-                    <img src="./ttreader_icon.png" style="width: 6em; height: 4em;object-fit: contain;" />
-                </div>
-
-                <div id="list" class="row mt-2 justify-content-center">
-                <!--  -->
-                </div>
-
-                <div class="row mt-5 text-center">
-                    <div class=" align-self-center  ml-mr-auto">
-                        <button id="importBtn" type="button" class="btn btn-primary" onclick="openApp()" disabled>Import</button>
+        <main>
+            <header class="share-header">
+                <div class="brand">
+                    <img class="app-icon" src="../icons/Icon-192.png" alt="" width="192" height="192">
+                    <div>
+                        <p class="brand-name">TTReader</p>
+                        <h1 id="shareTitle">Shared filters</h1>
                     </div>
                 </div>
-           
-            </div>
-            
-        </div>
-    </body>
+                <button id="importBtn" class="add-all" type="button" disabled>Add all to TTReader</button>
+            </header>
+            <p id="shareError" class="share-error" role="alert" hidden></p>
+            <div id="list" class="rules"></div>
+        </main>
 
     <script>
         const maxDecodedShareBytes = 1024 * 1024;
-        let appQuery;
-
-        function openApp() {
-            if (!appQuery) return;
+        function openApp(args, version) {
+            const appParams = new URLSearchParams({ args });
+            if (version !== null) appParams.set("v", version);
+            const appQuery = appParams.toString();
             window.location.href = isIOS
                 ? `opentextviewer://data?${appQuery}`
                 : `intent://data?${appQuery}#Intent;scheme=opentextviewer;end`;
@@ -70,10 +148,25 @@
             return JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(input));
         }
 
+        function encodeSingleItem(type, item, version) {
+            const bytes = new TextEncoder().encode(JSON.stringify({ t: type, d: [item] }));
+            const data = version === "2" ? pako.gzip(bytes) : bytes;
+            let binary = "";
+            for (const byte of data) binary += String.fromCharCode(byte);
+            const base64 = window.btoa(binary);
+            return version === "2"
+                ? base64.replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "")
+                : base64;
+        }
+
         function updateContent() {
             const importBtn = document.getElementById("importBtn");
             const listDiv = document.getElementById("list");
-            importBtn.innerText = i18next.t("Import");
+            const title = i18next.t("Shared filters");
+            document.documentElement.lang = i18next.resolvedLanguage || "en";
+            document.title = `${title} · TTReader`;
+            document.getElementById("shareTitle").textContent = title;
+            importBtn.textContent = i18next.t("Add all to TTReader");
             const params = new URLSearchParams(window.location.search);
             const version = params.get("v");
             const args = params.get("args");
@@ -88,32 +181,38 @@
                 if (!supportedType || !Array.isArray(payload.d)) {
                     throw new Error("Invalid share payload");
                 }
-                for (const item of payload.d) {
-                    if (!item || typeof item !== "object") continue;
-                    const card = document.createElement("div");
-                    card.className = "card";
-                    card.style = "width: 18rem;margin-right: 10px; margin-top : 10px;";
+                const items = payload.d.filter(item => item && typeof item === "object" && !Array.isArray(item));
+                if (!items.length) throw new Error("Share link contains no items");
+
+                for (const item of items) {
+                    const card = document.createElement("article");
+                    card.className = "rule-card";
                     card.innerHTML = `
-                        <div class="card-body">
-                            <h5 class="card-title"></h5>
-                            <p class="card-text"></p>
-                            <label class="form-check-label"></label>
-                            <input class="form-check-input" type="checkbox">
+                        <h2></h2>
+                        <p class="rule-pattern"><code dir="auto"></code> <span class="replacement">→ <strong dir="auto"></strong></span></p>
+                        <div class="rule-meta">
+                            <span class="rule-kind"></span>
+                            <button type="button"></button>
                         </div>`;
-                    card.querySelector("h5").textContent = item.n ?? "";
-                    card.querySelector("p").textContent = `${item.f} -> ${item.t}`;
-                    card.querySelector("label").textContent = i18next.t("Use regular expressions");
-                    card.querySelector("input").checked = Boolean(item.e);
+                    card.querySelector("h2").textContent = item.n ?? "";
+                    card.querySelector("code").textContent = item.f ?? "";
+                    card.querySelector("strong").textContent = item.t === "" ? '""' : item.t ?? "";
+                    const kind = card.querySelector(".rule-kind");
+                    kind.textContent = item.e ? i18next.t("Use regular expressions") : "";
+                    const button = card.querySelector("button");
+                    button.textContent = i18next.t("Add to TTReader");
+                    button.addEventListener("click", () => {
+                        openApp(encodeSingleItem(payload.t, item, version), version);
+                    });
                     listDiv.appendChild(card);
                 }
-                const appParams = new URLSearchParams({ args });
-                if (version === "2") appParams.set("v", version);
-                appQuery = appParams.toString();
+                importBtn.addEventListener("click", () => openApp(args, version));
                 importBtn.disabled = false;
-                openApp();
             } catch (error) {
                 console.error(error);
-                listDiv.textContent = i18next.t("Invalid share link");
+                const errorMessage = document.getElementById("shareError");
+                errorMessage.textContent = i18next.t("Invalid share link");
+                errorMessage.hidden = false;
             }
         }
 
@@ -147,6 +246,9 @@
                         translation: {
                             "Use regular expressions": "Use regular expressions",
                             "Import": "Import",
+                            "Shared filters": "Shared filters",
+                            "Add to TTReader": "Add to TTReader",
+                            "Add all to TTReader": "Add all to TTReader",
                             "Invalid share link": "Invalid share link"
                         }
                     },
@@ -154,6 +256,9 @@
                         translation: {
                             "Use regular expressions": "정규식 사용",
                             "Import": "가져오기",
+                            "Shared filters": "공유 필터",
+                            "Add to TTReader": "TTReader에 추가",
+                            "Add all to TTReader": "TTReader에 전체 추가",
                             "Invalid share link": "잘못된 공유 링크입니다."
                         }
                     },
@@ -592,8 +697,5 @@
 
 
     </script>
-
-
-    <style>
-    </style>
+    </body>
 </html>

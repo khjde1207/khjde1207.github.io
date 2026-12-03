@@ -54,7 +54,11 @@
     details[open] > summary::after { transform: rotate(225deg); }
     .meta { display: flex; flex-wrap: wrap; gap: .15rem .85rem; margin-top: .3rem; font-size: .875rem; }
     .description { margin-top: .55rem; overflow-wrap: anywhere; }
+    .tag { display: inline-block; margin-inline-start: .35rem; padding: .1rem .55rem; border: 1px solid var(--border); border-radius: 1rem; font-size: .8rem; }
     .post-detail { border-top: 1px solid var(--border); padding: 1rem; }
+    .rule-mapping { display: block; margin: .15rem 0 .5rem; color: var(--muted); }
+    .rule-mapping code { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .rule-error { margin-bottom: .75rem; }
     .rule-list { padding-inline-start: 1.3rem; margin: .45rem 0 1rem; overflow-wrap: anywhere; }
     .status { padding: 1rem; }
     .status p { margin-bottom: .75rem; }
@@ -93,7 +97,7 @@
       <div v-else-if="posts.length === 0" class="status" role="status">{{ copy.empty }}</div>
       <ul v-else class="posts">
         <li v-for="post in posts" :key="post.id" :lang="post.language">
-          <details>
+          <details @toggle="readFilters(post, $event.target.open)">
             <summary>
               <h2>{{ post.title }}</h2>
               <div class="meta">
@@ -104,9 +108,18 @@
               <p class="description">{{ post.description }}</p>
             </summary>
             <div class="post-detail">
-              <strong>{{ copy.filters }} ({{ post.filterNames.length }})</strong>
-              <ul v-if="post.filterNames.length" class="rule-list">
-                <li v-for="(name, index) in post.filterNames" :key="index">{{ name }}</li>
+              <p v-if="post.filterError" class="rule-error" role="status">{{ copy.filterError }}</p>
+              <strong v-else-if="post.filters">{{ copy.filters }} ({{ post.filters.length }})</strong>
+              <ul v-if="post.filters?.length" class="rule-list">
+                <li v-for="(filter, index) in post.filters" :key="index">
+                  {{ filter.name }}
+                  <span v-for="tag in filter.tags" :key="tag" class="tag">{{ tag }}</span>
+                  <span v-if="filter.from !== null && filter.to !== null" class="rule-mapping">
+                    <code dir="auto">{{ filter.from === '' ? '""' : filter.from }}</code>
+                    →
+                    <code dir="auto">{{ filter.to === '' ? '""' : filter.to }}</code>
+                  </span>
+                </li>
               </ul>
               <a class="action" :href="post.url">{{ copy.add }}</a>
             </div>
@@ -116,6 +129,7 @@
     </section>
   </main>
   <script src="https://cdn.jsdelivr.net/npm/vue@3.5.22/dist/vue.global.prod.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js"></script>
   <script>
     const catalogUrl = 'https://khjde1207.github.io/ttreader_datas/user-filter/filter_ko.json';
     const language = /^ko(?:-|$)/i.test(navigator.language) ? 'ko' : 'en';
@@ -127,6 +141,7 @@
           empty: '등록된 사용자 필터가 아직 없습니다.',
           retry: '다시 시도',
           filters: '포함된 필터',
+          filterError: '공유 링크에서 규칙 목록을 읽지 못했습니다.',
           add: 'TTReader에 추가',
         }
       : {
@@ -136,6 +151,7 @@
           empty: 'No user filters have been published yet.',
           retry: 'Try again',
           filters: 'Included filters',
+          filterError: 'Could not read the rules from the share link.',
           add: 'Add to TTReader',
         };
 
@@ -160,6 +176,48 @@
       return null;
     }
 
+    function decodeFilters(shareLink) {
+      const params = new URL(shareLink).searchParams;
+      const args = params.get('args');
+      const version = params.get('v');
+      const maxBytes = 1024 * 1024;
+      if (!args || args.length > maxBytes * 2 || ![null, '1', '2'].includes(version)) {
+        throw new Error('Unsupported share link');
+      }
+
+      const base64 = version === '2' ? args.replace(/-/g, '+').replace(/_/g, '/') : args;
+      const bytes = Uint8Array.from(atob(base64), char => char.charCodeAt(0));
+      const decoder = new TextDecoder('utf-8', { fatal: true });
+      let text;
+      if (version === '2') {
+        const inflater = new pako.Inflate({ windowBits: 31 });
+        const chunks = [];
+        let length = 0;
+        inflater.onData = chunk => {
+          length += chunk.byteLength;
+          if (length > maxBytes) throw new Error('Share payload too large');
+          chunks.push(decoder.decode(chunk, { stream: true }));
+        };
+        if (!inflater.push(bytes, true) || !inflater.ended) throw new Error('Invalid gzip payload');
+        chunks.push(decoder.decode());
+        text = chunks.join('');
+      } else {
+        if (bytes.length > maxBytes) throw new Error('Share payload too large');
+        text = decoder.decode(bytes);
+      }
+
+      const payload = JSON.parse(text);
+      if (payload?.t !== 'f' || !Array.isArray(payload.d)) {
+        throw new Error('Invalid filter payload');
+      }
+      return payload.d.filter(rule => typeof rule?.n === 'string').map(rule => ({
+        name: rule.n.trim(),
+        from: typeof rule.f === 'string' ? rule.f : null,
+        to: typeof rule.t === 'string' ? rule.t : null,
+        tags: typeof rule.g === 'string' ? [...new Set(rule.g.split(/\s+/).filter(Boolean))] : [],
+      }));
+    }
+
     if (!window.Vue) {
       startupStatus.textContent = copy.error;
     } else {
@@ -178,6 +236,14 @@
               return value;
             }
           },
+          readFilters(post, open) {
+            if (!open || post.filters !== null || post.filterError) return;
+            try {
+              post.filters = decodeFilters(post.url);
+            } catch {
+              post.filterError = true;
+            }
+          },
           async load() {
             this.status = 'loading';
             try {
@@ -193,9 +259,8 @@
                 return {
                   ...post,
                   url,
-                  filterNames: Array.isArray(post.filterNames)
-                    ? post.filterNames.filter(name => typeof name === 'string')
-                    : [],
+                  filters: null,
+                  filterError: false,
                 };
               }).filter(Boolean);
               if (catalog.length && !this.posts.length) throw new Error('No valid filter entries');
