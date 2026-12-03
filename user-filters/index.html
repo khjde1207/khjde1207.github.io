@@ -8,39 +8,204 @@
     :root {
       color-scheme: light dark;
       font-family: system-ui, sans-serif;
+      --background: #f5f4f0;
+      --surface: #fff;
+      --ink: #1e282d;
+      --muted: #53636a;
+      --border: #d7deda;
+      --accent: #12645c;
+      --on-accent: #fff;
     }
-    body {
-      margin: 0;
-      line-height: 1.6;
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #141b1c;
+        --surface: #1e292a;
+        --ink: #f1f5f2;
+        --muted: #b5c7c3;
+        --border: #465957;
+        --accent: #9fe3d1;
+        --on-accent: #122c28;
+      }
     }
-    main {
-      max-width: 40rem;
-      margin-inline: auto;
-      padding: clamp(1.25rem, 5vw, 3rem);
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--ink); line-height: 1.6; }
+    main { max-width: 46rem; margin-inline: auto; padding: clamp(1rem, 5vw, 3rem); }
+    header { margin-bottom: 1.5rem; }
+    h1 { margin: 0; font-size: clamp(1.8rem, 6vw, 2.65rem); line-height: 1.2; }
+    h2 { margin: 0; font-size: 1.125rem; }
+    p { margin: 0; }
+    header p, .meta { color: var(--muted); }
+    header p { margin-bottom: .375rem; font-weight: 600; }
+    .posts { display: grid; gap: .75rem; padding: 0; margin: 0; list-style: none; }
+    details, .status { border: 1px solid var(--border); border-radius: .875rem; background: var(--surface); }
+    summary { position: relative; padding: 1rem 3rem 1rem 1rem; cursor: pointer; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: '';
+      position: absolute;
+      top: 1.5rem;
+      right: 1.35rem;
+      width: .55rem;
+      height: .55rem;
+      border-right: 2px solid var(--accent);
+      border-bottom: 2px solid var(--accent);
+      transform: rotate(45deg);
     }
-    h1 {
-      margin: 0 0 1rem;
-      font-size: clamp(1.6rem, 5vw, 2.25rem);
+    details[open] > summary::after { transform: rotate(225deg); }
+    .meta { display: flex; flex-wrap: wrap; gap: .15rem .85rem; margin-top: .3rem; font-size: .875rem; }
+    .description { margin-top: .55rem; overflow-wrap: anywhere; }
+    .post-detail { border-top: 1px solid var(--border); padding: 1rem; }
+    .rule-list { padding-inline-start: 1.3rem; margin: .45rem 0 1rem; overflow-wrap: anywhere; }
+    .status { padding: 1rem; }
+    .status p { margin-bottom: .75rem; }
+    .action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.75rem;
+      padding: .55rem .95rem;
+      border: 0;
+      border-radius: .6rem;
+      background: var(--accent);
+      color: var(--on-accent);
+      font: inherit;
+      font-weight: 650;
+      text-decoration: none;
+      cursor: pointer;
     }
-    p {
-      margin: 0;
-      padding: 1.125rem;
-      border: 1px solid color-mix(in srgb, CanvasText 22%, Canvas);
-      border-radius: 0.75rem;
-    }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    [v-cloak], [hidden] { display: none !important; }
   </style>
 </head>
 <body>
   <main>
-    <h1>사용자 필터</h1>
-    <p>등록된 사용자 필터가 아직 없습니다.</p>
+    <header>
+      <p>TTReader</p>
+      <h1 id="page-title">사용자 필터</h1>
+    </header>
+    <p id="startup-status" class="status" role="status">필터 목록을 불러오는 중입니다.</p>
+    <section id="filter-app" aria-labelledby="page-title" v-cloak>
+      <div v-if="status === 'loading'" class="status" role="status">{{ copy.loading }}</div>
+      <div v-else-if="status === 'error'" class="status" role="status">
+        <p>{{ copy.error }}</p>
+        <button class="action" type="button" @click="load">{{ copy.retry }}</button>
+      </div>
+      <div v-else-if="posts.length === 0" class="status" role="status">{{ copy.empty }}</div>
+      <ul v-else class="posts">
+        <li v-for="post in posts" :key="post.id" :lang="post.language">
+          <details>
+            <summary>
+              <h2>{{ post.title }}</h2>
+              <div class="meta">
+                <span>{{ post.nickname }}</span>
+                <time :datetime="post.date">{{ post.date }}</time>
+                <span>{{ languageName(post.language) }}</span>
+              </div>
+              <p class="description">{{ post.description }}</p>
+            </summary>
+            <div class="post-detail">
+              <strong>{{ copy.filters }} ({{ post.filterNames.length }})</strong>
+              <ul v-if="post.filterNames.length" class="rule-list">
+                <li v-for="(name, index) in post.filterNames" :key="index">{{ name }}</li>
+              </ul>
+              <a class="action" :href="post.url">{{ copy.add }}</a>
+            </div>
+          </details>
+        </li>
+      </ul>
+    </section>
   </main>
+  <script src="https://cdn.jsdelivr.net/npm/vue@3.5.22/dist/vue.global.prod.js"></script>
   <script>
-    if (!/^ko(?:-|$)/i.test(navigator.language)) {
-      document.documentElement.lang = 'en';
-      document.title = 'User filters · TTReader';
-      document.querySelector('h1').textContent = 'User filters';
-      document.querySelector('main p').textContent = 'No user filters have been published yet.';
+    const catalogUrl = 'https://khjde1207.github.io/ttreader_datas/user-filter/filter_ko.json';
+    const language = /^ko(?:-|$)/i.test(navigator.language) ? 'ko' : 'en';
+    const copy = language === 'ko'
+      ? {
+          title: '사용자 필터',
+          loading: '필터 목록을 불러오는 중입니다.',
+          error: '필터 목록을 불러오지 못했습니다.',
+          empty: '등록된 사용자 필터가 아직 없습니다.',
+          retry: '다시 시도',
+          filters: '포함된 필터',
+          add: 'TTReader에 추가',
+        }
+      : {
+          title: 'User filters',
+          loading: 'Loading user filters.',
+          error: 'Could not load the filter list.',
+          empty: 'No user filters have been published yet.',
+          retry: 'Try again',
+          filters: 'Included filters',
+          add: 'Add to TTReader',
+        };
+
+    document.documentElement.lang = language;
+    document.title = copy.title + ' · TTReader';
+    document.getElementById('page-title').textContent = copy.title;
+    const startupStatus = document.getElementById('startup-status');
+
+    function shareUrl(value) {
+      if (typeof value !== 'string') return null;
+      try {
+        const url = new URL(value);
+        if (url.origin === 'https://khjde1207.github.io' &&
+            url.pathname === '/deeplink/' &&
+            !url.username && !url.password &&
+            url.searchParams.get('args')) {
+          return url.href;
+        }
+      } catch {
+        return null;
+      }
+      return null;
+    }
+
+    if (!window.Vue) {
+      startupStatus.textContent = copy.error;
+    } else {
+      const languageNames = new Intl.DisplayNames([language], { type: 'language' });
+      Vue.createApp({
+        data: () => ({ copy, status: 'loading', posts: [] }),
+        mounted() {
+          startupStatus.hidden = true;
+          this.load();
+        },
+        methods: {
+          languageName(value) {
+            try {
+              return languageNames.of(value);
+            } catch {
+              return value;
+            }
+          },
+          async load() {
+            this.status = 'loading';
+            try {
+              const response = await fetch(catalogUrl, { cache: 'no-cache' });
+              if (!response.ok) throw new Error('Catalog HTTP ' + response.status);
+              const catalog = await response.json();
+              if (!Array.isArray(catalog)) throw new Error('Invalid filter catalog');
+              this.posts = catalog.map(post => {
+                const url = shareUrl(post?.url);
+                if (!url || typeof post.id !== 'string' || typeof post.title !== 'string') {
+                  return null;
+                }
+                return {
+                  ...post,
+                  url,
+                  filterNames: Array.isArray(post.filterNames)
+                    ? post.filterNames.filter(name => typeof name === 'string')
+                    : [],
+                };
+              }).filter(Boolean);
+              if (catalog.length && !this.posts.length) throw new Error('No valid filter entries');
+              this.status = 'ready';
+            } catch {
+              this.status = 'error';
+            }
+          },
+        },
+      }).mount('#filter-app');
     }
   </script>
 </body>
