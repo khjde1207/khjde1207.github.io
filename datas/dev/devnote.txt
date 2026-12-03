@@ -1,161 +1,188 @@
 <ar>
-- أصلحنا أخطاء في القارئ.
-- أصلحنا أخطاء في ميزة تحويل النص إلى كلام.
-- أصلحنا أخطاء أخرى.
+- تم إصلاح مشكلة عدم التعرّف على بعض فواصل الأسطر.
+- أُضيف خيار لبدء تحويل النص إلى كلام تلقائيًا عند فتح التطبيق.
+- تم تحسين واجهة تكرار التشغيل.
+- تم إصلاح أخطاء وتحسين واجهة المستخدم.
 </ar>
 
 <de-DE>
-- Fehler im Reader behoben.
-- Fehler bei der Sprachausgabe behoben.
-- Weitere Fehler behoben.
+- Ein Fehler bei der Erkennung bestimmter Zeilenumbrüche wurde behoben.
+- Die Sprachausgabe kann jetzt beim Öffnen der App automatisch starten.
+- Die Bedienoberfläche für die Wiederholfunktion wurde verbessert.
+- Fehler wurden behoben und die Benutzeroberfläche wurde verbessert.
 </de-DE>
 
 <en-US>
-- Fixed bugs in the viewer.
-- Fixed text-to-speech bugs.
-- Fixed other bugs.
+- Fixed an issue where some line breaks were not recognized.
+- Added an option to start text-to-speech automatically when the app opens.
+- Improved the repeat playback interface.
+- Fixed bugs and improved the UI.
 </en-US>
 
 <es-ES>
-- Se corrigieron errores del visor.
-- Se corrigieron errores de la función de lectura en voz alta.
-- Se corrigieron otros errores.
+- Se ha corregido un problema que impedía reconocer algunos saltos de línea.
+- Ya se puede iniciar automáticamente la lectura en voz alta al abrir la aplicación.
+- Se ha mejorado la interfaz de repetición.
+- Se han corregido errores y se ha mejorado la interfaz.
 </es-ES>
 
 <fa>
-- اشکال‌های نمایشگر برطرف شدند.
-- اشکال‌های تبدیل متن به گفتار برطرف شدند.
-- اشکال‌های دیگری برطرف شدند.
+- مشکل شناسایی نشدن برخی شکست‌های خط برطرف شد.
+- گزینهٔ شروع خودکار خواندن متن با صدای بلند هنگام باز کردن برنامه اضافه شد.
+- رابط پخش تکراری بهبود یافت.
+- خطاها برطرف شدند و رابط کاربری بهبود یافت.
 </fa>
 
 <fil>
-- Inayos ang mga error sa viewer.
-- Inayos ang mga error sa pagbasa ng teksto nang malakas.
-- Inayos ang iba pang mga error.
+- Inayos ang problema kung saan hindi nakikilala ang ilang line break.
+- Nagdagdag ng opsyon para awtomatikong magbasa nang malakas sa pagbukas ng app.
+- Pinahusay ang interface para sa paulit-ulit na pag-play.
+- Inayos ang mga bug at pinahusay ang interface.
 </fil>
 
 <fr-FR>
-- Correction de bugs dans la liseuse.
-- Correction de bugs dans la synthèse vocale.
-- Correction d’autres bugs.
+- Correction d’un problème de détection de certains sauts de ligne.
+- Ajout d’une option pour lancer automatiquement la lecture à voix haute à l’ouverture de l’app.
+- Amélioration de l’interface de lecture en boucle.
+- Corrections de bugs et améliorations de l’interface.
 </fr-FR>
 
 <hi-IN>
-- व्यूअर की समस्याएँ ठीक की गईं।
-- टेक्स्ट को आवाज़ में पढ़ने की सुविधा की समस्याएँ ठीक की गईं।
-- अन्य समस्याएँ ठीक की गईं।
+- कुछ पंक्ति विरामों की पहचान न होने की समस्या ठीक की गई।
+- ऐप खोलते ही टेक्स्ट को आवाज़ में पढ़ने की सुविधा अपने आप शुरू करने का विकल्प जोड़ा गया।
+- दोहराकर चलाने का इंटरफ़ेस बेहतर किया गया।
+- बग ठीक किए गए और यूज़र इंटरफ़ेस बेहतर किया गया।
 </hi-IN>
 
 <id>
-- Memperbaiki bug pada penampil.
-- Memperbaiki bug pada fitur pembacaan teks.
-- Memperbaiki bug lainnya.
+- Memperbaiki masalah yang membuat beberapa pemisah baris tidak dikenali.
+- Menambahkan opsi untuk memulai pembacaan teks otomatis saat aplikasi dibuka.
+- Meningkatkan antarmuka pemutaran ulang.
+- Memperbaiki bug dan meningkatkan antarmuka pengguna.
 </id>
 
 <it-IT>
-- Risolti alcuni problemi nel visualizzatore.
-- Risolti alcuni problemi con la sintesi vocale.
-- Risolti altri problemi.
+- Risolto un problema che impediva il riconoscimento di alcune interruzioni di riga.
+- Aggiunta un’opzione per avviare automaticamente la lettura vocale all’apertura dell’app.
+- Migliorata l’interfaccia per la riproduzione in ripetizione.
+- Corretti alcuni bug e migliorata l’interfaccia.
 </it-IT>
 
 <ja-JP>
-- ビューアーの不具合を修正しました。
-- 読み上げ機能の不具合を修正しました。
-- その他の不具合を修正しました。
+- 一部の改行が認識されない問題を修正しました。
+- アプリ起動時に音声読み上げを自動で開始する機能を追加しました。
+- リピート再生の画面を改善しました。
+- 不具合を修正し、UIを改善しました。
 </ja-JP>
 
 <ko-KR>
-- 뷰어 오류를 수정했습니다.
-- 텍스트 음성 변환(TTS) 오류를 수정했습니다.
-- 기타 버그를 수정했습니다.
+- 특정 줄바꿈 형식이 인식되지 않는 문제를 수정했습니다.
+- 앱 실행 시 TTS를 자동으로 재생하는 기능을 추가했습니다.
+- 반복 재생 화면을 개선했습니다.
+- 버그를 수정하고 UI를 개선했습니다.
 </ko-KR>
 
 <mn-MN>
-- Уншигчийн алдааг зассан.
-- Текстийг дуугаар унших функцийн алдааг зассан.
-- Бусад алдааг зассан.
+- Зарим мөр шилжих тэмдэгтийг танихгүй байсан алдааг заслаа.
+- Аппыг нээхэд текстийг дуугаар уншихыг автоматаар эхлүүлэх сонголт нэмлээ.
+- Давтан тоглуулах интерфэйсийг сайжрууллаа.
+- Алдааг засаж, хэрэглэгчийн интерфэйсийг сайжрууллаа.
 </mn-MN>
 
 <ms-MY>
-- Membaiki pepijat pada pemapar.
-- Membaiki pepijat pada ciri teks kepada pertuturan.
-- Membaiki pepijat lain.
+- Membaiki masalah yang menyebabkan sesetengah pemisah baris tidak dikesan.
+- Menambah pilihan untuk memulakan bacaan teks secara automatik apabila aplikasi dibuka.
+- Menambah baik antara muka main semula berulang.
+- Membaiki pepijat dan menambah baik antara muka pengguna.
 </ms-MY>
 
 <nl-NL>
-- Fouten in de lezer opgelost.
-- Fouten in de voorleesfunctie opgelost.
-- Andere fouten opgelost.
+- Een probleem opgelost waarbij sommige regeleinden niet werden herkend.
+- Een optie toegevoegd om tekst automatisch te laten voorlezen bij het openen van de app.
+- De bediening voor herhaald afspelen verbeterd.
+- Bugs opgelost en de interface verbeterd.
 </nl-NL>
 
 <no-NO>
-- Rettet feil i leseren.
-- Rettet feil i opplesingsfunksjonen.
-- Rettet andre feil.
+- Rettet et problem der enkelte linjeskift ikke ble gjenkjent.
+- Lagt til et valg for å starte høytlesing automatisk når appen åpnes.
+- Forbedret grensesnittet for gjentatt avspilling.
+- Rettet feil og forbedret brukergrensesnittet.
 </no-NO>
 
 <pl-PL>
-- Naprawiono błędy w czytniku.
-- Naprawiono błędy w funkcji czytania na głos.
-- Naprawiono inne błędy.
+- Naprawiono problem z rozpoznawaniem niektórych podziałów wierszy.
+- Dodano opcję automatycznego uruchamiania czytania na głos po otwarciu aplikacji.
+- Ulepszono interfejs odtwarzania w pętli.
+- Naprawiono błędy i ulepszono interfejs.
 </pl-PL>
 
 <pt-BR>
-- Corrigimos erros no visualizador.
-- Corrigimos erros na leitura em voz alta.
-- Corrigimos outros erros.
+- Corrigimos um problema que impedia o reconhecimento de algumas quebras de linha.
+- Adicionamos uma opção para iniciar automaticamente a leitura em voz alta ao abrir o app.
+- Melhoramos a interface da reprodução em repetição.
+- Corrigimos bugs e melhoramos a interface.
 </pt-BR>
 
 <ro>
-- Am remediat erori în vizualizator.
-- Am remediat erori în funcția de citire cu voce tare.
-- Am remediat alte erori.
+- Am remediat o problemă care împiedica recunoașterea anumitor întreruperi de rând.
+- Am adăugat o opțiune de pornire automată a citirii cu voce tare la deschiderea aplicației.
+- Am îmbunătățit interfața pentru redarea repetată.
+- Am remediat erori și am îmbunătățit interfața.
 </ro>
 
 <ru-RU>
-- Исправлены ошибки в режиме чтения.
-- Исправлены ошибки в функции озвучивания текста.
-- Исправлены другие ошибки.
+- Исправлена ошибка, из-за которой некоторые переводы строк не распознавались.
+- Добавлена возможность автоматически запускать чтение вслух при открытии приложения.
+- Улучшен интерфейс повторного воспроизведения.
+- Исправлены ошибки и улучшен интерфейс.
 </ru-RU>
 
 <th>
-- แก้ไขข้อผิดพลาดในตัวอ่าน
-- แก้ไขข้อผิดพลาดของฟีเจอร์อ่านออกเสียง
-- แก้ไขข้อผิดพลาดอื่น ๆ
+- แก้ไขปัญหาที่แอปไม่รู้จักการขึ้นบรรทัดใหม่บางรูปแบบ
+- เพิ่มตัวเลือกให้เริ่มอ่านออกเสียงโดยอัตโนมัติเมื่อเปิดแอป
+- ปรับปรุงหน้าจอการเล่นซ้ำ
+- แก้ไขข้อบกพร่องและปรับปรุงอินเทอร์เฟซ
 </th>
 
 <tr-TR>
-- Görüntüleyicideki hatalar giderildi.
-- Metni sesli okuma özelliğindeki hatalar giderildi.
-- Diğer hatalar giderildi.
+- Bazı satır sonlarının algılanmamasına neden olan sorun düzeltildi.
+- Uygulama açıldığında sesli okumayı otomatik başlatma seçeneği eklendi.
+- Tekrarlı oynatma arayüzü iyileştirildi.
+- Hatalar düzeltildi ve kullanıcı arayüzü iyileştirildi.
 </tr-TR>
 
 <uk>
-- Виправлено помилки в режимі читання.
-- Виправлено помилки у функції озвучування тексту.
-- Виправлено інші помилки.
+- Виправлено помилку, через яку деякі розриви рядків не розпізнавалися.
+- Додано можливість автоматично запускати читання вголос під час відкриття застосунку.
+- Покращено інтерфейс повторного відтворення.
+- Виправлено помилки та покращено інтерфейс.
 </uk>
 
 <vi>
-- Đã sửa lỗi trong trình đọc.
-- Đã sửa lỗi ở tính năng đọc văn bản thành tiếng.
-- Đã sửa các lỗi khác.
+- Đã sửa lỗi không nhận diện được một số kiểu xuống dòng.
+- Đã thêm tùy chọn tự động đọc văn bản thành tiếng khi mở ứng dụng.
+- Đã cải thiện giao diện phát lặp lại.
+- Đã sửa lỗi và cải thiện giao diện.
 </vi>
 
 <zh-CN>
-- 修复了阅读器中的问题。
-- 修复了文本朗读功能的问题。
-- 修复了其他问题。
+- 修复了部分换行符无法识别的问题。
+- 新增打开应用时自动开始朗读的选项。
+- 改进了循环播放界面。
+- 修复了错误并改进了界面。
 </zh-CN>
 
 <zh-HK>
-- 修正了閱讀器的問題。
-- 修正了文字朗讀功能的問題。
-- 修正了其他問題。
+- 修正無法辨識部分換行符號的問題。
+- 新增開啟應用程式時自動開始朗讀的選項。
+- 改善重複播放介面。
+- 修正錯誤並改善使用者介面。
 </zh-HK>
 
 <zh-TW>
-- 修正了閱讀器的問題。
-- 修正了文字朗讀功能的問題。
-- 修正了其他問題。
+- 修正部分換行符號無法辨識的問題。
+- 新增開啟 App 時自動開始朗讀的選項。
+- 改善重複播放介面。
+- 修正錯誤並改善介面。
 </zh-TW>
