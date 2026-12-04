@@ -1,188 +1,242 @@
 <ar>
-- تم إصلاح مشكلة عدم التعرّف على بعض فواصل الأسطر.
-- أُضيف خيار لبدء تحويل النص إلى كلام تلقائيًا عند فتح التطبيق.
-- تم تحسين واجهة تكرار التشغيل.
-- تم إصلاح أخطاء وتحسين واجهة المستخدم.
+- إصلاح حجب محرر الإشارات المرجعية بلوحة المفاتيح في القارئ.
+- إصلاح تجاهل الضغط المطوّل على الاختصار في إعدادات وحدة التحكم.
+- تصحيح انزياح التمييز بمقدار حرف في بعض الملفات.
+- حفظ آخر موضع قراءة عند إيقاف القراءة الصوتية.
+- تقليل تكرار إشعارات التحديث.
+- إصلاح اقتطاع شريط الأدوات عند الحواف العلوية المستديرة في وضع ملء الشاشة.
 </ar>
 
 <de-DE>
-- Ein Fehler bei der Erkennung bestimmter Zeilenumbrüche wurde behoben.
-- Die Sprachausgabe kann jetzt beim Öffnen der App automatisch starten.
-- Die Bedienoberfläche für die Wiederholfunktion wurde verbessert.
-- Fehler wurden behoben und die Benutzeroberfläche wurde verbessert.
+- Die Tastatur verdeckt die Lesezeichenbearbeitung im Reader nicht mehr.
+- Langes Drücken von Tastenkürzeln wird in den Controller-Einstellungen erkannt.
+- Um ein Zeichen versetzte Markierungen in einigen Dateien korrigiert.
+- Beim Stoppen der Sprachausgabe wird die letzte Leseposition gespeichert.
+- Update-Hinweise erscheinen seltener.
+- Die abgerundeten oberen Ecken schneiden die Werkzeugleiste im Vollbild nicht mehr ab.
 </de-DE>
 
 <en-US>
-- Fixed an issue where some line breaks were not recognized.
-- Added an option to start text-to-speech automatically when the app opens.
-- Improved the repeat playback interface.
-- Fixed bugs and improved the UI.
+- Fixed the keyboard covering the bookmark editor in the reader.
+- Fixed ignored shortcut holds in controller settings.
+- Fixed highlights shifted by one character in some files.
+- Saves the last reading position when text-to-speech stops.
+- Shows update reminders less often.
+- Fixed the fullscreen toolbar being clipped by rounded top corners.
 </en-US>
 
 <es-ES>
-- Se ha corregido un problema que impedía reconocer algunos saltos de línea.
-- Ya se puede iniciar automáticamente la lectura en voz alta al abrir la aplicación.
-- Se ha mejorado la interfaz de repetición.
-- Se han corregido errores y se ha mejorado la interfaz.
+- Se corrigió el teclado que tapaba el editor de marcadores del lector.
+- Se corrigió la pulsación prolongada de atajos en los ajustes del mando.
+- Se corrigieron resaltados desplazados un carácter en algunos archivos.
+- Se guarda la última posición de lectura al detener la lectura en voz alta.
+- Los avisos de actualización aparecen con menos frecuencia.
+- Se corrigió el recorte de la barra de herramientas por las esquinas superiores redondeadas en pantalla completa.
 </es-ES>
 
 <fa>
-- مشکل شناسایی نشدن برخی شکست‌های خط برطرف شد.
-- گزینهٔ شروع خودکار خواندن متن با صدای بلند هنگام باز کردن برنامه اضافه شد.
-- رابط پخش تکراری بهبود یافت.
-- خطاها برطرف شدند و رابط کاربری بهبود یافت.
+- رفع پوشانده شدن ویرایشگر نشانک در کتاب‌خوان توسط صفحه‌کلید.
+- رفع نادیده گرفتن نگه‌داشتن کلید میان‌بر در تنظیمات کنترلر.
+- اصلاح جابه‌جایی یک‌حرفی هایلایت در برخی فایل‌ها.
+- ذخیره آخرین موقعیت خواندن هنگام توقف خواندن صوتی.
+- کاهش تکرار اعلان‌های به‌روزرسانی.
+- رفع بریده شدن نوار ابزار در گوشه‌های گرد بالای صفحه در حالت تمام‌صفحه.
 </fa>
 
 <fil>
-- Inayos ang problema kung saan hindi nakikilala ang ilang line break.
-- Nagdagdag ng opsyon para awtomatikong magbasa nang malakas sa pagbukas ng app.
-- Pinahusay ang interface para sa paulit-ulit na pag-play.
-- Inayos ang mga bug at pinahusay ang interface.
+- Inayos ang pagtakip ng keyboard sa editor ng bookmark sa reader.
+- Inayos ang matagal na pagpindot sa shortcut na hindi kinikilala sa mga setting ng controller.
+- Inayos ang highlight na lihis ng isang character sa ilang file.
+- Sine-save ang huling posisyon ng pagbabasa kapag itinigil ang text-to-speech.
+- Hindi na gaanong madalas ang mga paalala sa update.
+- Inayos ang pagkaputol ng fullscreen toolbar sa mga bilugang sulok sa itaas.
 </fil>
 
 <fr-FR>
-- Correction d’un problème de détection de certains sauts de ligne.
-- Ajout d’une option pour lancer automatiquement la lecture à voix haute à l’ouverture de l’app.
-- Amélioration de l’interface de lecture en boucle.
-- Corrections de bugs et améliorations de l’interface.
+- Le clavier ne masque plus l’éditeur de signets dans le lecteur.
+- Les appuis longs sur les raccourcis sont reconnus dans les réglages de la manette.
+- Correction des surlignages décalés d’un caractère dans certains fichiers.
+- La dernière position de lecture est enregistrée à l’arrêt de la synthèse vocale.
+- Les rappels de mise à jour sont moins fréquents.
+- La barre d’outils n’est plus rognée par les coins supérieurs arrondis en plein écran.
 </fr-FR>
 
 <hi-IN>
-- कुछ पंक्ति विरामों की पहचान न होने की समस्या ठीक की गई।
-- ऐप खोलते ही टेक्स्ट को आवाज़ में पढ़ने की सुविधा अपने आप शुरू करने का विकल्प जोड़ा गया।
-- दोहराकर चलाने का इंटरफ़ेस बेहतर किया गया।
-- बग ठीक किए गए और यूज़र इंटरफ़ेस बेहतर किया गया।
+- रीडर में बुकमार्क संपादक को कीबोर्ड से ढकने की समस्या ठीक की।
+- कंट्रोलर सेटिंग में शॉर्टकट देर तक दबाने पर अब उसकी पहचान होती है।
+- कुछ फ़ाइलों में हाइलाइट का एक वर्ण खिसकना ठीक किया।
+- टेक्स्ट-टू-स्पीच रुकने पर पढ़ने की अंतिम जगह सेव होती है।
+- अपडेट की सूचनाएँ अब कम बार दिखती हैं।
+- फ़ुल स्क्रीन में ऊपर के गोल कोनों से टूलबार कटने की समस्या ठीक की।
 </hi-IN>
 
 <id>
-- Memperbaiki masalah yang membuat beberapa pemisah baris tidak dikenali.
-- Menambahkan opsi untuk memulai pembacaan teks otomatis saat aplikasi dibuka.
-- Meningkatkan antarmuka pemutaran ulang.
-- Memperbaiki bug dan meningkatkan antarmuka pengguna.
+- Memperbaiki editor penanda yang tertutup papan ketik di pembaca.
+- Memperbaiki pintasan yang tidak terdeteksi saat ditekan lama di pengaturan pengontrol.
+- Memperbaiki sorotan yang bergeser satu karakter pada beberapa berkas.
+- Menyimpan posisi baca terakhir saat pembacaan suara dihentikan.
+- Pengingat pembaruan muncul lebih jarang.
+- Memperbaiki bilah alat layar penuh yang terpotong oleh sudut atas yang membulat.
 </id>
 
 <it-IT>
-- Risolto un problema che impediva il riconoscimento di alcune interruzioni di riga.
-- Aggiunta un’opzione per avviare automaticamente la lettura vocale all’apertura dell’app.
-- Migliorata l’interfaccia per la riproduzione in ripetizione.
-- Corretti alcuni bug e migliorata l’interfaccia.
+- Corretta la sovrapposizione della tastiera all’editor dei segnalibri nel lettore.
+- Corretta la pressione prolungata delle scorciatoie nelle impostazioni del controller.
+- Corrette le evidenziazioni spostate di un carattere in alcuni file.
+- La posizione di lettura viene salvata all’arresto della sintesi vocale.
+- Gli avvisi di aggiornamento sono meno frequenti.
+- Corretta la barra degli strumenti tagliata dagli angoli superiori arrotondati a schermo intero.
 </it-IT>
 
 <ja-JP>
-- 一部の改行が認識されない問題を修正しました。
-- アプリ起動時に音声読み上げを自動で開始する機能を追加しました。
-- リピート再生の画面を改善しました。
-- 不具合を修正し、UIを改善しました。
+- ビューアでしおりの編集画面がキーボードに隠れる問題を修正しました。
+- コントローラー設定でショートカットキーの長押しが無視される問題を修正しました。
+- 一部のファイルでハイライト位置が1文字ずれる問題を修正しました。
+- 読み上げの停止時に、最後に読んだ位置を保存するようにしました。
+- アップデート通知の表示頻度を減らしました。
+- 全画面時に上部の丸い角でツールバーが切れる問題を修正しました。
 </ja-JP>
 
 <ko-KR>
-- 특정 줄바꿈 형식이 인식되지 않는 문제를 수정했습니다.
-- 앱 실행 시 TTS를 자동으로 재생하는 기능을 추가했습니다.
-- 반복 재생 화면을 개선했습니다.
-- 버그를 수정하고 UI를 개선했습니다.
+- 뷰어에서 북마크 편집 화면이 키보드에 가려지는 문제를 수정했습니다.
+- 컨트롤러 설정에서 단축키 길게 누르기가 무시되는 문제를 수정했습니다.
+- 일부 파일에서 하이라이트가 한 글자씩 어긋나는 문제를 수정했습니다.
+- TTS를 정지하면 마지막으로 읽은 위치를 저장합니다.
+- 업데이트 알림이 반복해서 표시되는 빈도를 줄였습니다.
+- 전체 화면에서 위쪽 모서리의 둥근 부분에 툴바가 잘리는 문제를 수정했습니다.
 </ko-KR>
 
 <mn-MN>
-- Зарим мөр шилжих тэмдэгтийг танихгүй байсан алдааг заслаа.
-- Аппыг нээхэд текстийг дуугаар уншихыг автоматаар эхлүүлэх сонголт нэмлээ.
-- Давтан тоглуулах интерфэйсийг сайжрууллаа.
-- Алдааг засаж, хэрэглэгчийн интерфэйсийг сайжрууллаа.
+- Уншигч дээр дэлгэцийн гар хавчуурга засах хэсгийг халхалдаг алдааг заслаа.
+- Удирдлагын тохиргоонд товчлолын товчийг удаан дарахад танихгүй байсныг заслаа.
+- Зарим файлд тодруулга нэг тэмдэгтээр зөрөх алдааг заслаа.
+- Дуугаар уншихыг зогсооход сүүлд уншсан байрлалыг хадгална.
+- Шинэчлэлийн мэдэгдэл цөөн давтагдана.
+- Бүтэн дэлгэцийн горимд дээд дугуй буланд хэрэгслийн мөр таслагдах алдааг заслаа.
 </mn-MN>
 
 <ms-MY>
-- Membaiki masalah yang menyebabkan sesetengah pemisah baris tidak dikesan.
-- Menambah pilihan untuk memulakan bacaan teks secara automatik apabila aplikasi dibuka.
-- Menambah baik antara muka main semula berulang.
-- Membaiki pepijat dan menambah baik antara muka pengguna.
+- Membaiki editor penanda buku yang terlindung oleh papan kekunci dalam pembaca.
+- Membaiki pintasan yang tidak dikesan apabila ditekan lama dalam tetapan pengawal.
+- Membaiki sorotan yang tersasar satu aksara dalam sesetengah fail.
+- Kedudukan bacaan terakhir disimpan apabila bacaan suara dihentikan.
+- Peringatan kemas kini dipaparkan kurang kerap.
+- Membaiki bar alat yang terpotong oleh bucu atas yang bulat dalam skrin penuh.
 </ms-MY>
 
 <nl-NL>
-- Een probleem opgelost waarbij sommige regeleinden niet werden herkend.
-- Een optie toegevoegd om tekst automatisch te laten voorlezen bij het openen van de app.
-- De bediening voor herhaald afspelen verbeterd.
-- Bugs opgelost en de interface verbeterd.
+- Het toetsenbord bedekt de bladwijzereditor in de lezer niet meer.
+- Lang indrukken van sneltoetsen werkt weer in de controllerinstellingen.
+- Markeringen die in sommige bestanden één teken verschoven, zijn gecorrigeerd.
+- Bij het stoppen met voorlezen wordt de laatste leespositie opgeslagen.
+- Updatemeldingen verschijnen minder vaak.
+- Afgeronde bovenhoeken snijden de werkbalk op volledig scherm niet meer af.
 </nl-NL>
 
 <no-NO>
-- Rettet et problem der enkelte linjeskift ikke ble gjenkjent.
-- Lagt til et valg for å starte høytlesing automatisk når appen åpnes.
-- Forbedret grensesnittet for gjentatt avspilling.
-- Rettet feil og forbedret brukergrensesnittet.
+- Tastaturet dekker ikke lenger bokmerkeredigeringen i leseren.
+- Langt trykk på hurtigtaster registreres nå i kontrollerinnstillingene.
+- Rettet markeringer som var forskjøvet ett tegn i enkelte filer.
+- Siste leseposisjon lagres når høytlesingen stoppes.
+- Oppdateringsvarsler vises sjeldnere.
+- Verktøylinjen i fullskjerm klippes ikke lenger av de avrundede hjørnene øverst.
 </no-NO>
 
 <pl-PL>
-- Naprawiono problem z rozpoznawaniem niektórych podziałów wierszy.
-- Dodano opcję automatycznego uruchamiania czytania na głos po otwarciu aplikacji.
-- Ulepszono interfejs odtwarzania w pętli.
-- Naprawiono błędy i ulepszono interfejs.
+- Klawiatura nie zasłania już edytora zakładek w czytniku.
+- Długie naciśnięcie skrótu działa w ustawieniach kontrolera.
+- Poprawiono wyróżnienia przesunięte o jeden znak w niektórych plikach.
+- Po zatrzymaniu czytania na głos zapisywana jest ostatnia pozycja.
+- Powiadomienia o aktualizacjach pojawiają się rzadziej.
+- Zaokrąglone górne rogi nie przycinają już paska narzędzi w trybie pełnoekranowym.
 </pl-PL>
 
 <pt-BR>
-- Corrigimos um problema que impedia o reconhecimento de algumas quebras de linha.
-- Adicionamos uma opção para iniciar automaticamente a leitura em voz alta ao abrir o app.
-- Melhoramos a interface da reprodução em repetição.
-- Corrigimos bugs e melhoramos a interface.
+- O teclado não cobre mais o editor de marcadores no leitor.
+- O toque prolongado em atalhos voltou a funcionar nas configurações do controle.
+- Corrigimos destaques deslocados em um caractere em alguns arquivos.
+- A última posição de leitura é salva ao parar a leitura em voz alta.
+- Os avisos de atualização aparecem com menos frequência.
+- Os cantos superiores arredondados não cortam mais a barra de ferramentas em tela cheia.
 </pt-BR>
 
 <ro>
-- Am remediat o problemă care împiedica recunoașterea anumitor întreruperi de rând.
-- Am adăugat o opțiune de pornire automată a citirii cu voce tare la deschiderea aplicației.
-- Am îmbunătățit interfața pentru redarea repetată.
-- Am remediat erori și am îmbunătățit interfața.
+- Tastatura nu mai acoperă editorul de marcaje în cititor.
+- Apăsările lungi pe scurtături sunt detectate în setările controlerului.
+- Am corectat evidențierile decalate cu un caracter în unele fișiere.
+- Ultima poziție de lectură se salvează când se oprește citirea vocală.
+- Notificările de actualizare apar mai rar.
+- Colțurile rotunjite de sus nu mai taie bara de instrumente în modul ecran complet.
 </ro>
 
 <ru-RU>
-- Исправлена ошибка, из-за которой некоторые переводы строк не распознавались.
-- Добавлена возможность автоматически запускать чтение вслух при открытии приложения.
-- Улучшен интерфейс повторного воспроизведения.
-- Исправлены ошибки и улучшен интерфейс.
+- Клавиатура больше не закрывает редактор закладок в читалке.
+- Долгое нажатие клавиши теперь распознаётся в настройках контроллера.
+- Исправлено смещение выделения на один символ в некоторых файлах.
+- При остановке озвучивания сохраняется последняя позиция чтения.
+- Уведомления об обновлении появляются реже.
+- Скруглённые верхние углы больше не обрезают панель инструментов в полноэкранном режиме.
 </ru-RU>
 
 <th>
-- แก้ไขปัญหาที่แอปไม่รู้จักการขึ้นบรรทัดใหม่บางรูปแบบ
-- เพิ่มตัวเลือกให้เริ่มอ่านออกเสียงโดยอัตโนมัติเมื่อเปิดแอป
-- ปรับปรุงหน้าจอการเล่นซ้ำ
-- แก้ไขข้อบกพร่องและปรับปรุงอินเทอร์เฟซ
+- แก้ปัญหาแป้นพิมพ์บังหน้าจอแก้ไขบุ๊กมาร์กในโหมดอ่าน
+- แก้ปัญหาการกดปุ่มลัดค้างไม่ทำงานในการตั้งค่าคอนโทรลเลอร์
+- แก้ตำแหน่งไฮไลต์ที่คลาดหนึ่งอักขระในบางไฟล์
+- บันทึกตำแหน่งที่อ่านล่าสุดเมื่อหยุดการอ่านออกเสียง
+- ลดความถี่ในการแจ้งเตือนอัปเดต
+- แก้แถบเครื่องมือถูกตัดตรงมุมโค้งด้านบนในโหมดเต็มหน้าจอ
 </th>
 
 <tr-TR>
-- Bazı satır sonlarının algılanmamasına neden olan sorun düzeltildi.
-- Uygulama açıldığında sesli okumayı otomatik başlatma seçeneği eklendi.
-- Tekrarlı oynatma arayüzü iyileştirildi.
-- Hatalar düzeltildi ve kullanıcı arayüzü iyileştirildi.
+- Okuyucuda klavyenin yer imi düzenleyicisini kapatması düzeltildi.
+- Denetleyici ayarlarında kısayola uzun basmanın algılanmaması düzeltildi.
+- Bazı dosyalarda bir karakter kayan vurgular düzeltildi.
+- Sesli okuma durdurulduğunda son okuma konumu kaydediliyor.
+- Güncelleme bildirimleri daha seyrek gösteriliyor.
+- Tam ekranda araç çubuğunun yuvarlak üst köşelerde kesilmesi düzeltildi.
 </tr-TR>
 
 <uk>
-- Виправлено помилку, через яку деякі розриви рядків не розпізнавалися.
-- Додано можливість автоматично запускати читання вголос під час відкриття застосунку.
-- Покращено інтерфейс повторного відтворення.
-- Виправлено помилки та покращено інтерфейс.
+- Клавіатура більше не перекриває редактор закладок у читанці.
+- Тривале натискання клавіш швидкого доступу тепер розпізнається в налаштуваннях контролера.
+- Виправлено зміщення виділення на один символ у деяких файлах.
+- Після зупинки озвучення зберігається остання позиція читання.
+- Сповіщення про оновлення з’являються рідше.
+- Закруглені верхні кути більше не обрізають панель інструментів у повноекранному режимі.
 </uk>
 
 <vi>
-- Đã sửa lỗi không nhận diện được một số kiểu xuống dòng.
-- Đã thêm tùy chọn tự động đọc văn bản thành tiếng khi mở ứng dụng.
-- Đã cải thiện giao diện phát lặp lại.
-- Đã sửa lỗi và cải thiện giao diện.
+- Đã sửa lỗi bàn phím che trình chỉnh sửa dấu trang trong trình đọc.
+- Đã sửa lỗi không nhận thao tác nhấn giữ phím tắt trong cài đặt bộ điều khiển.
+- Đã sửa lỗi phần tô sáng lệch một ký tự trong một số tệp.
+- Lưu vị trí đọc gần nhất khi dừng đọc thành tiếng.
+- Giảm tần suất hiển thị thông báo cập nhật.
+- Đã sửa lỗi thanh công cụ bị cắt ở các góc bo tròn phía trên khi xem toàn màn hình.
 </vi>
 
 <zh-CN>
-- 修复了部分换行符无法识别的问题。
-- 新增打开应用时自动开始朗读的选项。
-- 改进了循环播放界面。
-- 修复了错误并改进了界面。
+- 修复阅读器中书签编辑界面被键盘遮挡的问题。
+- 修复控制器设置中长按快捷键无效的问题。
+- 修复部分文件中高亮位置偏移一个字符的问题。
+- 停止语音朗读时保存最后读到的位置。
+- 降低更新提醒的显示频率。
+- 修复全屏时顶部圆角裁切工具栏的问题。
 </zh-CN>
 
 <zh-HK>
-- 修正無法辨識部分換行符號的問題。
-- 新增開啟應用程式時自動開始朗讀的選項。
-- 改善重複播放介面。
-- 修正錯誤並改善使用者介面。
+- 修正閱讀器的書籤編輯畫面被鍵盤遮擋的問題。
+- 修正控制器設定中長按快捷鍵無效的問題。
+- 修正部分檔案的反白標示偏移一個字元的問題。
+- 停止語音朗讀時儲存上次讀到的位置。
+- 減少更新提示的顯示次數。
+- 修正全螢幕時頂部圓角截斷工具列的問題。
 </zh-HK>
 
 <zh-TW>
-- 修正部分換行符號無法辨識的問題。
-- 新增開啟 App 時自動開始朗讀的選項。
-- 改善重複播放介面。
-- 修正錯誤並改善介面。
+- 修正閱讀器中的書籤編輯畫面被鍵盤遮住的問題。
+- 修正控制器設定中長按快捷鍵無效的問題。
+- 修正部分檔案的醒目標示位置偏移一個字元的問題。
+- 停止語音朗讀時儲存最後讀到的位置。
+- 降低更新通知的顯示頻率。
+- 修正全螢幕時上方圓角裁切工具列的問題。
 </zh-TW>
