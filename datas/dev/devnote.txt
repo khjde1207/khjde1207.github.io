@@ -1,242 +1,242 @@
 <ar>
-- إصلاح حجب محرر الإشارات المرجعية بلوحة المفاتيح في القارئ.
-- إصلاح تجاهل الضغط المطوّل على الاختصار في إعدادات وحدة التحكم.
-- تصحيح انزياح التمييز بمقدار حرف في بعض الملفات.
-- حفظ آخر موضع قراءة عند إيقاف القراءة الصوتية.
-- تقليل تكرار إشعارات التحديث.
-- إصلاح اقتطاع شريط الأدوات عند الحواف العلوية المستديرة في وضع ملء الشاشة.
+- إصلاح انزياح التمييز بحرف أو حرفين أثناء القراءة الصوتية لنص الصور المستخرج بتقنية OCR.
+- تصحيح إحداثيات النص عند القراءة الصوتية للصور المقسّمة.
+- تحديث النص النموذجي في إعدادات الخط.
+- تكبير قائمة شريط الأدوات المنبثقة.
+- تحريك بعض الأيقونات لتوضيح الإعدادات.
+- إصلاح الفرز حسب امتداد الملف في Drive والتخزين البعيد.
 </ar>
 
 <de-DE>
-- Die Tastatur verdeckt die Lesezeichenbearbeitung im Reader nicht mehr.
-- Langes Drücken von Tastenkürzeln wird in den Controller-Einstellungen erkannt.
-- Um ein Zeichen versetzte Markierungen in einigen Dateien korrigiert.
-- Beim Stoppen der Sprachausgabe wird die letzte Leseposition gespeichert.
-- Update-Hinweise erscheinen seltener.
-- Die abgerundeten oberen Ecken schneiden die Werkzeugleiste im Vollbild nicht mehr ab.
+- Um ein bis zwei Zeichen versetzte Markierungen beim Vorlesen von OCR-Text aus Bildern korrigiert.
+- Textkoordinaten beim Vorlesen geteilter Bilder korrigiert.
+- Beispieltext in den Schrifteinstellungen aktualisiert.
+- Einblendmenü der Werkzeugleiste vergrößert.
+- Einige Symbole zum besseren Verständnis der Einstellungen animiert.
+- Sortierung nach Dateiendung in Drive und im Remotespeicher korrigiert.
 </de-DE>
 
 <en-US>
-- Fixed the keyboard covering the bookmark editor in the reader.
-- Fixed ignored shortcut holds in controller settings.
-- Fixed highlights shifted by one character in some files.
-- Saves the last reading position when text-to-speech stops.
-- Shows update reminders less often.
-- Fixed the fullscreen toolbar being clipped by rounded top corners.
+- Fixed highlights shifted by one or two characters when reading OCR text from images aloud.
+- Corrected text coordinates during text-to-speech on split images.
+- Updated the sample text in font settings.
+- Enlarged the toolbar pop-up menu.
+- Animated some icons to clarify their settings.
+- Fixed sorting by file extension in Drive and remote storage.
 </en-US>
 
 <es-ES>
-- Se corrigió el teclado que tapaba el editor de marcadores del lector.
-- Se corrigió la pulsación prolongada de atajos en los ajustes del mando.
-- Se corrigieron resaltados desplazados un carácter en algunos archivos.
-- Se guarda la última posición de lectura al detener la lectura en voz alta.
-- Los avisos de actualización aparecen con menos frecuencia.
-- Se corrigió el recorte de la barra de herramientas por las esquinas superiores redondeadas en pantalla completa.
+- Corregido el desfase de uno o dos caracteres en el resaltado al leer en voz alta texto extraído de imágenes por OCR.
+- Corregidas las coordenadas del texto al leer imágenes divididas en voz alta.
+- Actualizado el texto de muestra de los ajustes de fuente.
+- Ampliado el menú emergente de la barra de herramientas.
+- Animados algunos iconos para aclarar los ajustes.
+- Corregida la ordenación por extensión en Drive y el almacenamiento remoto.
 </es-ES>
 
 <fa>
-- رفع پوشانده شدن ویرایشگر نشانک در کتاب‌خوان توسط صفحه‌کلید.
-- رفع نادیده گرفتن نگه‌داشتن کلید میان‌بر در تنظیمات کنترلر.
-- اصلاح جابه‌جایی یک‌حرفی هایلایت در برخی فایل‌ها.
-- ذخیره آخرین موقعیت خواندن هنگام توقف خواندن صوتی.
-- کاهش تکرار اعلان‌های به‌روزرسانی.
-- رفع بریده شدن نوار ابزار در گوشه‌های گرد بالای صفحه در حالت تمام‌صفحه.
+- جابه‌جایی یک یا دو نویسه در برجسته‌سازی متن استخراج‌شده از تصاویر با OCR هنگام خواندن صوتی برطرف شد.
+- مختصات متن هنگام خواندن صوتی تصاویر تقسیم‌شده اصلاح شد.
+- متن نمونه در تنظیمات قلم به‌روز شد.
+- منوی بازشوی نوار ابزار بزرگ‌تر شد.
+- برای روشن‌تر شدن برخی تنظیمات، آیکون‌های آن‌ها متحرک شدند.
+- مرتب‌سازی بر اساس پسوند فایل در Drive و فضای ذخیره‌سازی راه دور اصلاح شد.
 </fa>
 
 <fil>
-- Inayos ang pagtakip ng keyboard sa editor ng bookmark sa reader.
-- Inayos ang matagal na pagpindot sa shortcut na hindi kinikilala sa mga setting ng controller.
-- Inayos ang highlight na lihis ng isang character sa ilang file.
-- Sine-save ang huling posisyon ng pagbabasa kapag itinigil ang text-to-speech.
-- Hindi na gaanong madalas ang mga paalala sa update.
-- Inayos ang pagkaputol ng fullscreen toolbar sa mga bilugang sulok sa itaas.
+- Inayos ang highlight na nalilihis nang isa o dalawang character kapag binabasa nang malakas ang OCR text mula sa mga larawan.
+- Inayos ang mga coordinate ng teksto sa TTS para sa mga hinating larawan.
+- In-update ang sample na teksto sa mga setting ng font.
+- Pinalaki ang pop-up menu ng toolbar.
+- Ginalaw ang ilang icon para mas madaling maunawaan ang mga setting.
+- Inayos ang pag-uuri ayon sa extension ng file sa Drive at remote na storage.
 </fil>
 
 <fr-FR>
-- Le clavier ne masque plus l’éditeur de signets dans le lecteur.
-- Les appuis longs sur les raccourcis sont reconnus dans les réglages de la manette.
-- Correction des surlignages décalés d’un caractère dans certains fichiers.
-- La dernière position de lecture est enregistrée à l’arrêt de la synthèse vocale.
-- Les rappels de mise à jour sont moins fréquents.
-- La barre d’outils n’est plus rognée par les coins supérieurs arrondis en plein écran.
+- Correction du décalage d’un ou deux caractères du surlignage lors de la lecture vocale de texte OCR issu d’images.
+- Correction des coordonnées du texte lors de la lecture vocale d’images découpées.
+- Mise à jour du texte d’exemple des réglages de police.
+- Agrandissement du menu contextuel de la barre d’outils.
+- Animation de certaines icônes pour clarifier les réglages.
+- Correction du tri par extension dans Drive et le stockage distant.
 </fr-FR>
 
 <hi-IN>
-- रीडर में बुकमार्क संपादक को कीबोर्ड से ढकने की समस्या ठीक की।
-- कंट्रोलर सेटिंग में शॉर्टकट देर तक दबाने पर अब उसकी पहचान होती है।
-- कुछ फ़ाइलों में हाइलाइट का एक वर्ण खिसकना ठीक किया।
-- टेक्स्ट-टू-स्पीच रुकने पर पढ़ने की अंतिम जगह सेव होती है।
-- अपडेट की सूचनाएँ अब कम बार दिखती हैं।
-- फ़ुल स्क्रीन में ऊपर के गोल कोनों से टूलबार कटने की समस्या ठीक की।
+- चित्रों से OCR द्वारा निकाला गया टेक्स्ट ज़ोर से पढ़ते समय हाइलाइट का एक या दो वर्ण खिसकना ठीक किया गया।
+- विभाजित चित्रों के टेक्स्ट को बोलकर पढ़ते समय उसकी स्थिति ठीक की गई।
+- फ़ॉन्ट सेटिंग में नमूना टेक्स्ट अपडेट किया गया।
+- टूलबार का पॉप-अप मेनू बड़ा किया गया।
+- कुछ सेटिंग समझने में आसानी के लिए उनके आइकन एनिमेट किए गए।
+- Drive और रिमोट स्टोरेज में फ़ाइल एक्सटेंशन के आधार पर क्रमबद्ध करना ठीक किया गया।
 </hi-IN>
 
 <id>
-- Memperbaiki editor penanda yang tertutup papan ketik di pembaca.
-- Memperbaiki pintasan yang tidak terdeteksi saat ditekan lama di pengaturan pengontrol.
-- Memperbaiki sorotan yang bergeser satu karakter pada beberapa berkas.
-- Menyimpan posisi baca terakhir saat pembacaan suara dihentikan.
-- Pengingat pembaruan muncul lebih jarang.
-- Memperbaiki bilah alat layar penuh yang terpotong oleh sudut atas yang membulat.
+- Memperbaiki sorotan yang bergeser satu atau dua karakter saat teks OCR dari gambar dibacakan.
+- Memperbaiki koordinat teks saat gambar yang terbagi dibacakan.
+- Memperbarui teks contoh di pengaturan font.
+- Memperbesar menu pop-up bilah alat.
+- Menganimasikan beberapa ikon agar pengaturan lebih mudah dipahami.
+- Memperbaiki pengurutan berdasarkan ekstensi file di Drive dan penyimpanan jarak jauh.
 </id>
 
 <it-IT>
-- Corretta la sovrapposizione della tastiera all’editor dei segnalibri nel lettore.
-- Corretta la pressione prolungata delle scorciatoie nelle impostazioni del controller.
-- Corrette le evidenziazioni spostate di un carattere in alcuni file.
-- La posizione di lettura viene salvata all’arresto della sintesi vocale.
-- Gli avvisi di aggiornamento sono meno frequenti.
-- Corretta la barra degli strumenti tagliata dagli angoli superiori arrotondati a schermo intero.
+- Corretto lo spostamento di uno o due caratteri nell’evidenziazione durante la lettura vocale del testo OCR delle immagini.
+- Corrette le coordinate del testo durante la lettura vocale di immagini suddivise.
+- Aggiornato il testo di esempio nelle impostazioni del carattere.
+- Ingrandito il menu a comparsa della barra degli strumenti.
+- Animate alcune icone per chiarire le impostazioni.
+- Corretto l’ordinamento per estensione in Drive e nell’archiviazione remota.
 </it-IT>
 
 <ja-JP>
-- ビューアでしおりの編集画面がキーボードに隠れる問題を修正しました。
-- コントローラー設定でショートカットキーの長押しが無視される問題を修正しました。
-- 一部のファイルでハイライト位置が1文字ずれる問題を修正しました。
-- 読み上げの停止時に、最後に読んだ位置を保存するようにしました。
-- アップデート通知の表示頻度を減らしました。
-- 全画面時に上部の丸い角でツールバーが切れる問題を修正しました。
+- 画像からOCRで抽出したテキストを読み上げる際、ハイライトが1〜2文字ずれる不具合を修正しました。
+- 分割画像の読み上げ時にテキストの座標がずれる不具合を修正しました。
+- フォント設定のサンプルテキストを更新しました。
+- ツールバーのポップアップメニューを大きくしました。
+- 一部の設定が分かりやすくなるよう、アイコンをアニメーション化しました。
+- Driveやリモートストレージで拡張子順に並べ替えられない不具合を修正しました。
 </ja-JP>
 
 <ko-KR>
-- 뷰어에서 북마크 편집 화면이 키보드에 가려지는 문제를 수정했습니다.
-- 컨트롤러 설정에서 단축키 길게 누르기가 무시되는 문제를 수정했습니다.
-- 일부 파일에서 하이라이트가 한 글자씩 어긋나는 문제를 수정했습니다.
-- TTS를 정지하면 마지막으로 읽은 위치를 저장합니다.
-- 업데이트 알림이 반복해서 표시되는 빈도를 줄였습니다.
-- 전체 화면에서 위쪽 모서리의 둥근 부분에 툴바가 잘리는 문제를 수정했습니다.
+- 이미지에서 OCR로 인식한 텍스트를 TTS로 읽을 때 하이라이트가 한두 글자씩 어긋나는 문제를 수정했습니다.
+- 분할 이미지에서 TTS 재생 시 텍스트 좌표가 잘못 계산되는 문제를 수정했습니다.
+- 글꼴 설정의 예시 문구를 수정했습니다.
+- 툴바 팝업 메뉴의 크기를 키웠습니다.
+- 일부 설정을 쉽게 이해할 수 있도록 아이콘에 애니메이션을 적용했습니다.
+- Drive와 원격 저장소에서 파일 확장자 기준으로 정렬되지 않는 문제를 수정했습니다.
 </ko-KR>
 
 <mn-MN>
-- Уншигч дээр дэлгэцийн гар хавчуурга засах хэсгийг халхалдаг алдааг заслаа.
-- Удирдлагын тохиргоонд товчлолын товчийг удаан дарахад танихгүй байсныг заслаа.
-- Зарим файлд тодруулга нэг тэмдэгтээр зөрөх алдааг заслаа.
-- Дуугаар уншихыг зогсооход сүүлд уншсан байрлалыг хадгална.
-- Шинэчлэлийн мэдэгдэл цөөн давтагдана.
-- Бүтэн дэлгэцийн горимд дээд дугуй буланд хэрэгслийн мөр таслагдах алдааг заслаа.
+- Зургаас OCR-оор таньсан бичвэрийг дуугаар унших үед тодруулга нэг эсвэл хоёр тэмдэгтээр зөрдөг алдааг заслаа.
+- Хэсэглэсэн зургийг дуугаар унших үеийн бичвэрийн координатыг заслаа.
+- Үсгийн хэвийн тохиргооны жишээ бичвэрийг шинэчиллээ.
+- Хэрэгслийн мөрийн гарч ирэх цэсийг томрууллаа.
+- Зарим тохиргоог ойлгоход хялбар болгохын тулд дүрсийг хөдөлгөөнтэй болголоо.
+- Drive болон алсын хадгалалтад файлын өргөтгөлөөр эрэмбэлэх алдааг заслаа.
 </mn-MN>
 
 <ms-MY>
-- Membaiki editor penanda buku yang terlindung oleh papan kekunci dalam pembaca.
-- Membaiki pintasan yang tidak dikesan apabila ditekan lama dalam tetapan pengawal.
-- Membaiki sorotan yang tersasar satu aksara dalam sesetengah fail.
-- Kedudukan bacaan terakhir disimpan apabila bacaan suara dihentikan.
-- Peringatan kemas kini dipaparkan kurang kerap.
-- Membaiki bar alat yang terpotong oleh bucu atas yang bulat dalam skrin penuh.
+- Membetulkan serlahan yang tersasar satu atau dua aksara semasa teks OCR daripada imej dibaca kuat.
+- Membetulkan koordinat teks semasa imej yang dibahagikan dibaca kuat.
+- Mengemas kini teks contoh dalam tetapan fon.
+- Membesarkan menu timbul bar alat.
+- Menganimasikan beberapa ikon supaya tetapan lebih mudah difahami.
+- Membaiki isihan mengikut sambungan fail dalam Drive dan storan jauh.
 </ms-MY>
 
 <nl-NL>
-- Het toetsenbord bedekt de bladwijzereditor in de lezer niet meer.
-- Lang indrukken van sneltoetsen werkt weer in de controllerinstellingen.
-- Markeringen die in sommige bestanden één teken verschoven, zijn gecorrigeerd.
-- Bij het stoppen met voorlezen wordt de laatste leespositie opgeslagen.
-- Updatemeldingen verschijnen minder vaak.
-- Afgeronde bovenhoeken snijden de werkbalk op volledig scherm niet meer af.
+- Markeringen die één of twee tekens verschoven bij het voorlezen van OCR-tekst uit afbeeldingen gecorrigeerd.
+- Tekstcoördinaten bij het voorlezen van gesplitste afbeeldingen gecorrigeerd.
+- Voorbeeldtekst in de lettertype-instellingen bijgewerkt.
+- Pop-upmenu van de werkbalk vergroot.
+- Enkele pictogrammen geanimeerd om instellingen te verduidelijken.
+- Sorteren op bestandsextensie in Drive en externe opslag hersteld.
 </nl-NL>
 
 <no-NO>
-- Tastaturet dekker ikke lenger bokmerkeredigeringen i leseren.
-- Langt trykk på hurtigtaster registreres nå i kontrollerinnstillingene.
-- Rettet markeringer som var forskjøvet ett tegn i enkelte filer.
-- Siste leseposisjon lagres når høytlesingen stoppes.
-- Oppdateringsvarsler vises sjeldnere.
-- Verktøylinjen i fullskjerm klippes ikke lenger av de avrundede hjørnene øverst.
+- Rettet markeringer som var forskjøvet én eller to tegn ved opplesing av OCR-tekst fra bilder.
+- Rettet tekstkoordinater ved opplesing av oppdelte bilder.
+- Oppdaterte eksempelteksten i skriftinnstillingene.
+- Gjorde hurtigmenyen på verktøylinjen større.
+- Animerte enkelte ikoner for å gjøre innstillingene enklere å forstå.
+- Rettet sortering etter filtypeendelse i Drive og ekstern lagring.
 </no-NO>
 
 <pl-PL>
-- Klawiatura nie zasłania już edytora zakładek w czytniku.
-- Długie naciśnięcie skrótu działa w ustawieniach kontrolera.
-- Poprawiono wyróżnienia przesunięte o jeden znak w niektórych plikach.
-- Po zatrzymaniu czytania na głos zapisywana jest ostatnia pozycja.
-- Powiadomienia o aktualizacjach pojawiają się rzadziej.
-- Zaokrąglone górne rogi nie przycinają już paska narzędzi w trybie pełnoekranowym.
+- Poprawiono przesunięcie podświetlenia o jeden lub dwa znaki podczas odczytu tekstu OCR z obrazów.
+- Poprawiono współrzędne tekstu podczas odczytu podzielonych obrazów.
+- Zaktualizowano tekst przykładowy w ustawieniach czcionki.
+- Powiększono wyskakujące menu paska narzędzi.
+- Dodano animacje do wybranych ikon, aby ułatwić zrozumienie ustawień.
+- Naprawiono sortowanie według rozszerzenia pliku w Drive i pamięci zdalnej.
 </pl-PL>
 
 <pt-BR>
-- O teclado não cobre mais o editor de marcadores no leitor.
-- O toque prolongado em atalhos voltou a funcionar nas configurações do controle.
-- Corrigimos destaques deslocados em um caractere em alguns arquivos.
-- A última posição de leitura é salva ao parar a leitura em voz alta.
-- Os avisos de atualização aparecem com menos frequência.
-- Os cantos superiores arredondados não cortam mais a barra de ferramentas em tela cheia.
+- Corrigido o destaque deslocado em um ou dois caracteres durante a leitura em voz alta de texto OCR de imagens.
+- Corrigidas as coordenadas do texto na leitura em voz alta de imagens divididas.
+- Atualizado o texto de exemplo nas configurações de fonte.
+- Ampliado o menu pop-up da barra de ferramentas.
+- Alguns ícones foram animados para facilitar a compreensão das configurações.
+- Corrigida a ordenação por extensão de arquivo no Drive e no armazenamento remoto.
 </pt-BR>
 
 <ro>
-- Tastatura nu mai acoperă editorul de marcaje în cititor.
-- Apăsările lungi pe scurtături sunt detectate în setările controlerului.
-- Am corectat evidențierile decalate cu un caracter în unele fișiere.
-- Ultima poziție de lectură se salvează când se oprește citirea vocală.
-- Notificările de actualizare apar mai rar.
-- Colțurile rotunjite de sus nu mai taie bara de instrumente în modul ecran complet.
+- Am corectat evidențierea decalată cu unul sau două caractere la citirea cu voce tare a textului OCR din imagini.
+- Am corectat coordonatele textului la citirea cu voce tare a imaginilor împărțite.
+- Am actualizat textul de probă din setările fontului.
+- Am mărit meniul pop-up al barei de instrumente.
+- Am animat unele pictograme pentru a clarifica setările.
+- Am remediat sortarea după extensia fișierelor în Drive și în stocarea la distanță.
 </ro>
 
 <ru-RU>
-- Клавиатура больше не закрывает редактор закладок в читалке.
-- Долгое нажатие клавиши теперь распознаётся в настройках контроллера.
-- Исправлено смещение выделения на один символ в некоторых файлах.
-- При остановке озвучивания сохраняется последняя позиция чтения.
-- Уведомления об обновлении появляются реже.
-- Скруглённые верхние углы больше не обрезают панель инструментов в полноэкранном режиме.
+- Исправлено смещение подсветки на один-два символа при озвучивании текста, распознанного на изображениях (OCR).
+- Исправлены координаты текста при озвучивании разделённых изображений.
+- Обновлён образец текста в настройках шрифта.
+- Увеличено всплывающее меню панели инструментов.
+- Некоторые значки анимированы, чтобы настройки были понятнее.
+- Исправлена сортировка по расширению файла в Drive и удалённых хранилищах.
 </ru-RU>
 
 <th>
-- แก้ปัญหาแป้นพิมพ์บังหน้าจอแก้ไขบุ๊กมาร์กในโหมดอ่าน
-- แก้ปัญหาการกดปุ่มลัดค้างไม่ทำงานในการตั้งค่าคอนโทรลเลอร์
-- แก้ตำแหน่งไฮไลต์ที่คลาดหนึ่งอักขระในบางไฟล์
-- บันทึกตำแหน่งที่อ่านล่าสุดเมื่อหยุดการอ่านออกเสียง
-- ลดความถี่ในการแจ้งเตือนอัปเดต
-- แก้แถบเครื่องมือถูกตัดตรงมุมโค้งด้านบนในโหมดเต็มหน้าจอ
+- แก้ไขการไฮไลต์ที่คลาดไปหนึ่งหรือสองอักขระขณะอ่านออกเสียงข้อความ OCR จากรูปภาพ
+- แก้ไขพิกัดข้อความขณะอ่านออกเสียงรูปภาพที่แบ่งเป็นส่วน
+- อัปเดตข้อความตัวอย่างในการตั้งค่าแบบอักษร
+- ขยายเมนูป๊อปอัปของแถบเครื่องมือ
+- เพิ่มภาพเคลื่อนไหวให้ไอคอนบางรายการเพื่อให้เข้าใจการตั้งค่าได้ง่ายขึ้น
+- แก้ไขการจัดเรียงตามนามสกุลไฟล์ใน Drive และพื้นที่จัดเก็บระยะไกล
 </th>
 
 <tr-TR>
-- Okuyucuda klavyenin yer imi düzenleyicisini kapatması düzeltildi.
-- Denetleyici ayarlarında kısayola uzun basmanın algılanmaması düzeltildi.
-- Bazı dosyalarda bir karakter kayan vurgular düzeltildi.
-- Sesli okuma durdurulduğunda son okuma konumu kaydediliyor.
-- Güncelleme bildirimleri daha seyrek gösteriliyor.
-- Tam ekranda araç çubuğunun yuvarlak üst köşelerde kesilmesi düzeltildi.
+- Görsellerden OCR ile alınan metin sesli okunurken vurgunun bir veya iki karakter kayması düzeltildi.
+- Bölünmüş görseller sesli okunurken metin koordinatları düzeltildi.
+- Yazı tipi ayarlarındaki örnek metin güncellendi.
+- Araç çubuğunun açılır menüsü büyütüldü.
+- Bazı ayarları açıklamak için simgelere animasyon eklendi.
+- Drive ve uzak depolamada dosya uzantısına göre sıralama düzeltildi.
 </tr-TR>
 
 <uk>
-- Клавіатура більше не перекриває редактор закладок у читанці.
-- Тривале натискання клавіш швидкого доступу тепер розпізнається в налаштуваннях контролера.
-- Виправлено зміщення виділення на один символ у деяких файлах.
-- Після зупинки озвучення зберігається остання позиція читання.
-- Сповіщення про оновлення з’являються рідше.
-- Закруглені верхні кути більше не обрізають панель інструментів у повноекранному режимі.
+- Виправлено зміщення підсвічування на один-два символи під час озвучення тексту, розпізнаного на зображеннях (OCR).
+- Виправлено координати тексту під час озвучення розділених зображень.
+- Оновлено зразок тексту в налаштуваннях шрифту.
+- Збільшено спливне меню панелі інструментів.
+- Додано анімацію до деяких піктограм, щоб пояснити налаштування.
+- Виправлено сортування за розширенням файлу в Drive та віддалених сховищах.
 </uk>
 
 <vi>
-- Đã sửa lỗi bàn phím che trình chỉnh sửa dấu trang trong trình đọc.
-- Đã sửa lỗi không nhận thao tác nhấn giữ phím tắt trong cài đặt bộ điều khiển.
-- Đã sửa lỗi phần tô sáng lệch một ký tự trong một số tệp.
-- Lưu vị trí đọc gần nhất khi dừng đọc thành tiếng.
-- Giảm tần suất hiển thị thông báo cập nhật.
-- Đã sửa lỗi thanh công cụ bị cắt ở các góc bo tròn phía trên khi xem toàn màn hình.
+- Sửa lỗi phần tô sáng bị lệch một hoặc hai ký tự khi đọc văn bản OCR từ ảnh.
+- Sửa tọa độ văn bản khi đọc thành tiếng ảnh được chia thành nhiều phần.
+- Cập nhật văn bản mẫu trong cài đặt phông chữ.
+- Tăng kích thước menu bật lên của thanh công cụ.
+- Thêm hiệu ứng động cho một số biểu tượng để dễ hiểu các tùy chọn cài đặt.
+- Sửa lỗi sắp xếp theo phần mở rộng tệp trong Drive và bộ nhớ từ xa.
 </vi>
 
 <zh-CN>
-- 修复阅读器中书签编辑界面被键盘遮挡的问题。
-- 修复控制器设置中长按快捷键无效的问题。
-- 修复部分文件中高亮位置偏移一个字符的问题。
-- 停止语音朗读时保存最后读到的位置。
-- 降低更新提醒的显示频率。
-- 修复全屏时顶部圆角裁切工具栏的问题。
+- 修复朗读图片 OCR 识别文本时高亮偏移一两个字符的问题。
+- 修复朗读分割图片时文本坐标错误的问题。
+- 更新字体设置中的示例文本。
+- 增大工具栏弹出菜单的尺寸。
+- 为部分设置的图标添加动画，使设置更易理解。
+- 修复 Drive 和远程存储中无法按文件扩展名排序的问题。
 </zh-CN>
 
 <zh-HK>
-- 修正閱讀器的書籤編輯畫面被鍵盤遮擋的問題。
-- 修正控制器設定中長按快捷鍵無效的問題。
-- 修正部分檔案的反白標示偏移一個字元的問題。
-- 停止語音朗讀時儲存上次讀到的位置。
-- 減少更新提示的顯示次數。
-- 修正全螢幕時頂部圓角截斷工具列的問題。
+- 修正朗讀圖片 OCR 辨識文字時，醒目標示偏移一至兩個字元的問題。
+- 修正朗讀分割圖片時的文字座標錯誤。
+- 更新字型設定中的範例文字。
+- 放大工具列的彈出選單。
+- 為部分設定圖示加入動畫，讓設定更容易理解。
+- 修正 Drive 和遙距儲存空間無法按副檔名排序的問題。
 </zh-HK>
 
 <zh-TW>
-- 修正閱讀器中的書籤編輯畫面被鍵盤遮住的問題。
-- 修正控制器設定中長按快捷鍵無效的問題。
-- 修正部分檔案的醒目標示位置偏移一個字元的問題。
-- 停止語音朗讀時儲存最後讀到的位置。
-- 降低更新通知的顯示頻率。
-- 修正全螢幕時上方圓角裁切工具列的問題。
+- 修正朗讀圖片 OCR 辨識文字時，醒目提示偏移一兩個字元的問題。
+- 修正朗讀分割圖片時的文字座標錯誤。
+- 更新字型設定中的範例文字。
+- 放大工具列的快顯選單。
+- 為部分設定的圖示加入動畫，讓設定更容易理解。
+- 修正 Drive 和遠端儲存空間無法依副檔名排序的問題。
 </zh-TW>
