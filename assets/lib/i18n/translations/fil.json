@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Ayusin ang mga bookmark",
+  "추가한 순서": "Pinakalumang idinagdag muna",
+  "최근 추가순": "Pinakabagong idinagdag muna",
+  "문서 앞에서부터": "Mula sa simula ng dokumento",
+  "문서 뒤에서부터": "Mula sa dulo ng dokumento",
   "앱 실행 시 자동 재생": "Awtomatikong mag-play sa pagsisimula ng app",
   "앱 복귀 시 자동 재생": "Awtomatikong mag-play sa pagbalik sa app",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "Para mag-upload sa OneDrive, aalisin ang mga sumusunod na character sa mga pangalan ng file at folder. I-upload ba sa lahat ng napiling drive gamit ang mga bagong pangalan?\n\n{characters}",

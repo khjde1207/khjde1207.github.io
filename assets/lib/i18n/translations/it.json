@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Ordina segnalibri",
+  "추가한 순서": "Meno recenti prima",
+  "최근 추가순": "Più recenti prima",
+  "문서 앞에서부터": "Dall’inizio del documento",
+  "문서 뒤에서부터": "Dalla fine del documento",
   "앱 실행 시 자동 재생": "Riproduzione automatica all’avvio dell’app",
   "앱 복귀 시 자동 재생": "Riproduzione automatica al ritorno nell’app",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "Per caricare su OneDrive, i seguenti caratteri verranno rimossi dai nomi di file e cartelle. Caricare in tutte le unità selezionate con i nomi risultanti?\n\n{characters}",

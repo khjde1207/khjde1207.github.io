@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Trier les signets",
+  "추가한 순서": "Ajouts les plus anciens en premier",
+  "최근 추가순": "Ajouts les plus récents en premier",
+  "문서 앞에서부터": "Depuis le début du document",
+  "문서 뒤에서부터": "Depuis la fin du document",
   "앱 실행 시 자동 재생": "Lecture automatique au démarrage de l’application",
   "앱 복귀 시 자동 재생": "Lecture automatique au retour dans l’application",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "Pour importer vers OneDrive, les caractères suivants seront retirés des noms de fichiers et de dossiers. Importer vers tous les espaces de stockage sélectionnés avec les noms obtenus ?\n\n{characters}",

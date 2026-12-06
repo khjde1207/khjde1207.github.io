@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Urutkan penanda",
+  "추가한 순서": "Terlama ditambahkan",
+  "최근 추가순": "Terbaru ditambahkan",
+  "문서 앞에서부터": "Dari awal dokumen",
+  "문서 뒤에서부터": "Dari akhir dokumen",
   "앱 실행 시 자동 재생": "Putar otomatis saat aplikasi dimulai",
   "앱 복귀 시 자동 재생": "Putar otomatis saat kembali ke aplikasi",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "Untuk mengunggah ke OneDrive, karakter berikut akan dihapus dari nama file dan folder. Unggah ke semua drive yang dipilih dengan nama hasil perubahan?\n\n{characters}",

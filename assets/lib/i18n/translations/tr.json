@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Yer işaretlerini sırala",
+  "추가한 순서": "Önce en eski eklenenler",
+  "최근 추가순": "Önce en yeni eklenenler",
+  "문서 앞에서부터": "Belgenin başından",
+  "문서 뒤에서부터": "Belgenin sonundan",
   "앱 실행 시 자동 재생": "Uygulama başlatıldığında otomatik oynat",
   "앱 복귀 시 자동 재생": "Uygulamaya dönüldüğünde otomatik oynat",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "OneDrive’a yüklemek için aşağıdaki karakterler dosya ve klasör adlarından kaldırılacak. Düzenlenen adlarla seçili tüm sürücülere yüklensin mi?\n\n{characters}",

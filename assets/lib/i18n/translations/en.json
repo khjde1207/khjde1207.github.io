@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Sort bookmarks",
+  "추가한 순서": "Oldest added first",
+  "최근 추가순": "Newest added first",
+  "문서 앞에서부터": "From the start of the document",
+  "문서 뒤에서부터": "From the end of the document",
   "앱 복귀 시 자동 재생": "Auto-play when returning to the app",
   "앱 실행 시 자동 재생": "Auto-play when the app starts",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "To upload to OneDrive, remove these characters from file and folder names. Upload to all selected drives using the resulting names?\n\n{characters}",

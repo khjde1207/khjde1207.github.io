@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Lesezeichen sortieren",
+  "추가한 순서": "Älteste zuerst",
+  "최근 추가순": "Neueste zuerst",
+  "문서 앞에서부터": "Vom Dokumentanfang",
+  "문서 뒤에서부터": "Vom Dokumentende",
   "앱 실행 시 자동 재생": "Automatische Wiedergabe beim App-Start",
   "앱 복귀 시 자동 재생": "Automatische Wiedergabe bei Rückkehr zur App",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "Für den Upload zu OneDrive werden die folgenden Zeichen aus Datei- und Ordnernamen entfernt. Mit den angepassten Namen auf alle ausgewählten Laufwerke hochladen?\n\n{characters}",

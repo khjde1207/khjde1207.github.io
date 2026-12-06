@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Sortează semnele de carte",
+  "추가한 순서": "Cele mai vechi întâi",
+  "최근 추가순": "Cele mai recente întâi",
+  "문서 앞에서부터": "De la începutul documentului",
+  "문서 뒤에서부터": "De la sfârșitul documentului",
   "앱 실행 시 자동 재생": "Redare automată la pornirea aplicației",
   "앱 복귀 시 자동 재생": "Redare automată la revenirea în aplicație",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "Pentru încărcarea în OneDrive, următoarele caractere vor fi eliminate din numele fișierelor și folderelor. Încarci pe toate unitățile selectate cu numele rezultate?\n\n{characters}",

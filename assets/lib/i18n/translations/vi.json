@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Sắp xếp dấu trang",
+  "추가한 순서": "Thêm lâu nhất trước",
+  "최근 추가순": "Thêm gần đây nhất trước",
+  "문서 앞에서부터": "Từ đầu tài liệu",
+  "문서 뒤에서부터": "Từ cuối tài liệu",
   "앱 실행 시 자동 재생": "Tự động phát khi khởi động ứng dụng",
   "앱 복귀 시 자동 재생": "Tự động phát khi quay lại ứng dụng",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "Để tải lên OneDrive, các ký tự sau sẽ bị xóa khỏi tên tệp và thư mục. Bạn có muốn tải lên tất cả ổ đĩa đã chọn bằng tên đã chỉnh sửa không?\n\n{characters}",

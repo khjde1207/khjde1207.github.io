@@ -1,4 +1,9 @@
 {
+  "책갈피 정렬": "Sorter bokmerker",
+  "추가한 순서": "Eldste først",
+  "최근 추가순": "Nyeste først",
+  "문서 앞에서부터": "Fra starten av dokumentet",
+  "문서 뒤에서부터": "Fra slutten av dokumentet",
   "앱 실행 시 자동 재생": "Spill av automatisk ved appstart",
   "앱 복귀 시 자동 재생": "Spill av automatisk når du går tilbake til appen",
   "OneDrive에 업로드하기 위해 파일과 폴더 이름에서 다음 문자를 제거합니다. 모든 대상 드라이브에 정리된 이름으로 업로드할까요?\n\n{characters}": "For å laste opp til OneDrive fjernes følgende tegn fra fil- og mappenavn. Vil du laste opp til alle valgte lagringssteder med de endrede navnene?\n\n{characters}",

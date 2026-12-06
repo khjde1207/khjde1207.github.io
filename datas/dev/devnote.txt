@@ -1,134 +1,161 @@
 <ar>
 - أصلحنا خطأ في حساب الإحداثيات عند قراءة نص OCR بصوت عالٍ في الصور المقسّمة.
 - عدّلنا بعض قواعد تنظيف فواصل الأسطر.
+- أضفنا خيارًا لفرز الإشارات المرجعية.
 </ar>
 
 <de-DE>
 - Ein Fehler bei der Koordinatenberechnung beim Vorlesen von OCR-Text in geteilten Bildern wurde behoben.
 - Einige Regeln zur Bereinigung von Zeilenumbrüchen wurden angepasst.
+- Eine Sortierfunktion für Lesezeichen wurde hinzugefügt.
 </de-DE>
 
 <en-US>
 - Fixed incorrect coordinate calculations when reading OCR text aloud in split images.
 - Adjusted some rules for cleaning up line breaks.
+- Added an option to sort bookmarks.
 </en-US>
 
 <es-ES>
 - Se corrigió un error en el cálculo de coordenadas al leer en voz alta texto reconocido por OCR en imágenes divididas.
 - Se ajustaron algunas reglas de limpieza de saltos de línea.
+- Se añadió una opción para ordenar los marcadores.
 </es-ES>
 
 <fa>
 - خطای محاسبهٔ مختصات هنگام خواندن متن تشخیص‌داده‌شده با OCR در تصاویر تقسیم‌شده برطرف شد.
 - برخی قواعد پاک‌سازی شکست‌های خط اصلاح شدند.
+- گزینه‌ای برای مرتب‌سازی نشانک‌ها اضافه شد.
 </fa>
 
 <fil>
 - Inayos ang maling pagkalkula ng mga coordinate kapag binabasa nang malakas ang text na nakuha sa OCR sa mga hinating larawan.
 - Inayos ang ilang tuntunin sa paglilinis ng mga line break.
+- Nagdagdag ng opsyon para ayusin ang pagkakasunod-sunod ng mga bookmark.
 </fil>
 
 <fr-FR>
 - Correction d’une erreur de calcul des coordonnées lors de la lecture à voix haute du texte reconnu par OCR dans les images fractionnées.
 - Ajustement de certaines règles de nettoyage des sauts de ligne.
+- Ajout d’une option pour trier les signets.
 </fr-FR>
 
 <hi-IN>
 - विभाजित चित्रों में OCR से पहचाने गए टेक्स्ट को आवाज़ में पढ़ते समय निर्देशांकों की गलत गणना की समस्या ठीक की गई।
 - लाइन ब्रेक साफ़ करने के कुछ नियम बदले गए।
+- बुकमार्क क्रमबद्ध करने का विकल्प जोड़ा गया।
 </hi-IN>
 
 <id>
 - Memperbaiki kesalahan penghitungan koordinat saat membacakan teks hasil OCR pada gambar yang dibagi.
 - Menyesuaikan beberapa aturan untuk merapikan pemisah baris.
+- Menambahkan opsi untuk mengurutkan penanda.
 </id>
 
 <it-IT>
 - Corretto un errore nel calcolo delle coordinate durante la lettura ad alta voce del testo riconosciuto tramite OCR nelle immagini suddivise.
 - Modificate alcune regole di pulizia delle interruzioni di riga.
+- Aggiunta un’opzione per ordinare i segnalibri.
 </it-IT>
 
 <ja-JP>
 - 分割された画像でOCR認識したテキストを読み上げる際に、座標が正しく計算されない問題を修正しました。
 - 改行を整理する処理の一部を見直しました。
+- ブックマークの並べ替え機能を追加しました。
 </ja-JP>
 
 <ko-KR>
 - 분할된 이미지에서 OCR로 인식한 텍스트를 읽어 줄 때 좌표가 잘못 계산되는 문제를 수정했습니다.
 - 줄바꿈 정리 규칙을 일부 조정했습니다.
+- 북마크 정렬 기능을 추가했습니다.
 </ko-KR>
 
 <mn-MN>
 - Хуваасан зурган дээр OCR-оор таньсан бичвэрийг чангаар унших үед координатыг буруу тооцоолдог алдааг заслаа.
 - Мөр таслалтыг цэгцлэх зарим дүрмийг өөрчиллөө.
+- Хавчуурга эрэмбэлэх сонголт нэмлээ.
 </mn-MN>
 
 <ms-MY>
 - Membetulkan pengiraan koordinat yang salah semasa teks hasil OCR pada imej yang dipisahkan dibacakan.
 - Melaraskan beberapa peraturan untuk mengemaskan pemisah baris.
+- Menambah pilihan untuk mengisih penanda buku.
 </ms-MY>
 
 <nl-NL>
 - Een fout in de coördinaatberekening opgelost bij het voorlezen van OCR-tekst in gesplitste afbeeldingen.
 - Enkele regels voor het opschonen van regeleinden aangepast.
+- Een optie toegevoegd om bladwijzers te sorteren.
 </nl-NL>
 
 <no-NO>
 - Rettet feil i koordinatberegningen ved høytlesing av OCR-gjenkjent tekst i delte bilder.
 - Justerte noen regler for opprydding i linjeskift.
+- La til et alternativ for å sortere bokmerker.
 </no-NO>
 
 <pl-PL>
 - Naprawiono błąd obliczania współrzędnych podczas odczytywania na głos tekstu rozpoznanego przez OCR w podzielonych obrazach.
 - Zmieniono niektóre reguły porządkowania podziałów wierszy.
+- Dodano opcję sortowania zakładek.
 </pl-PL>
 
 <pt-BR>
 - Corrigimos um erro no cálculo de coordenadas durante a leitura em voz alta de texto reconhecido por OCR em imagens divididas.
 - Ajustamos algumas regras de limpeza de quebras de linha.
+- Adicionamos uma opção para ordenar os marcadores.
 </pt-BR>
 
 <ro>
 - Am remediat o eroare de calcul al coordonatelor la citirea cu voce tare a textului recunoscut prin OCR în imagini împărțite.
 - Am ajustat unele reguli de curățare a întreruperilor de rând.
+- Am adăugat o opțiune de sortare a marcajelor.
 </ro>
 
 <ru-RU>
 - Исправлена ошибка расчёта координат при озвучивании текста, распознанного с помощью OCR на разделённых изображениях.
 - Уточнены некоторые правила обработки переносов строк.
+- Добавлена возможность сортировки закладок.
 </ru-RU>
 
 <th>
 - แก้ไขการคำนวณพิกัดผิดพลาดขณะอ่านออกเสียงข้อความที่รู้จำด้วย OCR ในภาพที่แบ่งเป็นส่วน ๆ
 - ปรับกฎบางส่วนสำหรับการจัดระเบียบการขึ้นบรรทัดใหม่
+- เพิ่มตัวเลือกสำหรับจัดเรียงบุ๊กมาร์ก
 </th>
 
 <tr-TR>
 - Bölünmüş görsellerde OCR ile tanınan metin sesli okunurken koordinatların yanlış hesaplanmasına neden olan hata düzeltildi.
 - Satır sonlarını düzenlemeye yönelik bazı kurallar değiştirildi.
+- Yer işaretlerini sıralama seçeneği eklendi.
 </tr-TR>
 
 <uk>
 - Виправлено помилку обчислення координат під час озвучення тексту, розпізнаного за допомогою OCR на розділених зображеннях.
 - Скориговано деякі правила обробки розривів рядків.
+- Додано можливість сортувати закладки.
 </uk>
 
 <vi>
 - Đã sửa lỗi tính sai tọa độ khi đọc thành tiếng văn bản nhận dạng bằng OCR trong ảnh được chia phần.
 - Đã điều chỉnh một số quy tắc xử lý ngắt dòng.
+- Đã thêm tùy chọn sắp xếp dấu trang.
 </vi>
 
 <zh-CN>
 - 修复了朗读分割图片中通过 OCR 识别的文字时坐标计算错误的问题。
 - 调整了部分换行清理规则。
+- 新增书签排序功能。
 </zh-CN>
 
 <zh-HK>
 - 修正了朗讀分割圖片中經 OCR 辨識的文字時，座標計算錯誤的問題。
 - 調整了部分換行整理規則。
+- 新增書籤排序功能。
 </zh-HK>
 
 <zh-TW>
 - 修正朗讀分割圖片中透過 OCR 辨識的文字時，座標計算錯誤的問題。
 - 調整部分換行整理規則。
+- 新增書籤排序功能。
 </zh-TW>
