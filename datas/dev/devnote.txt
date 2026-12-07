@@ -1,161 +1,215 @@
 <ar>
-- أصلحنا خطأ في حساب الإحداثيات عند قراءة نص OCR بصوت عالٍ في الصور المقسّمة.
-- عدّلنا بعض قواعد تنظيف فواصل الأسطر.
-- أضفنا خيارًا لفرز الإشارات المرجعية.
+- أصلحنا مشكلة في إعدادات الخط.
+- يمكنك الآن إدخال قيمة رقمية للمسافات في شريط الأدوات.
+- عدّلنا طريقة عمل عناصر التحكم في الوسائط عند إيقاف القراءة الصوتية (TTS).
+- أضفنا أصواتًا مدمجة للتشغيل في الخلفية.
+- غيّرنا اسم «التخزين البعيد» في مكتبتي إلى «التخزين الخارجي».
 </ar>
 
 <de-DE>
-- Ein Fehler bei der Koordinatenberechnung beim Vorlesen von OCR-Text in geteilten Bildern wurde behoben.
-- Einige Regeln zur Bereinigung von Zeilenumbrüchen wurden angepasst.
-- Eine Sortierfunktion für Lesezeichen wurde hinzugefügt.
+- Ein Fehler in den Schrifteinstellungen wurde behoben.
+- Abstände in der Symbolleiste lassen sich jetzt als Zahlenwert eingeben.
+- Die Mediensteuerung beim Stoppen der Sprachausgabe (TTS) wurde angepasst.
+- Integrierte Hintergrundklänge wurden hinzugefügt.
+- In der Bibliothek heißt „Remotespeicher“ jetzt „Externer Speicher“.
 </de-DE>
 
 <en-US>
-- Fixed incorrect coordinate calculations when reading OCR text aloud in split images.
-- Adjusted some rules for cleaning up line breaks.
-- Added an option to sort bookmarks.
+- Fixed an issue in font settings.
+- Toolbar spacer sizes can now be entered as numbers.
+- Adjusted media controls when text-to-speech (TTS) stops.
+- Added built-in background sounds.
+- Renamed Remote Storage to External Storage in My Library.
 </en-US>
 
 <es-ES>
-- Se corrigió un error en el cálculo de coordenadas al leer en voz alta texto reconocido por OCR en imágenes divididas.
-- Se ajustaron algunas reglas de limpieza de saltos de línea.
-- Se añadió una opción para ordenar los marcadores.
+- Se corrigió un problema en los ajustes de fuente.
+- Ahora puedes introducir valores numéricos para los espacios de la barra de herramientas.
+- Se ajustaron los controles multimedia al detener la lectura en voz alta (TTS).
+- Se añadieron sonidos de fondo integrados.
+- En Mi biblioteca, «Almacenamiento remoto» ahora se llama «Almacenamiento externo».
 </es-ES>
 
 <fa>
-- خطای محاسبهٔ مختصات هنگام خواندن متن تشخیص‌داده‌شده با OCR در تصاویر تقسیم‌شده برطرف شد.
-- برخی قواعد پاک‌سازی شکست‌های خط اصلاح شدند.
-- گزینه‌ای برای مرتب‌سازی نشانک‌ها اضافه شد.
+- مشکلی در تنظیمات قلم برطرف شد.
+- اکنون می‌توانید اندازهٔ فاصله‌های نوار ابزار را به‌صورت عددی وارد کنید.
+- عملکرد کنترل‌های رسانه هنگام توقف خواندن متن با صدا (TTS) تنظیم شد.
+- صداهای داخلی برای پخش در پس‌زمینه اضافه شدند.
+- در کتابخانهٔ من، نام «فضای ذخیره‌سازی راه دور» به «فضای ذخیره‌سازی خارجی» تغییر کرد.
 </fa>
 
 <fil>
-- Inayos ang maling pagkalkula ng mga coordinate kapag binabasa nang malakas ang text na nakuha sa OCR sa mga hinating larawan.
-- Inayos ang ilang tuntunin sa paglilinis ng mga line break.
-- Nagdagdag ng opsyon para ayusin ang pagkakasunod-sunod ng mga bookmark.
+- Inayos ang problema sa mga setting ng font.
+- Maaari nang maglagay ng numerong sukat para sa mga puwang sa toolbar.
+- Inayos ang kilos ng mga kontrol ng media kapag hinihinto ang pagbasa nang malakas (TTS).
+- Nagdagdag ng mga kasamang tunog na puwedeng i-play sa background.
+- Sa Aking Aklatan, pinalitan ng “Panlabas na imbakan” ang pangalang “Malayuang imbakan”.
 </fil>
 
 <fr-FR>
-- Correction d’une erreur de calcul des coordonnées lors de la lecture à voix haute du texte reconnu par OCR dans les images fractionnées.
-- Ajustement de certaines règles de nettoyage des sauts de ligne.
-- Ajout d’une option pour trier les signets.
+- Correction d’un problème dans les réglages de police.
+- Vous pouvez désormais saisir la taille des espaces de la barre d’outils en chiffres.
+- Ajustement des commandes multimédias à l’arrêt de la lecture vocale (TTS).
+- Ajout de sons d’ambiance intégrés.
+- Dans Ma bibliothèque, « Stockage distant » devient « Stockage externe ».
 </fr-FR>
 
 <hi-IN>
-- विभाजित चित्रों में OCR से पहचाने गए टेक्स्ट को आवाज़ में पढ़ते समय निर्देशांकों की गलत गणना की समस्या ठीक की गई।
-- लाइन ब्रेक साफ़ करने के कुछ नियम बदले गए।
-- बुकमार्क क्रमबद्ध करने का विकल्प जोड़ा गया।
+- फ़ॉन्ट सेटिंग की एक समस्या ठीक की गई।
+- अब टूलबार में खाली जगह का आकार संख्या में दर्ज कर सकते हैं।
+- टेक्स्ट-टू-स्पीच (TTS) रोकने पर मीडिया नियंत्रणों के व्यवहार में बदलाव किया गया।
+- ऐप में पृष्ठभूमि में चलाने के लिए ध्वनियाँ जोड़ी गईं।
+- मेरी लाइब्रेरी में “दूरस्थ संग्रहण” का नाम बदलकर “बाहरी संग्रहण” किया गया।
 </hi-IN>
 
 <id>
-- Memperbaiki kesalahan penghitungan koordinat saat membacakan teks hasil OCR pada gambar yang dibagi.
-- Menyesuaikan beberapa aturan untuk merapikan pemisah baris.
-- Menambahkan opsi untuk mengurutkan penanda.
+- Memperbaiki masalah pada pengaturan font.
+- Ukuran spasi di bilah alat kini dapat dimasukkan sebagai angka.
+- Menyesuaikan kontrol media saat pembacaan teks (TTS) dihentikan.
+- Menambahkan suara latar bawaan.
+- Di Perpustakaan Saya, Penyimpanan Jarak Jauh kini bernama Penyimpanan Eksternal.
 </id>
 
 <it-IT>
-- Corretto un errore nel calcolo delle coordinate durante la lettura ad alta voce del testo riconosciuto tramite OCR nelle immagini suddivise.
-- Modificate alcune regole di pulizia delle interruzioni di riga.
-- Aggiunta un’opzione per ordinare i segnalibri.
+- Corretto un problema nelle impostazioni dei caratteri.
+- Ora puoi inserire un valore numerico per gli spazi nella barra degli strumenti.
+- Modificato il comportamento dei controlli multimediali quando si interrompe la sintesi vocale (TTS).
+- Aggiunti suoni di sottofondo integrati.
+- In La mia biblioteca, «Archiviazione remota» è diventata «Archiviazione esterna».
 </it-IT>
 
 <ja-JP>
-- 分割された画像でOCR認識したテキストを読み上げる際に、座標が正しく計算されない問題を修正しました。
-- 改行を整理する処理の一部を見直しました。
-- ブックマークの並べ替え機能を追加しました。
+- フォント設定の不具合を修正しました。
+- ツールバーの余白のサイズを数値で入力できるようになりました。
+- 読み上げ（TTS）を停止したときのメディアコントロールの動作を調整しました。
+- バックグラウンドで再生できる内蔵サウンドを追加しました。
+- マイライブラリの「リモートストレージ」を「外部ストレージ」に改称しました。
 </ja-JP>
 
 <ko-KR>
-- 분할된 이미지에서 OCR로 인식한 텍스트를 읽어 줄 때 좌표가 잘못 계산되는 문제를 수정했습니다.
-- 줄바꿈 정리 규칙을 일부 조정했습니다.
-- 북마크 정렬 기능을 추가했습니다.
+- 폰트 설정에서 발생하던 오류를 수정했습니다.
+- 툴바 공백 크기를 숫자로 입력할 수 있도록 개선했습니다.
+- TTS를 중지할 때 미디어 컨트롤이 동작하는 방식을 일부 조정했습니다.
+- 배경 음악에 기본 제공 소리를 추가했습니다.
+- 내 서재의 ‘원격 저장소’ 이름을 ‘외부 저장소’로 변경했습니다.
 </ko-KR>
 
 <mn-MN>
-- Хуваасан зурган дээр OCR-оор таньсан бичвэрийг чангаар унших үед координатыг буруу тооцоолдог алдааг заслаа.
-- Мөр таслалтыг цэгцлэх зарим дүрмийг өөрчиллөө.
-- Хавчуурга эрэмбэлэх сонголт нэмлээ.
+- Үсгийн тохиргооны алдааг заслаа.
+- Хэрэгслийн мөрийн зайны хэмжээг тоогоор оруулах боломжтой боллоо.
+- Текст уншуулахыг (TTS) зогсоох үеийн медиа удирдлагын ажиллагааг тохирууллаа.
+- Ард тоглуулах бэлэн дуу чимээ нэмлээ.
+- Миний санд «Алсын хадгалах сан»-г «Гадаад хадгалах сан» гэж нэрлэдэг боллоо.
 </mn-MN>
 
 <ms-MY>
-- Membetulkan pengiraan koordinat yang salah semasa teks hasil OCR pada imej yang dipisahkan dibacakan.
-- Melaraskan beberapa peraturan untuk mengemaskan pemisah baris.
-- Menambah pilihan untuk mengisih penanda buku.
+- Membaiki masalah dalam tetapan fon.
+- Saiz ruang pada bar alat kini boleh dimasukkan sebagai nombor.
+- Melaraskan kawalan media apabila teks ke pertuturan (TTS) dihentikan.
+- Menambahkan bunyi latar terbina dalam.
+- Dalam Pustaka Saya, Storan Jauh kini dinamakan Storan Luaran.
 </ms-MY>
 
 <nl-NL>
-- Een fout in de coördinaatberekening opgelost bij het voorlezen van OCR-tekst in gesplitste afbeeldingen.
-- Enkele regels voor het opschonen van regeleinden aangepast.
-- Een optie toegevoegd om bladwijzers te sorteren.
+- Een probleem in de lettertype-instellingen is opgelost.
+- Je kunt nu een getal invoeren voor de grootte van de tussenruimtes op de werkbalk.
+- De mediabediening bij het stoppen van tekst-naar-spraak (TTS) is aangepast.
+- Er zijn ingebouwde achtergrondgeluiden toegevoegd.
+- In Mijn bibliotheek heet ‘Opslag op afstand’ voortaan ‘Externe opslag’.
 </nl-NL>
 
 <no-NO>
-- Rettet feil i koordinatberegningen ved høytlesing av OCR-gjenkjent tekst i delte bilder.
-- Justerte noen regler for opprydding i linjeskift.
-- La til et alternativ for å sortere bokmerker.
+- Rettet en feil i skrifttypeinnstillingene.
+- Du kan nå angi størrelsen på mellomrom i verktøylinjen med tall.
+- Justerte mediekontrollene når talesyntesen (TTS) stoppes.
+- La til innebygde bakgrunnslyder.
+- I Mitt bibliotek har «Fjernlagring» fått navnet «Ekstern lagring».
 </no-NO>
 
 <pl-PL>
-- Naprawiono błąd obliczania współrzędnych podczas odczytywania na głos tekstu rozpoznanego przez OCR w podzielonych obrazach.
-- Zmieniono niektóre reguły porządkowania podziałów wierszy.
-- Dodano opcję sortowania zakładek.
+- Naprawiono błąd w ustawieniach czcionki.
+- Rozmiar odstępów na pasku narzędzi można teraz wpisać jako liczbę.
+- Zmieniono działanie przycisków multimedialnych po zatrzymaniu odczytu tekstu (TTS).
+- Dodano wbudowane dźwięki tła.
+- W Mojej bibliotece zmieniono nazwę „Pamięć zdalna” na „Pamięć zewnętrzna”.
 </pl-PL>
 
 <pt-BR>
-- Corrigimos um erro no cálculo de coordenadas durante a leitura em voz alta de texto reconhecido por OCR em imagens divididas.
-- Ajustamos algumas regras de limpeza de quebras de linha.
-- Adicionamos uma opção para ordenar os marcadores.
+- Corrigimos um problema nas configurações de fonte.
+- Agora você pode inserir valores numéricos para os espaços na barra de ferramentas.
+- Ajustamos os controles de mídia ao interromper a leitura em voz alta (TTS).
+- Adicionamos sons de fundo integrados.
+- Em Minha biblioteca, “Armazenamento remoto” passou a se chamar “Armazenamento externo”.
 </pt-BR>
 
 <ro>
-- Am remediat o eroare de calcul al coordonatelor la citirea cu voce tare a textului recunoscut prin OCR în imagini împărțite.
-- Am ajustat unele reguli de curățare a întreruperilor de rând.
-- Am adăugat o opțiune de sortare a marcajelor.
+- Am corectat o problemă din setările fontului.
+- Acum poți introduce valori numerice pentru spațiile din bara de instrumente.
+- Am ajustat comenzile media la oprirea citirii cu voce tare (TTS).
+- Am adăugat sunete de fundal integrate.
+- În Biblioteca mea, „Stocare la distanță” a devenit „Stocare externă”.
 </ro>
 
 <ru-RU>
-- Исправлена ошибка расчёта координат при озвучивании текста, распознанного с помощью OCR на разделённых изображениях.
-- Уточнены некоторые правила обработки переносов строк.
-- Добавлена возможность сортировки закладок.
+- Исправлена ошибка в настройках шрифта.
+- Размер промежутков на панели инструментов теперь можно задать числом.
+- Скорректирована работа элементов управления мультимедиа при остановке озвучивания текста (TTS).
+- Добавлены встроенные фоновые звуки.
+- В разделе «Моя библиотека» пункт «Удалённое хранилище» переименован во «Внешнее хранилище».
 </ru-RU>
 
 <th>
-- แก้ไขการคำนวณพิกัดผิดพลาดขณะอ่านออกเสียงข้อความที่รู้จำด้วย OCR ในภาพที่แบ่งเป็นส่วน ๆ
-- ปรับกฎบางส่วนสำหรับการจัดระเบียบการขึ้นบรรทัดใหม่
-- เพิ่มตัวเลือกสำหรับจัดเรียงบุ๊กมาร์ก
+- แก้ไขปัญหาในการตั้งค่าแบบอักษร
+- ตอนนี้สามารถป้อนขนาดช่องว่างบนแถบเครื่องมือเป็นตัวเลขได้
+- ปรับการทำงานของตัวควบคุมสื่อเมื่อหยุดอ่านออกเสียง (TTS)
+- เพิ่มเสียงพื้นหลังที่มาพร้อมแอป
+- เปลี่ยนชื่อ “พื้นที่จัดเก็บระยะไกล” ในคลังของฉันเป็น “พื้นที่จัดเก็บภายนอก”
 </th>
 
 <tr-TR>
-- Bölünmüş görsellerde OCR ile tanınan metin sesli okunurken koordinatların yanlış hesaplanmasına neden olan hata düzeltildi.
-- Satır sonlarını düzenlemeye yönelik bazı kurallar değiştirildi.
-- Yer işaretlerini sıralama seçeneği eklendi.
+- Yazı tipi ayarlarındaki bir sorun düzeltildi.
+- Araç çubuğundaki boşlukların boyutu artık sayıyla girilebiliyor.
+- Metin okuma (TTS) durdurulduğunda medya denetimlerinin davranışı ayarlandı.
+- Yerleşik arka plan sesleri eklendi.
+- Kitaplığım bölümünde “Uzak Depolama” adı “Harici Depolama” olarak değiştirildi.
 </tr-TR>
 
 <uk>
-- Виправлено помилку обчислення координат під час озвучення тексту, розпізнаного за допомогою OCR на розділених зображеннях.
-- Скориговано деякі правила обробки розривів рядків.
-- Додано можливість сортувати закладки.
+- Виправлено помилку в налаштуваннях шрифтів.
+- Розмір проміжків на панелі інструментів тепер можна вказувати числом.
+- Скориговано роботу елементів керування медіа після зупинки озвучення тексту (TTS).
+- Додано вбудовані фонові звуки.
+- У розділі «Моя бібліотека» пункт «Віддалене сховище» перейменовано на «Зовнішнє сховище».
 </uk>
 
 <vi>
-- Đã sửa lỗi tính sai tọa độ khi đọc thành tiếng văn bản nhận dạng bằng OCR trong ảnh được chia phần.
-- Đã điều chỉnh một số quy tắc xử lý ngắt dòng.
-- Đã thêm tùy chọn sắp xếp dấu trang.
+- Đã sửa lỗi trong phần cài đặt phông chữ.
+- Giờ đây bạn có thể nhập kích thước khoảng trống trên thanh công cụ bằng số.
+- Đã điều chỉnh cách điều khiển phương tiện hoạt động khi dừng đọc văn bản (TTS).
+- Đã thêm âm thanh nền có sẵn trong ứng dụng.
+- Trong Thư viện của tôi, “Bộ nhớ từ xa” được đổi tên thành “Bộ nhớ ngoài”.
 </vi>
 
 <zh-CN>
-- 修复了朗读分割图片中通过 OCR 识别的文字时坐标计算错误的问题。
-- 调整了部分换行清理规则。
-- 新增书签排序功能。
+- 修复了字体设置中的问题。
+- 现在可以输入数值来设置工具栏的空白间距。
+- 调整了停止文字朗读（TTS）时媒体控件的行为。
+- 新增内置背景音效。
+- “我的书库”中的“远程存储”已更名为“外部存储”。
 </zh-CN>
 
 <zh-HK>
-- 修正了朗讀分割圖片中經 OCR 辨識的文字時，座標計算錯誤的問題。
-- 調整了部分換行整理規則。
-- 新增書籤排序功能。
+- 修正了字體設定的問題。
+- 現在可輸入數值來設定工具列的留白大小。
+- 調整了停止文字朗讀（TTS）時媒體控制項的運作方式。
+- 新增內置背景聲音。
+- 「我的書庫」中的「遠端儲存空間」已改名為「外部儲存空間」。
 </zh-HK>
 
 <zh-TW>
-- 修正朗讀分割圖片中透過 OCR 辨識的文字時，座標計算錯誤的問題。
-- 調整部分換行整理規則。
-- 新增書籤排序功能。
+- 修正了字型設定的問題。
+- 現在可輸入數值來設定工具列的留白大小。
+- 調整了停止文字轉語音（TTS）時媒體控制項的行為。
+- 新增內建背景音效。
+- 「我的書庫」中的「遠端儲存空間」已更名為「外部儲存空間」。
 </zh-TW>
