@@ -1,215 +1,215 @@
 <ar>
-- أصلحنا مشكلة في إعدادات الخط.
-- يمكنك الآن إدخال قيمة رقمية للمسافات في شريط الأدوات.
-- عدّلنا طريقة عمل عناصر التحكم في الوسائط عند إيقاف القراءة الصوتية (TTS).
-- أضفنا أصواتًا مدمجة للتشغيل في الخلفية.
-- غيّرنا اسم «التخزين البعيد» في مكتبتي إلى «التخزين الخارجي».
+- تحسّن أداء فتح الملفات وتحريرها وتعديلها دفعة واحدة في المكتبات الكبيرة.
+- أصلحنا توقف مؤقت إيقاف القراءة الصوتية (TTS) قبل أوانه أو إلغاءه عند تبديل الملف.
+- أعدنا تنظيم إعدادات المظهر.
+- تسهّل لوحة الألوان الجديدة اختيار ألوان التمييز والنص والإشارات المرجعية.
+- يمكنك الآن إعادة ترتيب أزرار القراءة الصوتية وإخفاؤها.
 </ar>
 
 <de-DE>
-- Ein Fehler in den Schrifteinstellungen wurde behoben.
-- Abstände in der Symbolleiste lassen sich jetzt als Zahlenwert eingeben.
-- Die Mediensteuerung beim Stoppen der Sprachausgabe (TTS) wurde angepasst.
-- Integrierte Hintergrundklänge wurden hinzugefügt.
-- In der Bibliothek heißt „Remotespeicher“ jetzt „Externer Speicher“.
+- Dateien in großen Bibliotheken lassen sich schneller öffnen, bearbeiten und gesammelt ändern.
+- Der Abschalttimer der Sprachausgabe (TTS) stoppt nicht mehr vorzeitig und bleibt beim Dateiwechsel aktiv.
+- Die Designeinstellungen wurden neu organisiert.
+- Eine neue Farbpalette erleichtert die Farbauswahl für Markierungen, Text und Lesezeichen.
+- TTS-Wiedergabetasten lassen sich jetzt umsortieren und ausblenden.
 </de-DE>
 
 <en-US>
-- Fixed an issue in font settings.
-- Toolbar spacer sizes can now be entered as numbers.
-- Adjusted media controls when text-to-speech (TTS) stops.
-- Added built-in background sounds.
-- Renamed Remote Storage to External Storage in My Library.
+- Opening, editing, and bulk editing files is faster in large libraries.
+- Fixed an issue where the text-to-speech (TTS) sleep timer could stop early or cancel when switching files.
+- Reorganized theme settings.
+- A new color palette makes it easier to pick highlight, text, and bookmark colors.
+- You can now reorder and hide TTS playback buttons.
 </en-US>
 
 <es-ES>
-- Se corrigió un problema en los ajustes de fuente.
-- Ahora puedes introducir valores numéricos para los espacios de la barra de herramientas.
-- Se ajustaron los controles multimedia al detener la lectura en voz alta (TTS).
-- Se añadieron sonidos de fondo integrados.
-- En Mi biblioteca, «Almacenamiento remoto» ahora se llama «Almacenamiento externo».
+- Ahora es más rápido abrir y editar archivos, incluso en lote, en bibliotecas grandes.
+- Se corrigió un fallo que detenía antes de tiempo el temporizador de lectura en voz alta (TTS) o lo cancelaba al cambiar de archivo.
+- Se reorganizaron los ajustes de tema.
+- Una nueva paleta facilita la elección de colores de resaltado, texto y marcadores.
+- Ahora puedes reordenar y ocultar los botones de reproducción TTS.
 </es-ES>
 
 <fa>
-- مشکلی در تنظیمات قلم برطرف شد.
-- اکنون می‌توانید اندازهٔ فاصله‌های نوار ابزار را به‌صورت عددی وارد کنید.
-- عملکرد کنترل‌های رسانه هنگام توقف خواندن متن با صدا (TTS) تنظیم شد.
-- صداهای داخلی برای پخش در پس‌زمینه اضافه شدند.
-- در کتابخانهٔ من، نام «فضای ذخیره‌سازی راه دور» به «فضای ذخیره‌سازی خارجی» تغییر کرد.
+- باز کردن، ویرایش و ویرایش گروهی فایل‌ها در کتابخانه‌های بزرگ سریع‌تر شده است.
+- مشکل توقف زودهنگام زمان‌سنج خاموشی خواندن متن (TTS) یا لغو آن هنگام تعویض فایل برطرف شد.
+- تنظیمات پوسته بازآرایی شد.
+- با پالت جدید، انتخاب رنگ برجسته‌سازی، متن و نشانک آسان‌تر است.
+- اکنون می‌توانید دکمه‌های پخش TTS را جابه‌جا یا پنهان کنید.
 </fa>
 
 <fil>
-- Inayos ang problema sa mga setting ng font.
-- Maaari nang maglagay ng numerong sukat para sa mga puwang sa toolbar.
-- Inayos ang kilos ng mga kontrol ng media kapag hinihinto ang pagbasa nang malakas (TTS).
-- Nagdagdag ng mga kasamang tunog na puwedeng i-play sa background.
-- Sa Aking Aklatan, pinalitan ng “Panlabas na imbakan” ang pangalang “Malayuang imbakan”.
+- Mas mabilis nang magbukas at mag-edit ng mga file, isa-isa man o sabay-sabay, sa malalaking library.
+- Naayos ang sleep timer ng TTS na humihinto nang maaga o nakansela kapag nagpapalit ng file.
+- Inayos ang pagkakaayos ng mga setting ng tema.
+- Mas madaling pumili ng kulay ng highlight, teksto, at bookmark gamit ang bagong palette.
+- Puwede nang baguhin ang ayos at itago ang mga button sa pag-play ng TTS.
 </fil>
 
 <fr-FR>
-- Correction d’un problème dans les réglages de police.
-- Vous pouvez désormais saisir la taille des espaces de la barre d’outils en chiffres.
-- Ajustement des commandes multimédias à l’arrêt de la lecture vocale (TTS).
-- Ajout de sons d’ambiance intégrés.
-- Dans Ma bibliothèque, « Stockage distant » devient « Stockage externe ».
+- L’ouverture, la modification et la modification par lot des fichiers sont plus rapides dans les grandes bibliothèques.
+- Correction d’un bug qui arrêtait prématurément la minuterie de la lecture vocale (TTS) ou l’annulait au changement de fichier.
+- Les paramètres de thème ont été réorganisés.
+- Une nouvelle palette facilite le choix des couleurs du surlignage, du texte et des signets.
+- Vous pouvez réorganiser et masquer les boutons de lecture TTS.
 </fr-FR>
 
 <hi-IN>
-- फ़ॉन्ट सेटिंग की एक समस्या ठीक की गई।
-- अब टूलबार में खाली जगह का आकार संख्या में दर्ज कर सकते हैं।
-- टेक्स्ट-टू-स्पीच (TTS) रोकने पर मीडिया नियंत्रणों के व्यवहार में बदलाव किया गया।
-- ऐप में पृष्ठभूमि में चलाने के लिए ध्वनियाँ जोड़ी गईं।
-- मेरी लाइब्रेरी में “दूरस्थ संग्रहण” का नाम बदलकर “बाहरी संग्रहण” किया गया।
+- बड़ी लाइब्रेरी में फ़ाइलें खोलना, संपादित करना और एक साथ कई फ़ाइलें संपादित करना अब तेज़ है।
+- TTS स्लीप टाइमर के समय से पहले रुकने या फ़ाइल बदलने पर रद्द होने की समस्या ठीक की गई।
+- थीम सेटिंग को नए तरीके से व्यवस्थित किया गया है।
+- नए रंग पैलेट से हाइलाइट, टेक्स्ट और बुकमार्क के रंग चुनना आसान है।
+- अब आप TTS प्लेबैक बटन का क्रम बदल सकते हैं और उन्हें छिपा सकते हैं।
 </hi-IN>
 
 <id>
-- Memperbaiki masalah pada pengaturan font.
-- Ukuran spasi di bilah alat kini dapat dimasukkan sebagai angka.
-- Menyesuaikan kontrol media saat pembacaan teks (TTS) dihentikan.
-- Menambahkan suara latar bawaan.
-- Di Perpustakaan Saya, Penyimpanan Jarak Jauh kini bernama Penyimpanan Eksternal.
+- Membuka dan mengedit file, termasuk mengedit banyak file sekaligus, kini lebih cepat di pustaka besar.
+- Memperbaiki timer tidur TTS yang berhenti terlalu dini atau dibatalkan saat berganti file.
+- Pengaturan tema ditata ulang.
+- Palet baru memudahkan pemilihan warna sorotan, teks, dan penanda.
+- Tombol pemutaran TTS kini bisa diurutkan ulang dan disembunyikan.
 </id>
 
 <it-IT>
-- Corretto un problema nelle impostazioni dei caratteri.
-- Ora puoi inserire un valore numerico per gli spazi nella barra degli strumenti.
-- Modificato il comportamento dei controlli multimediali quando si interrompe la sintesi vocale (TTS).
-- Aggiunti suoni di sottofondo integrati.
-- In La mia biblioteca, «Archiviazione remota» è diventata «Archiviazione esterna».
+- Nelle librerie grandi ora è più rapido aprire e modificare i file, anche in blocco.
+- Risolto un problema che interrompeva in anticipo il timer di spegnimento della lettura vocale (TTS) o lo annullava al cambio di file.
+- Le impostazioni del tema sono state riorganizzate.
+- Una nuova tavolozza facilita la scelta dei colori per evidenziazioni, testo e segnalibri.
+- Ora puoi riordinare e nascondere i pulsanti di riproduzione TTS.
 </it-IT>
 
 <ja-JP>
-- フォント設定の不具合を修正しました。
-- ツールバーの余白のサイズを数値で入力できるようになりました。
-- 読み上げ（TTS）を停止したときのメディアコントロールの動作を調整しました。
-- バックグラウンドで再生できる内蔵サウンドを追加しました。
-- マイライブラリの「リモートストレージ」を「外部ストレージ」に改称しました。
+- マイライブラリにファイルが多い場合のファイルを開く操作、編集、一括編集が速くなりました。
+- 読み上げ（TTS）の自動停止タイマーが途中で止まったり、ファイルを切り替えると解除されたりする不具合を修正しました。
+- テーマ設定の構成を見直しました。
+- 新しいカラーパレットで、ハイライト、文字、しおりの色を選びやすくなりました。
+- 読み上げの再生ボタンを並べ替えたり、非表示にしたりできるようになりました。
 </ja-JP>
 
 <ko-KR>
-- 폰트 설정에서 발생하던 오류를 수정했습니다.
-- 툴바 공백 크기를 숫자로 입력할 수 있도록 개선했습니다.
-- TTS를 중지할 때 미디어 컨트롤이 동작하는 방식을 일부 조정했습니다.
-- 배경 음악에 기본 제공 소리를 추가했습니다.
-- 내 서재의 ‘원격 저장소’ 이름을 ‘외부 저장소’로 변경했습니다.
+- 내 서재에 파일이 많을 때 파일 열기, 편집, 일괄 수정 속도가 빨라졌습니다.
+- TTS 자동 종료 타이머가 도중에 멈추거나 파일을 바꾸면 취소되는 문제를 수정했습니다.
+- 테마 설정의 구성을 개편했습니다.
+- 새 색상표에서 하이라이트, 글자, 북마크 색상을 더 쉽게 선택할 수 있습니다.
+- TTS 재생 버튼의 순서를 바꾸거나 버튼을 숨길 수 있습니다.
 </ko-KR>
 
 <mn-MN>
-- Үсгийн тохиргооны алдааг заслаа.
-- Хэрэгслийн мөрийн зайны хэмжээг тоогоор оруулах боломжтой боллоо.
-- Текст уншуулахыг (TTS) зогсоох үеийн медиа удирдлагын ажиллагааг тохирууллаа.
-- Ард тоглуулах бэлэн дуу чимээ нэмлээ.
-- Миний санд «Алсын хадгалах сан»-г «Гадаад хадгалах сан» гэж нэрлэдэг боллоо.
+- Олон файлтай санд файл нээх, засах, бөөнөөр засах үйлдлийг хурдасгалаа.
+- Текст унших (TTS) унтраах таймер хугацаанаасаа өмнө зогсох эсвэл файл солиход цуцлагдах алдааг заслаа.
+- Загварын тохиргоог шинэчлэн зохион байгууллаа.
+- Шинэ өнгөний самбараас тодруулга, бичвэр, хавчуургын өнгийг хялбар сонгоно.
+- TTS тоглуулах товчнуудыг эрэмбэлж, нуух боломжтой боллоо.
 </mn-MN>
 
 <ms-MY>
-- Membaiki masalah dalam tetapan fon.
-- Saiz ruang pada bar alat kini boleh dimasukkan sebagai nombor.
-- Melaraskan kawalan media apabila teks ke pertuturan (TTS) dihentikan.
-- Menambahkan bunyi latar terbina dalam.
-- Dalam Pustaka Saya, Storan Jauh kini dinamakan Storan Luaran.
+- Membuka dan menyunting fail, termasuk secara pukal, kini lebih pantas dalam pustaka besar.
+- Masalah pemasa tidur TTS yang berhenti terlalu awal atau terbatal apabila bertukar fail telah dibaiki.
+- Tetapan tema disusun semula.
+- Palet baharu memudahkan pemilihan warna sorotan, teks dan penanda buku.
+- Butang main balik TTS kini boleh disusun semula dan disembunyikan.
 </ms-MY>
 
 <nl-NL>
-- Een probleem in de lettertype-instellingen is opgelost.
-- Je kunt nu een getal invoeren voor de grootte van de tussenruimtes op de werkbalk.
-- De mediabediening bij het stoppen van tekst-naar-spraak (TTS) is aangepast.
-- Er zijn ingebouwde achtergrondgeluiden toegevoegd.
-- In Mijn bibliotheek heet ‘Opslag op afstand’ voortaan ‘Externe opslag’.
+- Bestanden openen en bewerken, ook in bulk, gaat sneller in grote bibliotheken.
+- Een probleem opgelost waarbij de slaaptimer van tekst-naar-spraak (TTS) voortijdig stopte of verviel bij het wisselen van bestand.
+- De thema-instellingen zijn opnieuw ingedeeld.
+- Met een nieuw kleurenpalet kies je makkelijker kleuren voor markeringen, tekst en bladwijzers.
+- Je kunt TTS-afspeelknoppen nu herschikken en verbergen.
 </nl-NL>
 
 <no-NO>
-- Rettet en feil i skrifttypeinnstillingene.
-- Du kan nå angi størrelsen på mellomrom i verktøylinjen med tall.
-- Justerte mediekontrollene når talesyntesen (TTS) stoppes.
-- La til innebygde bakgrunnslyder.
-- I Mitt bibliotek har «Fjernlagring» fått navnet «Ekstern lagring».
+- Det går raskere å åpne og redigere filer i store biblioteker, også når du redigerer flere samtidig.
+- Rettet en feil der innsovningstimeren for tekst-til-tale (TTS) stoppet for tidlig eller ble avbrutt ved filbytte.
+- Temainnstillingene er omorganisert.
+- En ny fargepalett gjør det enklere å velge farger for uthevinger, tekst og bokmerker.
+- Du kan nå endre rekkefølgen på og skjule avspillingsknappene for TTS.
 </no-NO>
 
 <pl-PL>
-- Naprawiono błąd w ustawieniach czcionki.
-- Rozmiar odstępów na pasku narzędzi można teraz wpisać jako liczbę.
-- Zmieniono działanie przycisków multimedialnych po zatrzymaniu odczytu tekstu (TTS).
-- Dodano wbudowane dźwięki tła.
-- W Mojej bibliotece zmieniono nazwę „Pamięć zdalna” na „Pamięć zewnętrzna”.
+- Otwieranie, edycja i zbiorcza edycja plików w dużych bibliotekach są szybsze.
+- Usunięto błąd, przez który wyłącznik czasowy czytania na głos (TTS) zatrzymywał się za wcześnie lub był anulowany po zmianie pliku.
+- Uporządkowano ustawienia motywu.
+- Nowa paleta ułatwia wybór kolorów wyróżnień, tekstu i zakładek.
+- Możesz teraz zmieniać kolejność i ukrywać przyciski odtwarzania TTS.
 </pl-PL>
 
 <pt-BR>
-- Corrigimos um problema nas configurações de fonte.
-- Agora você pode inserir valores numéricos para os espaços na barra de ferramentas.
-- Ajustamos os controles de mídia ao interromper a leitura em voz alta (TTS).
-- Adicionamos sons de fundo integrados.
-- Em Minha biblioteca, “Armazenamento remoto” passou a se chamar “Armazenamento externo”.
+- Abrir e editar arquivos, inclusive em lote, ficou mais rápido em bibliotecas grandes.
+- Corrigimos um problema que interrompia antes da hora o temporizador de desligamento da leitura em voz alta (TTS) ou o cancelava ao trocar de arquivo.
+- Reorganizamos as configurações de tema.
+- Uma nova paleta facilita a escolha das cores de realces, texto e marcadores.
+- Agora você pode reordenar e ocultar os botões de reprodução do TTS.
 </pt-BR>
 
 <ro>
-- Am corectat o problemă din setările fontului.
-- Acum poți introduce valori numerice pentru spațiile din bara de instrumente.
-- Am ajustat comenzile media la oprirea citirii cu voce tare (TTS).
-- Am adăugat sunete de fundal integrate.
-- În Biblioteca mea, „Stocare la distanță” a devenit „Stocare externă”.
+- Deschiderea și editarea fișierelor, inclusiv în lot, sunt mai rapide în bibliotecile mari.
+- Am remediat o problemă care oprea prea devreme temporizatorul de oprire pentru citirea cu voce (TTS) sau îl anula la schimbarea fișierului.
+- Am reorganizat setările temei.
+- O paletă nouă simplifică alegerea culorilor pentru evidențieri, text și semne de carte.
+- Poți reordona și ascunde butoanele de redare TTS.
 </ro>
 
 <ru-RU>
-- Исправлена ошибка в настройках шрифта.
-- Размер промежутков на панели инструментов теперь можно задать числом.
-- Скорректирована работа элементов управления мультимедиа при остановке озвучивания текста (TTS).
-- Добавлены встроенные фоновые звуки.
-- В разделе «Моя библиотека» пункт «Удалённое хранилище» переименован во «Внешнее хранилище».
+- В больших библиотеках файлы быстрее открываются и редактируются, в том числе пакетно.
+- Исправлена ошибка, из-за которой таймер сна синтеза речи (TTS) останавливался раньше времени или сбрасывался при смене файла.
+- Обновлена структура настроек темы.
+- Новая палитра упрощает выбор цветов выделения, текста и закладок.
+- Теперь кнопки воспроизведения TTS можно переставлять и скрывать.
 </ru-RU>
 
 <th>
-- แก้ไขปัญหาในการตั้งค่าแบบอักษร
-- ตอนนี้สามารถป้อนขนาดช่องว่างบนแถบเครื่องมือเป็นตัวเลขได้
-- ปรับการทำงานของตัวควบคุมสื่อเมื่อหยุดอ่านออกเสียง (TTS)
-- เพิ่มเสียงพื้นหลังที่มาพร้อมแอป
-- เปลี่ยนชื่อ “พื้นที่จัดเก็บระยะไกล” ในคลังของฉันเป็น “พื้นที่จัดเก็บภายนอก”
+- เปิด แก้ไข และแก้ไขไฟล์หลายรายการพร้อมกันได้เร็วขึ้นในคลังที่มีไฟล์จำนวนมาก
+- แก้ปัญหาตัวตั้งเวลาปิดการอ่านออกเสียง (TTS) หยุดก่อนกำหนดหรือถูกยกเลิกเมื่อสลับไฟล์
+- จัดระเบียบการตั้งค่าธีมใหม่
+- จานสีใหม่ช่วยให้เลือกสีไฮไลต์ ข้อความ และบุ๊กมาร์กได้ง่ายขึ้น
+- ตอนนี้จัดลำดับและซ่อนปุ่มควบคุมการอ่านออกเสียงได้
 </th>
 
 <tr-TR>
-- Yazı tipi ayarlarındaki bir sorun düzeltildi.
-- Araç çubuğundaki boşlukların boyutu artık sayıyla girilebiliyor.
-- Metin okuma (TTS) durdurulduğunda medya denetimlerinin davranışı ayarlandı.
-- Yerleşik arka plan sesleri eklendi.
-- Kitaplığım bölümünde “Uzak Depolama” adı “Harici Depolama” olarak değiştirildi.
+- Büyük kitaplıklarda dosyaları açma, düzenleme ve toplu düzenleme hızlandı.
+- Sesli okuma (TTS) uyku zamanlayıcısının erken durması veya dosya değiştirildiğinde iptal olması düzeltildi.
+- Tema ayarları yeniden düzenlendi.
+- Yeni renk paletiyle vurgu, metin ve yer imi renklerini seçmek daha kolay.
+- TTS oynatma düğmelerini artık yeniden sıralayabilir ve gizleyebilirsiniz.
 </tr-TR>
 
 <uk>
-- Виправлено помилку в налаштуваннях шрифтів.
-- Розмір проміжків на панелі інструментів тепер можна вказувати числом.
-- Скориговано роботу елементів керування медіа після зупинки озвучення тексту (TTS).
-- Додано вбудовані фонові звуки.
-- У розділі «Моя бібліотека» пункт «Віддалене сховище» перейменовано на «Зовнішнє сховище».
+- У великих бібліотеках файли відкриваються й редагуються швидше, зокрема під час пакетного редагування.
+- Виправлено помилку, через яку таймер сну озвучення (TTS) зупинявся завчасно або скасовувався під час зміни файлу.
+- Оновлено структуру налаштувань теми.
+- Нова палітра спрощує вибір кольорів виділення, тексту та закладок.
+- Кнопки відтворення TTS тепер можна переставляти й приховувати.
 </uk>
 
 <vi>
-- Đã sửa lỗi trong phần cài đặt phông chữ.
-- Giờ đây bạn có thể nhập kích thước khoảng trống trên thanh công cụ bằng số.
-- Đã điều chỉnh cách điều khiển phương tiện hoạt động khi dừng đọc văn bản (TTS).
-- Đã thêm âm thanh nền có sẵn trong ứng dụng.
-- Trong Thư viện của tôi, “Bộ nhớ từ xa” được đổi tên thành “Bộ nhớ ngoài”.
+- Mở, chỉnh sửa và chỉnh sửa hàng loạt tệp nhanh hơn trong thư viện lớn.
+- Đã sửa lỗi hẹn giờ tắt đọc văn bản (TTS) dừng sớm hoặc bị hủy khi đổi tệp.
+- Đã sắp xếp lại phần cài đặt giao diện.
+- Bảng màu mới giúp chọn màu tô sáng, văn bản và dấu trang dễ hơn.
+- Giờ đây, bạn có thể đổi thứ tự và ẩn các nút phát TTS.
 </vi>
 
 <zh-CN>
-- 修复了字体设置中的问题。
-- 现在可以输入数值来设置工具栏的空白间距。
-- 调整了停止文字朗读（TTS）时媒体控件的行为。
-- 新增内置背景音效。
-- “我的书库”中的“远程存储”已更名为“外部存储”。
+- 书库文件较多时，打开、编辑和批量修改文件更快。
+- 修复了朗读（TTS）定时关闭计时器中途停止或在切换文件时被取消的问题。
+- 重新整理了主题设置。
+- 使用新调色板可更方便地选择高亮、文字和书签颜色。
+- 现在可以调整朗读播放按钮的顺序，也可以隐藏按钮。
 </zh-CN>
 
 <zh-HK>
-- 修正了字體設定的問題。
-- 現在可輸入數值來設定工具列的留白大小。
-- 調整了停止文字朗讀（TTS）時媒體控制項的運作方式。
-- 新增內置背景聲音。
-- 「我的書庫」中的「遠端儲存空間」已改名為「外部儲存空間」。
+- 書庫檔案較多時，開啟、編輯和批次修改檔案更快。
+- 修正了朗讀（TTS）自動關閉計時器中途停止或在切換檔案時被取消的問題。
+- 重新整理了主題設定。
+- 新調色盤讓你更方便選擇標示、文字和書籤的顏色。
+- 現在可以調整朗讀播放按鈕的次序，也可以隱藏按鈕。
 </zh-HK>
 
 <zh-TW>
-- 修正了字型設定的問題。
-- 現在可輸入數值來設定工具列的留白大小。
-- 調整了停止文字轉語音（TTS）時媒體控制項的行為。
-- 新增內建背景音效。
-- 「我的書庫」中的「遠端儲存空間」已更名為「外部儲存空間」。
+- 書庫檔案較多時，開啟、編輯及批次修改檔案更快。
+- 修正朗讀（TTS）自動關閉計時器中途停止或在切換檔案時被取消的問題。
+- 重新整理了主題設定。
+- 新的調色盤讓醒目標示、文字和書籤的顏色更容易選擇。
+- 現在可調整朗讀播放按鈕的順序，也可隱藏按鈕。
 </zh-TW>
