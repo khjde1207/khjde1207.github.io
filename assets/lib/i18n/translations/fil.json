@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→ Mga Larawan",
   "개행정리": "Malinis na linya break",
   "일괄수정": "Palitan ng batch",
+  "TXT를 열 때 자동 일괄수정": "Awtomatikong batch replace sa pagbukas ng TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Isang beses itong tatakbo sa bawat TXT file.",
   "테스트": "Pagsubok",
   "진행바 테스트": "Subukan ang bar ng progreso",
   "번역할 내용이 없습니다.": "Walang text na isasalin.",

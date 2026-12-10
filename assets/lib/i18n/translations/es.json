@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→Imágenes",
   "개행정리": "Saltos de línea limpios",
   "일괄수정": "Reemplazo por lotes",
+  "TXT를 열 때 자동 일괄수정": "Reemplazo por lotes automático al abrir TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Se ejecuta una vez por archivo TXT.",
   "테스트": "prueba",
   "진행바 테스트": "Prueba de barra de progreso",
   "번역할 내용이 없습니다.": "No hay texto para traducir.",

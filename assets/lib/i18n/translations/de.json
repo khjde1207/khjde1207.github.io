@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→Bilder",
   "개행정리": "Klare Zeilenumbrüche",
   "일괄수정": "Batch-Ersatz",
+  "TXT를 열 때 자동 일괄수정": "Automatisch beim Öffnen von TXT ersetzen",
+  "TXT 파일마다 한 번 실행합니다.": "Die Stapelersetzung wird einmal pro TXT-Datei ausgeführt.",
   "테스트": "Testen",
   "진행바 테스트": "Fortschrittsbalkentest",
   "번역할 내용이 없습니다.": "Es gibt keinen zu übersetzenden Text.",

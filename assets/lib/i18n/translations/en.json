@@ -80,6 +80,8 @@
   "PDF→이미지": "PDF→Images",
   "개행정리": "Clean line breaks",
   "일괄수정": "Batch replace",
+  "TXT를 열 때 자동 일괄수정": "Automatically batch replace when opening TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Runs once per TXT file.",
   "테스트": "Test",
   "진행바 테스트": "Progress bar test",
   "번역할 내용이 없습니다.": "There is no text to translate.",

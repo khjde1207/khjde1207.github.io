@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF → Obrazy",
   "개행정리": "Czyste podziały linii",
   "일괄수정": "Wymiana partii",
+  "TXT를 열 때 자동 일괄수정": "Automatyczna zamiana zbiorcza przy otwieraniu TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Uruchamia się raz dla każdego pliku TXT.",
   "테스트": "Testuj",
   "진행바 테스트": "Test paska postępu",
   "번역할 내용이 없습니다.": "Brak tekstu do przetłumaczenia.",

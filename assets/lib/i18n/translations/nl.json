@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF → Afbeeldingen",
   "개행정리": "Schone regeleinden",
   "일괄수정": "Partij vervangen",
+  "TXT를 열 때 자동 일괄수정": "Automatisch batchgewijs vervangen bij openen van TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Wordt eenmaal per TXT-bestand uitgevoerd.",
   "테스트": "Testen",
   "진행바 테스트": "Voortgangsbalktest",
   "번역할 내용이 없습니다.": "Er is geen tekst om te vertalen.",

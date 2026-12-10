@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→Immagini",
   "개행정리": "Interruzioni di linea pulite",
   "일괄수정": "Sostituzione batch",
+  "TXT를 열 때 자동 일괄수정": "Sostituzione in blocco automatica all’apertura di un TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Viene eseguita una volta per file TXT.",
   "테스트": "Prova",
   "진행바 테스트": "Test della barra di avanzamento",
   "번역할 내용이 없습니다.": "Non c'è testo da tradurre.",

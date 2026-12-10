@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→Resimler",
   "개행정리": "Satır sonlarını temizle",
   "일괄수정": "Toplu değiştirme",
+  "TXT를 열 때 자동 일괄수정": "TXT açılırken otomatik toplu değiştirme",
+  "TXT 파일마다 한 번 실행합니다.": "Her TXT dosyası için bir kez çalışır.",
   "테스트": "testi",
   "진행바 테스트": "İlerleme çubuğu testi",
   "번역할 내용이 없습니다.": "Çevrilecek metin yok.",

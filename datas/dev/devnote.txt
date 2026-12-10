@@ -1,134 +1,162 @@
 <ar>
-- أصلحنا خطأً كان يمنع فتح إعداد إظهار شريط أدوات القارئ في وضع ملء الشاشة من ملفات الإعدادات.
-- يمكنك الآن ضبط الموضع الرأسي لأيقونات شريط أدوات القارئ في وضع ملء الشاشة.
+- أُصلحت مشكلة عدم تحديث الخلفية وتخطيط أزرار التشغيل عند تبديل ملف الإعدادات.
+- أُضيف خيار لتطبيق التصحيحات المجمّعة تلقائيًا عند فتح ملف.
+- أُصلح خطأ متقطع في مكتبتي.
+- أُصلح تجمّد التطبيق عند حذف ملف مفتوح.
 </ar>
-
 <de-DE>
-- Ein Fehler wurde behoben, durch den sich die Einstellung zur Anzeige der Lese-Werkzeugleiste im Vollbildmodus in Einstellungsprofilen nicht öffnen ließ.
-- Die Symbole der Lese-Werkzeugleiste lassen sich im Vollbildmodus nach oben oder unten verschieben.
+- Hintergrund und Anordnung der Wiedergabetasten werden beim Profilwechsel wieder aktualisiert.
+- Neue Option für automatische Sammelkorrekturen beim Öffnen einer Datei.
+- Ein sporadischer Fehler in „Meine Bibliothek“ wurde behoben.
+- Die App friert beim Löschen einer geöffneten Datei nicht mehr ein.
 </de-DE>
-
 <en-US>
-- Fixed an error that prevented opening the fullscreen reader toolbar visibility setting in settings profiles.
-- You can now move reader toolbar icons up or down in fullscreen mode.
+- Fixed backgrounds and playback button layouts failing to update when switching settings profiles.
+- Added an option to apply batch corrections automatically when opening a file.
+- Fixed an intermittent error in My Library.
+- Fixed a freeze when deleting an open file.
 </en-US>
-
 <es-ES>
-- Corregimos un error que impedía abrir el ajuste de visibilidad de la barra de herramientas del lector en pantalla completa desde los perfiles de configuración.
-- Ahora puedes mover hacia arriba o hacia abajo los iconos de la barra de herramientas del lector en pantalla completa.
+- Se ha corregido un fallo que impedía actualizar el fondo y la disposición de los botones de reproducción al cambiar de perfil de ajustes.
+- Nueva opción para aplicar correcciones en lote al abrir un archivo.
+- Se ha corregido un error intermitente en Mi biblioteca.
+- Se ha corregido un bloqueo al eliminar un archivo abierto.
 </es-ES>
-
 <fa>
-- خطایی را برطرف کردیم که مانع باز کردن تنظیم نمایش نوار ابزار مطالعه در حالت تمام‌صفحه از نمایه‌های تنظیمات می‌شد.
-- اکنون می‌توانید نمادهای نوار ابزار مطالعه را در حالت تمام‌صفحه بالا یا پایین ببرید.
+- مشکل به‌روزرسانی نشدن پس‌زمینه و چیدمان دکمه‌های پخش هنگام تغییر نمایهٔ تنظیمات برطرف شد.
+- گزینه‌ای برای اعمال خودکار اصلاحات دسته‌ای هنگام باز کردن فایل اضافه شد.
+- خطای گاه‌به‌گاه در «کتابخانهٔ من» برطرف شد.
+- مشکل هنگ کردن برنامه هنگام حذف فایل باز برطرف شد.
 </fa>
-
 <fil>
-- Inayos ang error na pumipigil sa pagbukas ng setting para sa pagpapakita ng toolbar ng reader sa full screen mula sa mga profile ng setting.
-- Maaari mo nang ilipat pataas o pababa ang mga icon ng toolbar ng reader sa full screen.
+- Inayos ang hindi pag-update ng background at ayos ng mga button ng pag-play kapag nagpapalit ng profile ng mga setting.
+- Nagdagdag ng opsyon para awtomatikong ilapat ang mga sabayang pagwawasto sa pagbukas ng file.
+- Inayos ang paminsan-minsang error sa Aking Library.
+- Inayos ang pag-freeze kapag nagde-delete ng bukas na file.
 </fil>
-
 <fr-FR>
-- Correction d’une erreur qui empêchait d’ouvrir, depuis les profils de réglages, l’option d’affichage de la barre d’outils du lecteur en plein écran.
-- Vous pouvez désormais déplacer les icônes de la barre d’outils du lecteur vers le haut ou le bas en plein écran.
+- Correction d’un problème de mise à jour du fond et de la disposition des boutons de lecture au changement de profil de réglages.
+- Nouvelle option de correction automatique par lot à l’ouverture d’un fichier.
+- Correction d’une erreur intermittente dans Ma bibliothèque.
+- Correction d’un blocage à la suppression d’un fichier ouvert.
 </fr-FR>
-
 <hi-IN>
-- सेटिंग प्रोफ़ाइल से फ़ुल स्क्रीन में रीडर टूलबार दिखाने का विकल्प खोलने में आने वाली त्रुटि ठीक की गई।
-- अब आप फ़ुल स्क्रीन में रीडर टूलबार के आइकन ऊपर या नीचे कर सकते हैं।
+- सेटिंग्स प्रोफ़ाइल बदलने पर बैकग्राउंड और प्लेबैक बटनों का लेआउट अपडेट न होने की समस्या ठीक की गई।
+- फ़ाइल खोलते समय समूह में सुधार अपने आप लागू करने का विकल्प जोड़ा गया।
+- मेरी लाइब्रेरी में कभी-कभी आने वाली त्रुटि ठीक की गई।
+- खुली हुई फ़ाइल हटाने पर ऐप अटकने की समस्या ठीक की गई।
 </hi-IN>
-
 <id>
-- Memperbaiki kesalahan yang membuat pengaturan untuk menampilkan bilah alat pembaca dalam layar penuh tidak dapat dibuka dari profil pengaturan.
-- Kini Anda dapat menggeser ikon bilah alat pembaca ke atas atau ke bawah dalam mode layar penuh.
+- Memperbaiki latar belakang dan tata letak tombol pemutaran yang tidak diperbarui saat mengganti profil pengaturan.
+- Menambahkan opsi untuk menerapkan koreksi massal secara otomatis saat membuka file.
+- Memperbaiki kesalahan yang sesekali muncul di Perpustakaan Saya.
+- Memperbaiki aplikasi yang macet saat menghapus file yang sedang terbuka.
 </id>
-
 <it-IT>
-- Corretto un errore che impediva di aprire, dai profili delle impostazioni, l’opzione per mostrare la barra degli strumenti del lettore a schermo intero.
-- Ora puoi spostare verso l’alto o verso il basso le icone della barra degli strumenti del lettore a schermo intero.
+- Risolto un problema che impediva l’aggiornamento dello sfondo e della disposizione dei pulsanti di riproduzione al cambio di profilo delle impostazioni.
+- Nuova opzione per applicare correzioni in blocco all’apertura di un file.
+- Risolto un errore intermittente in La mia libreria.
+- Risolto un blocco quando si elimina un file aperto.
 </it-IT>
-
 <ja-JP>
-- 設定プロファイルで、全画面表示時のビューアツールバーの表示設定を開けない不具合を修正しました。
-- 全画面表示時にビューアツールバーのアイコンを上下に移動できるようになりました。
+- 設定プロファイルを切り替えても背景と再生ボタンの配置が更新されない問題を修正しました。
+- ファイルを開くときに一括修正を自動で適用するオプションを追加しました。
+- マイライブラリでまれに発生するエラーを修正しました。
+- 開いているファイルを削除するとアプリが応答しなくなる問題を修正しました。
 </ja-JP>
-
 <ko-KR>
-- 설정 프로필에서 전체화면 툴바 표시 설정이 오류로 열리지 않던 문제를 수정했습니다.
-- 전체화면에서 뷰어 툴바 아이콘의 높이를 조절할 수 있습니다.
+- 설정 프로필을 전환할 때 배경과 재생 버튼 배치가 바뀌지 않던 문제를 수정했습니다.
+- 파일을 열 때 일괄 수정을 자동으로 적용하는 옵션을 추가했습니다.
+- 내 서재에서 간헐적으로 발생하던 오류를 수정했습니다.
+- 열려 있는 파일을 삭제할 때 앱이 멈추던 문제를 수정했습니다.
 </ko-KR>
-
 <mn-MN>
-- Тохиргооны профайлаас бүтэн дэлгэцийн горимд уншигчийн хэрэгслийн мөрийг харуулах тохиргоог нээхэд гардаг алдааг заслаа.
-- Одоо бүтэн дэлгэцийн горимд уншигчийн хэрэгслийн мөрийн дүрсүүдийг дээш, доош хөдөлгөж болно.
+- Тохиргооны профайлыг солиход дэвсгэр болон тоглуулах товчнуудын байрлал шинэчлэгдэхгүй байсан алдааг зассан.
+- Файл нээх үед бөөн засварыг автоматаар хэрэглэх сонголт нэмсэн.
+- Миний сан хэсэгт үе үе гардаг алдааг зассан.
+- Нээлттэй файлыг устгахад апп гацдаг байсныг зассан.
 </mn-MN>
-
 <ms-MY>
-- Membaiki ralat yang menghalang tetapan paparan bar alat pembaca dalam skrin penuh daripada dibuka melalui profil tetapan.
-- Kini anda boleh mengalihkan ikon bar alat pembaca ke atas atau ke bawah dalam mod skrin penuh.
+- Membaiki masalah latar belakang dan susun atur butang main balik yang tidak dikemas kini apabila profil tetapan ditukar.
+- Menambah pilihan untuk menggunakan pembetulan pukal secara automatik apabila fail dibuka.
+- Membaiki ralat yang kadangkala berlaku dalam Pustaka Saya.
+- Membaiki masalah aplikasi tergendala apabila fail yang terbuka dipadamkan.
 </ms-MY>
-
 <nl-NL>
-- Een fout opgelost waardoor de instelling voor het tonen van de leeswerkbalk in volledig scherm niet vanuit instellingenprofielen kon worden geopend.
-- Je kunt de pictogrammen op de leeswerkbalk in volledig scherm nu omhoog of omlaag verplaatsen.
+- Opgelost dat de achtergrond en de indeling van de afspeelknoppen bij het wisselen van instellingenprofiel niet werden bijgewerkt.
+- Nieuwe optie om bij het openen van een bestand automatisch batchcorrecties toe te passen.
+- Een incidentele fout in Mijn bibliotheek verholpen.
+- Vastlopen bij het verwijderen van een geopend bestand verholpen.
 </nl-NL>
-
 <no-NO>
-- Rettet en feil som gjorde at innstillingen for å vise leseverktøylinjen i fullskjerm ikke kunne åpnes fra innstillingsprofiler.
-- Du kan nå flytte ikonene på leseverktøylinjen opp eller ned i fullskjerm.
+- Rettet at bakgrunnen og plasseringen av avspillingsknappene ikke ble oppdatert ved bytte av innstillingsprofil.
+- Nytt valg for automatisk å bruke samlede rettelser når en fil åpnes.
+- Rettet en feil som av og til oppstod i Mitt bibliotek.
+- Rettet at appen hang ved sletting av en åpen fil.
 </no-NO>
-
 <pl-PL>
-- Naprawiono błąd, który uniemożliwiał otwarcie w profilach ustawień opcji wyświetlania paska narzędzi czytnika w trybie pełnoekranowym.
-- Ikony na pasku narzędzi czytnika można teraz przesuwać w górę lub w dół w trybie pełnoekranowym.
+- Naprawiono brak aktualizacji tła i układu przycisków odtwarzania po zmianie profilu ustawień.
+- Dodano opcję automatycznego stosowania korekt zbiorczych przy otwieraniu pliku.
+- Naprawiono sporadyczny błąd w Mojej bibliotece.
+- Naprawiono zawieszanie się aplikacji przy usuwaniu otwartego pliku.
 </pl-PL>
-
 <pt-BR>
-- Corrigimos um erro que impedia abrir, nos perfis de configurações, a opção de exibir a barra de ferramentas do leitor em tela cheia.
-- Agora você pode mover os ícones da barra de ferramentas do leitor para cima ou para baixo em tela cheia.
+- Corrigido um problema que impedia a atualização do plano de fundo e da disposição dos botões de reprodução ao trocar de perfil de configurações.
+- Nova opção para aplicar correções em lote automaticamente ao abrir um arquivo.
+- Corrigido um erro intermitente em Minha biblioteca.
+- Corrigido um travamento ao excluir um arquivo aberto.
 </pt-BR>
-
 <ro>
-- Am remediat o eroare care împiedica deschiderea, din profilurile de setări, a opțiunii de afișare a barei de instrumente a cititorului în modul ecran complet.
-- Acum puteți muta în sus sau în jos pictogramele barei de instrumente a cititorului în modul ecran complet.
+- S-a remediat o problemă care împiedica actualizarea fundalului și a aranjării butoanelor de redare la schimbarea profilului de setări.
+- Opțiune nouă pentru aplicarea automată a corecțiilor în lot la deschiderea unui fișier.
+- S-a remediat o eroare ocazională în Biblioteca mea.
+- S-a remediat blocarea aplicației la ștergerea unui fișier deschis.
 </ro>
-
 <ru-RU>
-- Исправлена ошибка, из-за которой в профилях настроек не открывалась настройка отображения панели инструментов в полноэкранном режиме чтения.
-- Теперь значки панели инструментов в полноэкранном режиме чтения можно сдвигать вверх или вниз.
+- Исправлена ошибка, из-за которой фон и расположение кнопок воспроизведения не обновлялись при смене профиля настроек.
+- Добавлена возможность автоматически применять пакетные исправления при открытии файла.
+- Исправлена периодическая ошибка в разделе «Моя библиотека».
+- Исправлено зависание приложения при удалении открытого файла.
 </ru-RU>
-
 <th>
-- แก้ไขข้อผิดพลาดที่ทำให้เปิดการตั้งค่าการแสดงแถบเครื่องมือของตัวอ่านในโหมดเต็มหน้าจอจากโปรไฟล์การตั้งค่าไม่ได้
-- ตอนนี้สามารถเลื่อนไอคอนแถบเครื่องมือของตัวอ่านขึ้นหรือลงในโหมดเต็มหน้าจอได้
+- แก้ไขปัญหาพื้นหลังและตำแหน่งปุ่มเล่นไม่อัปเดตเมื่อสลับโปรไฟล์การตั้งค่า
+- เพิ่มตัวเลือกใช้การแก้ไขแบบกลุ่มโดยอัตโนมัติเมื่อเปิดไฟล์
+- แก้ไขข้อผิดพลาดที่เกิดขึ้นเป็นครั้งคราวในคลังของฉัน
+- แก้ไขอาการแอปค้างเมื่อลบไฟล์ที่เปิดอยู่
 </th>
-
 <tr-TR>
-- Ayar profillerinden tam ekranda okuyucu araç çubuğunu gösterme ayarının açılmasını engelleyen bir hata düzeltildi.
-- Artık tam ekranda okuyucu araç çubuğu simgelerini yukarı veya aşağı taşıyabilirsiniz.
+- Ayar profili değiştirildiğinde arka planın ve oynatma düğmelerinin düzeninin güncellenmemesi düzeltildi.
+- Dosya açılırken toplu düzeltmeleri otomatik uygulama seçeneği eklendi.
+- Kitaplığım’da zaman zaman oluşan bir hata düzeltildi.
+- Açık bir dosya silindiğinde uygulamanın donması düzeltildi.
 </tr-TR>
-
 <uk>
-- Виправлено помилку, через яку в профілях налаштувань не відкривався параметр показу панелі інструментів читача в повноекранному режимі.
-- Тепер піктограми панелі інструментів читача можна пересувати вгору або вниз у повноекранному режимі.
+- Виправлено помилку, через яку тло та розташування кнопок відтворення не оновлювалися під час зміни профілю налаштувань.
+- Додано можливість автоматично застосовувати пакетні виправлення під час відкриття файлу.
+- Виправлено помилку, яка час від часу виникала в розділі «Моя бібліотека».
+- Виправлено зависання програми під час видалення відкритого файлу.
 </uk>
-
 <vi>
-- Đã sửa lỗi không thể mở tùy chọn hiển thị thanh công cụ của trình đọc ở chế độ toàn màn hình trong hồ sơ cài đặt.
-- Giờ đây, bạn có thể di chuyển các biểu tượng trên thanh công cụ của trình đọc lên hoặc xuống ở chế độ toàn màn hình.
+- Đã khắc phục lỗi không cập nhật hình nền và bố cục nút phát khi đổi hồ sơ cài đặt.
+- Thêm tùy chọn tự động áp dụng chỉnh sửa hàng loạt khi mở tệp.
+- Đã khắc phục lỗi thỉnh thoảng xảy ra trong Thư viện của tôi.
+- Đã khắc phục tình trạng ứng dụng bị treo khi xóa tệp đang mở.
 </vi>
-
 <zh-CN>
-- 修复了在设置配置中无法打开全屏显示阅读器工具栏选项的问题。
-- 现在可以上下调整全屏模式下阅读器工具栏图标的位置。
+- 修复了切换设置配置时背景和播放按钮布局未更新的问题。
+- 新增打开文件时自动应用批量修正的选项。
+- 修复了“我的书库”中偶尔出现的错误。
+- 修复了删除已打开的文件时应用卡住的问题。
 </zh-CN>
-
 <zh-HK>
-- 修正設定設定檔中無法開啟全螢幕顯示閱讀器工具列選項的問題。
-- 現在可以在全螢幕模式中上下調整閱讀器工具列圖示的位置。
+- 修正切換設定檔時背景及播放按鈕配置未有更新的問題。
+- 新增開啟檔案時自動套用批次修正的選項。
+- 修正「我的書庫」偶爾出現的錯誤。
+- 修正刪除已開啟的檔案時應用程式停止回應的問題。
 </zh-HK>
-
 <zh-TW>
-- 修正設定檔中無法開啟全螢幕顯示閱讀器工具列選項的問題。
-- 現在可以在全螢幕模式下上下調整閱讀器工具列圖示的位置。
+- 修正切換設定檔時未更新背景與播放按鈕配置的問題。
+- 新增開啟檔案時自動套用批次修正的選項。
+- 修正「我的書庫」偶爾發生的錯誤。
+- 修正刪除已開啟的檔案時應用程式無回應的問題。
 </zh-TW>

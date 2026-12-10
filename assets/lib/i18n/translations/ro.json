@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→Imagini",
   "개행정리": "Rupere de linie curată",
   "일괄수정": "Înlocuire lot",
+  "TXT를 열 때 자동 일괄수정": "Înlocuire automată în lot la deschiderea unui fișier TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Se execută o dată pentru fiecare fișier TXT.",
   "테스트": "Testează",
   "진행바 테스트": "Testul barei de progres",
   "번역할 내용이 없습니다.": "Nu există text de tradus.",

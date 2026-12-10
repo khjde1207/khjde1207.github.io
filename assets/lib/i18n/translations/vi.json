@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→Hình ảnh",
   "개행정리": "Ngắt dòng rõ ràng",
   "일괄수정": "Thay thế hàng loạt",
+  "TXT를 열 때 자동 일괄수정": "Tự động thay thế hàng loạt khi mở TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Chạy một lần cho mỗi tệp TXT.",
   "테스트": "kiểm tra",
   "진행바 테스트": "Kiểm tra thanh tiến trình",
   "번역할 내용이 없습니다.": "Không có văn bản để dịch.",

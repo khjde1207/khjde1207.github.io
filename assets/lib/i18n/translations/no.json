@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→ Bilder",
   "개행정리": "Rene linjebrudd",
   "일괄수정": "Batchbytte",
+  "TXT를 열 때 자동 일괄수정": "Automatisk masseerstatning når TXT åpnes",
+  "TXT 파일마다 한 번 실행합니다.": "Kjøres én gang per TXT-fil.",
   "테스트": "Test",
   "진행바 테스트": "Fremdriftsindikatortest",
   "번역할 내용이 없습니다.": "Det er ingen tekst å oversette.",

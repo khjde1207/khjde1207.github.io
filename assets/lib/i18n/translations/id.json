@@ -81,6 +81,8 @@
   "PDF→이미지": "PDF→Gambar",
   "개행정리": "Jeda garis yang bersih",
   "일괄수정": "Penggantian batch",
+  "TXT를 열 때 자동 일괄수정": "Penggantian massal otomatis saat membuka TXT",
+  "TXT 파일마다 한 번 실행합니다.": "Dijalankan sekali untuk setiap file TXT.",
   "테스트": "Tes",
   "진행바 테스트": "Tes bilah kemajuan",
   "번역할 내용이 없습니다.": "Tidak ada teks untuk diterjemahkan.",
