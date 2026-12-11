@@ -1,162 +1,162 @@
 <ar>
-- أُصلحت مشكلة عدم تحديث الخلفية وتخطيط أزرار التشغيل عند تبديل ملف الإعدادات.
-- أُضيف خيار لتطبيق التصحيحات المجمّعة تلقائيًا عند فتح ملف.
-- أُصلح خطأ متقطع في مكتبتي.
-- أُصلح تجمّد التطبيق عند حذف ملف مفتوح.
+- أُصلحت إعادة قراءة المقطع نفسه أو عدم تطابق التمييز مع موضع القراءة عند الضغط على التالي أو السابق أثناء النطق.
+- تحسّن نطق نص OCR بإزالة فواصل الأسطر الزائدة في كل قسم جانبي ووصل الجمل المقطوعة عند حدود الأقسام أو الصفحات.
+- أُضيف النسخ والنقل إلى نافذة الملفات المنبثقة وشريط أدوات التحديد المتعدد.
+- أُصلح خطأ في الأحرف كاملة العرض.
 </ar>
 <de-DE>
-- Hintergrund und Anordnung der Wiedergabetasten werden beim Profilwechsel wieder aktualisiert.
-- Neue Option für automatische Sammelkorrekturen beim Öffnen einer Datei.
-- Ein sporadischer Fehler in „Meine Bibliothek“ wurde behoben.
-- Die App friert beim Löschen einer geöffneten Datei nicht mehr ein.
+- Beim Tippen auf Weiter oder Zurück während der Sprachausgabe wurde manchmal derselbe Abschnitt erneut gelesen oder die Markierung folgte der Leseposition nicht. Das wurde behoben.
+- Bei OCR-Texten werden überflüssige Zeilenumbrüche je Spalte entfernt und Sätze über Spalten- und Seitengrenzen hinweg vorgelesen.
+- Kopieren und Verschieben sind jetzt im Datei-Popup und in der Leiste für die Mehrfachauswahl verfügbar.
+- Ein Fehler mit Zeichen voller Breite wurde behoben.
 </de-DE>
 <en-US>
-- Fixed backgrounds and playback button layouts failing to update when switching settings profiles.
-- Added an option to apply batch corrections automatically when opening a file.
-- Fixed an intermittent error in My Library.
-- Fixed a freeze when deleting an open file.
+- Fixed Next and Previous during text-to-speech sometimes rereading the same passage or leaving the highlight out of sync.
+- OCR read-aloud now removes extra line breaks in each column and continues sentences across column and page breaks.
+- Added Copy and Move to the file popup and multi-select toolbar.
+- Fixed a bug affecting full-width characters.
 </en-US>
 <es-ES>
-- Se ha corregido un fallo que impedía actualizar el fondo y la disposición de los botones de reproducción al cambiar de perfil de ajustes.
-- Nueva opción para aplicar correcciones en lote al abrir un archivo.
-- Se ha corregido un error intermitente en Mi biblioteca.
-- Se ha corregido un bloqueo al eliminar un archivo abierto.
+- Se ha corregido un fallo por el que Siguiente o Anterior repetían el mismo fragmento o desincronizaban el resaltado durante la lectura en voz alta.
+- La lectura de texto OCR elimina saltos de línea innecesarios de cada columna y continúa las frases entre columnas y páginas.
+- Se han añadido Copiar y Mover a la ventana emergente de archivos y a la barra de selección múltiple.
+- Se ha corregido un fallo con caracteres de ancho completo.
 </es-ES>
 <fa>
-- مشکل به‌روزرسانی نشدن پس‌زمینه و چیدمان دکمه‌های پخش هنگام تغییر نمایهٔ تنظیمات برطرف شد.
-- گزینه‌ای برای اعمال خودکار اصلاحات دسته‌ای هنگام باز کردن فایل اضافه شد.
-- خطای گاه‌به‌گاه در «کتابخانهٔ من» برطرف شد.
-- مشکل هنگ کردن برنامه هنگام حذف فایل باز برطرف شد.
+- مشکل تکرار همان بخش یا ناهماهنگی برجسته‌سازی با محل خواندن هنگام زدن بعدی یا قبلی در خواندن صوتی برطرف شد.
+- در خواندن متن OCR، شکست‌های اضافی خط در هر ستون حذف می‌شوند و جمله‌ها در مرز ستون‌ها و صفحه‌ها پیوسته خوانده می‌شوند.
+- کپی و انتقال به پنجرهٔ بازشوی فایل و نوار ابزار انتخاب چندگانه اضافه شد.
+- خطای مربوط به نویسه‌های تمام‌عرض برطرف شد.
 </fa>
 <fil>
-- Inayos ang hindi pag-update ng background at ayos ng mga button ng pag-play kapag nagpapalit ng profile ng mga setting.
-- Nagdagdag ng opsyon para awtomatikong ilapat ang mga sabayang pagwawasto sa pagbukas ng file.
-- Inayos ang paminsan-minsang error sa Aking Library.
-- Inayos ang pag-freeze kapag nagde-delete ng bukas na file.
+- Inayos ang pag-ulit ng parehong bahagi o hindi pagsabay ng highlight kapag pinindot ang Susunod o Nakaraan habang nagbabasa nang malakas.
+- Inaalis na ang sobrang putol ng linya sa bawat column ng OCR at ipinagpapatuloy ang mga pangungusap sa kasunod na column o pahina.
+- Idinagdag ang Copy at Move sa file popup at toolbar para sa maramihang pagpili.
+- Inayos ang bug sa mga full-width na character.
 </fil>
 <fr-FR>
-- Correction d’un problème de mise à jour du fond et de la disposition des boutons de lecture au changement de profil de réglages.
-- Nouvelle option de correction automatique par lot à l’ouverture d’un fichier.
-- Correction d’une erreur intermittente dans Ma bibliothèque.
-- Correction d’un blocage à la suppression d’un fichier ouvert.
+- Correction de la répétition du même passage ou du décalage de la surbrillance avec Suivant ou Précédent pendant la lecture vocale.
+- La lecture du texte OCR supprime les sauts de ligne superflus dans chaque colonne et poursuit les phrases d’une colonne ou d’une page à l’autre.
+- Ajout de Copier et Déplacer dans la fenêtre contextuelle des fichiers et la barre de sélection multiple.
+- Correction d’un bug lié aux caractères pleine chasse.
 </fr-FR>
 <hi-IN>
-- सेटिंग्स प्रोफ़ाइल बदलने पर बैकग्राउंड और प्लेबैक बटनों का लेआउट अपडेट न होने की समस्या ठीक की गई।
-- फ़ाइल खोलते समय समूह में सुधार अपने आप लागू करने का विकल्प जोड़ा गया।
-- मेरी लाइब्रेरी में कभी-कभी आने वाली त्रुटि ठीक की गई।
-- खुली हुई फ़ाइल हटाने पर ऐप अटकने की समस्या ठीक की गई।
+- ज़ोर से पढ़ते समय अगला या पिछला दबाने पर वही अंश दोहराने या हाइलाइट के पढ़ने की जगह से मेल न खाने की समस्या ठीक की गई।
+- OCR पाठ में हर कॉलम के अनावश्यक लाइन ब्रेक हटते हैं और वाक्य अगले कॉलम या पन्ने तक लगातार पढ़े जाते हैं।
+- फ़ाइल पॉप-अप और एक से ज़्यादा फ़ाइलें चुनने वाले टूलबार में कॉपी और स्थानांतरित करने के विकल्प जोड़े गए।
+- पूर्ण-चौड़ाई वाले वर्णों की समस्या ठीक की गई।
 </hi-IN>
 <id>
-- Memperbaiki latar belakang dan tata letak tombol pemutaran yang tidak diperbarui saat mengganti profil pengaturan.
-- Menambahkan opsi untuk menerapkan koreksi massal secara otomatis saat membuka file.
-- Memperbaiki kesalahan yang sesekali muncul di Perpustakaan Saya.
-- Memperbaiki aplikasi yang macet saat menghapus file yang sedang terbuka.
+- Memperbaiki pengulangan bagian yang sama atau sorotan yang tidak sinkron saat menekan Berikutnya atau Sebelumnya dalam pembacaan suara.
+- Pembacaan teks OCR kini menghapus pemisah baris berlebih di tiap kolom dan meneruskan kalimat antar kolom atau halaman.
+- Menambahkan Salin dan Pindahkan ke pop-up file dan bilah alat pilihan ganda.
+- Memperbaiki masalah pada karakter lebar penuh.
 </id>
 <it-IT>
-- Risolto un problema che impediva l’aggiornamento dello sfondo e della disposizione dei pulsanti di riproduzione al cambio di profilo delle impostazioni.
-- Nuova opzione per applicare correzioni in blocco all’apertura di un file.
-- Risolto un errore intermittente in La mia libreria.
-- Risolto un blocco quando si elimina un file aperto.
+- Risolta la ripetizione dello stesso passaggio o la perdita di sincronia dell’evidenziazione con Avanti o Indietro durante la lettura vocale.
+- La lettura del testo OCR elimina gli a capo superflui in ogni colonna e prosegue le frasi tra colonne e pagine.
+- Aggiunti Copia e Sposta alla finestra pop-up dei file e alla barra di selezione multipla.
+- Corretto un errore con i caratteri a larghezza piena.
 </it-IT>
 <ja-JP>
-- 設定プロファイルを切り替えても背景と再生ボタンの配置が更新されない問題を修正しました。
-- ファイルを開くときに一括修正を自動で適用するオプションを追加しました。
-- マイライブラリでまれに発生するエラーを修正しました。
-- 開いているファイルを削除するとアプリが応答しなくなる問題を修正しました。
+- 読み上げ中に「次へ」「前へ」を押すと同じ箇所を繰り返したり、ハイライトが読み上げ位置とずれたりする問題を修正しました。
+- OCRテキストの読み上げでは、左右の列ごとに余分な改行を取り除き、列やページをまたぐ文を続けて読み上げます。
+- ファイルのポップアップと複数選択ツールバーにコピーと移動を追加しました。
+- 全角文字に関する不具合を修正しました。
 </ja-JP>
 <ko-KR>
-- 설정 프로필을 전환할 때 배경과 재생 버튼 배치가 바뀌지 않던 문제를 수정했습니다.
-- 파일을 열 때 일괄 수정을 자동으로 적용하는 옵션을 추가했습니다.
-- 내 서재에서 간헐적으로 발생하던 오류를 수정했습니다.
-- 열려 있는 파일을 삭제할 때 앱이 멈추던 문제를 수정했습니다.
+- TTS 재생 중 다음·이전 버튼을 누르면 같은 구간을 다시 읽거나 하이라이트가 낭독 위치와 어긋나던 문제를 수정했습니다.
+- OCR 낭독 시 좌우 분할 영역별로 불필요한 줄바꿈을 제거하고, 영역이나 페이지 경계에서 끊긴 문장을 이어 읽도록 개선했습니다.
+- 파일 팝업과 다중 선택 도구 모음에 복사와 이동 기능을 추가했습니다.
+- 전각 문자 관련 오류를 수정했습니다.
 </ko-KR>
 <mn-MN>
-- Тохиргооны профайлыг солиход дэвсгэр болон тоглуулах товчнуудын байрлал шинэчлэгдэхгүй байсан алдааг зассан.
-- Файл нээх үед бөөн засварыг автоматаар хэрэглэх сонголт нэмсэн.
-- Миний сан хэсэгт үе үе гардаг алдааг зассан.
-- Нээлттэй файлыг устгахад апп гацдаг байсныг зассан.
+- Дуугаар уншуулах үед Дараах эсвэл Өмнөх товчийг дарахад нэг хэсгийг давтан унших, эсвэл тодруулга уншиж буй байрлалаас зөрөх алдааг заслаа.
+- OCR бичвэрийн багана бүрийн илүүдэл мөр шилжилтийг арилгаж, багана эсвэл хуудас дамнасан өгүүлбэрийг залгуулан уншдаг боллоо.
+- Файлын гарч ирэх цонх болон олон сонголтын хэрэгслийн мөрөнд Хуулах, Зөөх үйлдэл нэмлээ.
+- Бүтэн өргөнтэй тэмдэгтийн алдааг заслаа.
 </mn-MN>
 <ms-MY>
-- Membaiki masalah latar belakang dan susun atur butang main balik yang tidak dikemas kini apabila profil tetapan ditukar.
-- Menambah pilihan untuk menggunakan pembetulan pukal secara automatik apabila fail dibuka.
-- Membaiki ralat yang kadangkala berlaku dalam Pustaka Saya.
-- Membaiki masalah aplikasi tergendala apabila fail yang terbuka dipadamkan.
+- Membaiki masalah petikan berulang atau sorotan tersasar apabila Seterusnya atau Sebelumnya ditekan semasa bacaan suara.
+- Bacaan teks OCR kini membuang pemisah baris berlebihan dalam setiap lajur dan menyambung ayat merentas lajur atau halaman.
+- Menambah Salin dan Alih pada tetingkap timbul fail dan bar alat berbilang pilihan.
+- Membaiki pepijat aksara lebar penuh.
 </ms-MY>
 <nl-NL>
-- Opgelost dat de achtergrond en de indeling van de afspeelknoppen bij het wisselen van instellingenprofiel niet werden bijgewerkt.
-- Nieuwe optie om bij het openen van een bestand automatisch batchcorrecties toe te passen.
-- Een incidentele fout in Mijn bibliotheek verholpen.
-- Vastlopen bij het verwijderen van een geopend bestand verholpen.
+- Bij Vooruit of Terug tijdens het voorlezen werd soms hetzelfde fragment herhaald of liep de markering uit de pas. Dit is opgelost.
+- Bij OCR-tekst worden overbodige regeleinden per kolom verwijderd en zinnen over kolom- en paginagrenzen heen voorgelezen.
+- Kopiëren en Verplaatsen toegevoegd aan de bestands-pop-up en de werkbalk voor meervoudige selectie.
+- Een fout met tekens op volle breedte is opgelost.
 </nl-NL>
 <no-NO>
-- Rettet at bakgrunnen og plasseringen av avspillingsknappene ikke ble oppdatert ved bytte av innstillingsprofil.
-- Nytt valg for automatisk å bruke samlede rettelser når en fil åpnes.
-- Rettet en feil som av og til oppstod i Mitt bibliotek.
-- Rettet at appen hang ved sletting av en åpen fil.
+- Rettet at Neste eller Forrige under opplesing kunne gjenta samme avsnitt eller føre til at markeringen ikke fulgte teksten.
+- Opplesing av OCR-tekst fjerner nå overflødige linjeskift i hver spalte og fortsetter setninger på tvers av spalter og sider.
+- La til Kopier og Flytt i filvinduet og verktøylinjen for flervalg.
+- Rettet en feil med tegn i full bredde.
 </no-NO>
 <pl-PL>
-- Naprawiono brak aktualizacji tła i układu przycisków odtwarzania po zmianie profilu ustawień.
-- Dodano opcję automatycznego stosowania korekt zbiorczych przy otwieraniu pliku.
-- Naprawiono sporadyczny błąd w Mojej bibliotece.
-- Naprawiono zawieszanie się aplikacji przy usuwaniu otwartego pliku.
+- Naprawiono powtarzanie fragmentu lub rozbieżność podświetlenia z miejscem odczytu po naciśnięciu Dalej lub Wstecz podczas czytania na głos.
+- Podczas odczytu tekstu OCR zbędne podziały wierszy są usuwane w każdej kolumnie, a zdania czytane dalej przez granice kolumn i stron.
+- Dodano opcje Kopiuj i Przenieś w oknie pliku i na pasku zaznaczania wielu elementów.
+- Naprawiono błąd dotyczący znaków o pełnej szerokości.
 </pl-PL>
 <pt-BR>
-- Corrigido um problema que impedia a atualização do plano de fundo e da disposição dos botões de reprodução ao trocar de perfil de configurações.
-- Nova opção para aplicar correções em lote automaticamente ao abrir um arquivo.
-- Corrigido um erro intermitente em Minha biblioteca.
-- Corrigido um travamento ao excluir um arquivo aberto.
+- Corrigida a repetição do mesmo trecho ou a perda de sincronia do destaque ao tocar em Próximo ou Anterior durante a leitura em voz alta.
+- A leitura de texto por OCR remove quebras de linha extras em cada coluna e dá continuidade às frases entre colunas e páginas.
+- Adicionadas as opções Copiar e Mover à janela pop-up de arquivos e à barra de seleção múltipla.
+- Corrigido um erro com caracteres de largura total.
 </pt-BR>
 <ro>
-- S-a remediat o problemă care împiedica actualizarea fundalului și a aranjării butoanelor de redare la schimbarea profilului de setări.
-- Opțiune nouă pentru aplicarea automată a corecțiilor în lot la deschiderea unui fișier.
-- S-a remediat o eroare ocazională în Biblioteca mea.
-- S-a remediat blocarea aplicației la ștergerea unui fișier deschis.
+- S-a remediat repetarea aceluiași fragment sau decalarea evidențierii la apăsarea butonului Următorul ori Anteriorul în timpul citirii cu voce tare.
+- La citirea textului OCR, se elimină întreruperile inutile de rând din fiecare coloană și se continuă frazele între coloane și pagini.
+- S-au adăugat opțiunile Copiere și Mutare în fereastra pop-up a fișierelor și în bara de selecție multiplă.
+- S-a remediat o eroare legată de caracterele cu lățime completă.
 </ro>
 <ru-RU>
-- Исправлена ошибка, из-за которой фон и расположение кнопок воспроизведения не обновлялись при смене профиля настроек.
-- Добавлена возможность автоматически применять пакетные исправления при открытии файла.
-- Исправлена периодическая ошибка в разделе «Моя библиотека».
-- Исправлено зависание приложения при удалении открытого файла.
+- Исправлена ошибка, из-за которой кнопки «Далее» и «Назад» при озвучивании могли повторять фрагмент или сбивать подсветку.
+- При чтении текста OCR лишние переносы строк в каждой колонке удаляются, а предложения продолжаются на стыках колонок и страниц.
+- Копирование и перемещение добавлены во всплывающее окно файла и на панель множественного выбора.
+- Исправлена ошибка с полноширинными символами.
 </ru-RU>
 <th>
-- แก้ไขปัญหาพื้นหลังและตำแหน่งปุ่มเล่นไม่อัปเดตเมื่อสลับโปรไฟล์การตั้งค่า
-- เพิ่มตัวเลือกใช้การแก้ไขแบบกลุ่มโดยอัตโนมัติเมื่อเปิดไฟล์
-- แก้ไขข้อผิดพลาดที่เกิดขึ้นเป็นครั้งคราวในคลังของฉัน
-- แก้ไขอาการแอปค้างเมื่อลบไฟล์ที่เปิดอยู่
+- แก้ปัญหาที่กดถัดไปหรือก่อนหน้าระหว่างอ่านออกเสียงแล้วอ่านช่วงเดิมซ้ำหรือไฮไลต์ไม่ตรงกับตำแหน่งที่อ่าน
+- การอ่านออกเสียงข้อความ OCR จะตัดการขึ้นบรรทัดใหม่ที่เกินในแต่ละคอลัมน์และอ่านประโยคต่อเนื่องข้ามคอลัมน์หรือหน้า
+- เพิ่มคำสั่งคัดลอกและย้ายในหน้าต่างป๊อปอัปของไฟล์และแถบเครื่องมือเลือกหลายรายการ
+- แก้ข้อผิดพลาดเกี่ยวกับอักขระแบบเต็มความกว้าง
 </th>
 <tr-TR>
-- Ayar profili değiştirildiğinde arka planın ve oynatma düğmelerinin düzeninin güncellenmemesi düzeltildi.
-- Dosya açılırken toplu düzeltmeleri otomatik uygulama seçeneği eklendi.
-- Kitaplığım’da zaman zaman oluşan bir hata düzeltildi.
-- Açık bir dosya silindiğinde uygulamanın donması düzeltildi.
+- Sesli okumada İleri veya Geri’ye dokununca aynı bölümün yinelenmesi ya da vurgunun okuma konumundan sapması düzeltildi.
+- OCR metni sesli okunurken her sütundaki gereksiz satır sonları kaldırılıyor ve cümleler sütun ya da sayfa sınırlarında kesilmeden okunuyor.
+- Dosya açılır penceresine ve çoklu seçim araç çubuğuna Kopyala ve Taşı eklendi.
+- Tam genişlikli karakterlerle ilgili hata düzeltildi.
 </tr-TR>
 <uk>
-- Виправлено помилку, через яку тло та розташування кнопок відтворення не оновлювалися під час зміни профілю налаштувань.
-- Додано можливість автоматично застосовувати пакетні виправлення під час відкриття файлу.
-- Виправлено помилку, яка час від часу виникала в розділі «Моя бібліотека».
-- Виправлено зависання програми під час видалення відкритого файлу.
+- Виправлено повторення уривка або розбіжність між виділенням і місцем читання після натискання «Далі» чи «Назад» під час озвучення.
+- Під час читання тексту OCR зайві переноси рядків у кожній колонці прибираються, а речення продовжуються між колонками й сторінками.
+- Додано копіювання й переміщення до спливного вікна файлу та панелі множинного вибору.
+- Виправлено помилку з повноширинними символами.
 </uk>
 <vi>
-- Đã khắc phục lỗi không cập nhật hình nền và bố cục nút phát khi đổi hồ sơ cài đặt.
-- Thêm tùy chọn tự động áp dụng chỉnh sửa hàng loạt khi mở tệp.
-- Đã khắc phục lỗi thỉnh thoảng xảy ra trong Thư viện của tôi.
-- Đã khắc phục tình trạng ứng dụng bị treo khi xóa tệp đang mở.
+- Đã sửa lỗi đọc lại cùng một đoạn hoặc tô sáng lệch vị trí khi bấm Tiếp hoặc Trước trong lúc đọc thành tiếng.
+- Khi đọc văn bản OCR, ứng dụng bỏ ngắt dòng thừa trong từng cột và đọc liền câu qua ranh giới cột hoặc trang.
+- Thêm Sao chép và Di chuyển vào cửa sổ bật lên của tệp và thanh công cụ chọn nhiều mục.
+- Đã sửa lỗi liên quan đến ký tự toàn chiều rộng.
 </vi>
 <zh-CN>
-- 修复了切换设置配置时背景和播放按钮布局未更新的问题。
-- 新增打开文件时自动应用批量修正的选项。
-- 修复了“我的书库”中偶尔出现的错误。
-- 修复了删除已打开的文件时应用卡住的问题。
+- 修复了语音朗读时点击上一段或下一段后重复朗读同一段，或高亮未跟随朗读位置的问题。
+- 优化 OCR 文本朗读，移除左右分栏中多余的换行，并连贯朗读跨栏或跨页的句子。
+- 在文件弹窗和多选工具栏中新增复制与移动功能。
+- 修复了全角字符相关问题。
 </zh-CN>
 <zh-HK>
-- 修正切換設定檔時背景及播放按鈕配置未有更新的問題。
-- 新增開啟檔案時自動套用批次修正的選項。
-- 修正「我的書庫」偶爾出現的錯誤。
-- 修正刪除已開啟的檔案時應用程式停止回應的問題。
+- 修正語音朗讀時按上一段或下一段後重複朗讀同一段，或反白未跟隨朗讀位置的問題。
+- 改善 OCR 文字朗讀，移除左右分欄中多餘的換行，並接續朗讀跨欄或跨頁的句子。
+- 在檔案彈出視窗及多選工具列加入複製和移動功能。
+- 修正全形字元相關問題。
 </zh-HK>
 <zh-TW>
-- 修正切換設定檔時未更新背景與播放按鈕配置的問題。
-- 新增開啟檔案時自動套用批次修正的選項。
-- 修正「我的書庫」偶爾發生的錯誤。
-- 修正刪除已開啟的檔案時應用程式無回應的問題。
+- 修正語音朗讀時點選上一段或下一段後重複朗讀同一段，或反白未跟上朗讀位置的問題。
+- 改善 OCR 文字朗讀，移除左右分欄中多餘的換行，並連續朗讀跨欄或跨頁的句子。
+- 在檔案彈出視窗和多選工具列新增複製與移動功能。
+- 修正全形字元相關問題。
 </zh-TW>
