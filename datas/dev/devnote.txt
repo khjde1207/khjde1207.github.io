@@ -1,135 +1,189 @@
+<ko-KR>
+- 북마크 내용이 길면 문구를 눌러 펼쳐 볼 수 있습니다.
+- 튜토리얼에서 TTS 사용 안 함을 선택하면 미디어 버튼도 비활성화됩니다.
+- 터치/컨트롤에 이전으로 건너뛰기 버튼을 추가했습니다.
+- 컷으로 분할된 만화 이미지와 긴 웹툰 이미지에서 TTS 재생을 지원합니다.
+- Baidu의 PaddleOCR 엔진을 추가했습니다. 뷰어 설정 > 이미지 설정에서 엔진을 변경할 수 있습니다.
+</ko-KR>
+<en-US>
+- Tap long bookmark text to expand it.
+- Selecting Disable TTS in the tutorial also disables media buttons.
+- Added a skip backward button to Touch/Controls.
+- Added TTS playback for panel-split comics and long webtoon images.
+- Added Baidu’s PaddleOCR engine. Change it in Viewer Settings > Image Settings.
+</en-US>
 <ar>
-- أضفنا فتح ملف عشوائي من مكتبتي.
-- أصلحنا بعض أخطاء قارئ EPUB.
-- أضفنا دليلًا تعليميًا.
+- اضغط على نص العلامة المرجعية الطويل لتوسيعه.
+- عند تعطيل TTS في البرنامج التعليمي، تتعطل أزرار الوسائط أيضًا.
+- أضفنا زر التخطي للخلف في اللمس/التحكم.
+- أضفنا تشغيل TTS للقصص المصورة المقسمة إلى لوحات وصور الويب تون الطويلة.
+- أضفنا محرك PaddleOCR من Baidu. يمكن تغييره في إعدادات العارض > إعدادات الصور.
 </ar>
 <de-DE>
-- Bücher lassen sich jetzt zufällig aus „Meine Bibliothek“ öffnen.
-- Einige Fehler im EPUB-Reader wurden behoben.
-- Ein Tutorial wurde hinzugefügt.
+- Langen Lesezeichentext antippen, um ihn auszuklappen.
+- Bei deaktiviertem TTS im Tutorial werden auch Medientasten deaktiviert.
+- Eine Zurückspringen-Taste wurde unter Touch/Steuerung ergänzt.
+- TTS für in Panels aufgeteilte Comics und lange Webtoon-Bilder hinzugefügt.
+- Baidu PaddleOCR wurde hinzugefügt. Wechsel unter Anzeigeeinstellungen > Bildeinstellungen.
 </de-DE>
-<en-US>
-- Added an option to open a random file from My Library.
-- Fixed some EPUB viewer bugs.
-- Added a tutorial.
-</en-US>
 <es-ES>
-- Añadimos una opción para abrir un archivo aleatorio de Mi biblioteca.
-- Corregimos algunos errores del lector EPUB.
-- Añadimos un tutorial.
+- Toca el texto largo de un marcador para expandirlo.
+- Al desactivar TTS en el tutorial, también se desactivan los botones multimedia.
+- Añadimos un botón para retroceder en Táctil/Controles.
+- Añadimos reproducción TTS para cómics divididos en viñetas e imágenes largas de webtoon.
+- Añadimos PaddleOCR de Baidu. Cámbialo en Ajustes del visor > Ajustes de imagen.
 </es-ES>
-<fa>
-- امکان باز کردن تصادفی یک فایل از کتابخانهٔ من اضافه شد.
-- برخی از اشکال‌های نمایشگر EPUB برطرف شد.
-- آموزش اضافه شد.
-</fa>
-<fil>
-- Nagdagdag ng opsyong magbukas ng random na file mula sa Aking Library.
-- Inayos ang ilang bug sa EPUB viewer.
-- Nagdagdag ng tutorial.
-</fil>
 <fr-FR>
-- Ajout d’une option pour ouvrir un fichier au hasard depuis Ma bibliothèque.
-- Correction de quelques bugs du lecteur EPUB.
-- Ajout d’un tutoriel.
+- Touchez un long texte de signet pour le déplier.
+- Désactiver la synthèse vocale dans le tutoriel désactive aussi les boutons multimédias.
+- Ajout d’un bouton de retour dans Toucher/Commandes.
+- Lecture vocale ajoutée pour les BD découpées en cases et les longues images webtoon.
+- Ajout de PaddleOCR de Baidu, modifiable dans Paramètres du lecteur > Paramètres d’image.
 </fr-FR>
-<hi-IN>
-- मेरी लाइब्रेरी से कोई भी फ़ाइल बेतरतीब ढंग से खोलने का विकल्प जोड़ा।
-- EPUB व्यूअर की कुछ समस्याएँ ठीक कीं।
-- ट्यूटोरियल जोड़ा।
-</hi-IN>
-<id>
-- Menambahkan opsi untuk membuka file acak dari Perpustakaan Saya.
-- Memperbaiki beberapa bug pada pembaca EPUB.
-- Menambahkan tutorial.
-</id>
-<it-IT>
-- Aggiunta un’opzione per aprire un file casuale dalla Libreria.
-- Corretti alcuni bug del lettore EPUB.
-- Aggiunto un tutorial.
-</it-IT>
 <ja-JP>
-- マイライブラリからファイルをランダムに開く機能を追加しました。
-- EPUB ビューアの不具合を一部修正しました。
-- チュートリアルを追加しました。
+- 長いブックマークの文をタップして展開できます。
+- チュートリアルでTTSを無効にすると、メディアボタンも無効になります。
+- タッチ／操作に前の位置に戻るボタンを追加しました。
+- コマ分割された漫画画像と縦長のウェブトゥーン画像でTTS再生に対応しました。
+- BaiduのPaddleOCRを追加しました。ビューア設定 > 画像設定で変更できます。
 </ja-JP>
-<ko-KR>
-- 내 서재에서 파일을 무작위로 여는 기능을 추가했습니다.
-- EPUB 뷰어의 일부 오류를 수정했습니다.
-- 튜토리얼을 추가했습니다.
-</ko-KR>
-<mn-MN>
-- Миний сангаас санамсаргүй файл нээх сонголт нэмлээ.
-- EPUB уншигчийн зарим алдааг заслаа.
-- Заавар нэмлээ.
-</mn-MN>
-<ms-MY>
-- Menambah pilihan untuk membuka fail secara rawak daripada Pustaka Saya.
-- Membaiki beberapa pepijat pembaca EPUB.
-- Menambah tutorial.
-</ms-MY>
-<nl-NL>
-- Een optie toegevoegd om een willekeurig bestand uit Mijn bibliotheek te openen.
-- Enkele fouten in de EPUB-lezer opgelost.
-- Een handleiding toegevoegd.
-</nl-NL>
-<no-NO>
-- La til et valg for å åpne en tilfeldig fil fra Mitt bibliotek.
-- Rettet noen feil i EPUB-leseren.
-- La til en veiledning.
-</no-NO>
-<pl-PL>
-- Dodano możliwość otwierania losowego pliku z Mojej biblioteki.
-- Naprawiono kilka błędów czytnika EPUB.
-- Dodano samouczek.
-</pl-PL>
-<pt-BR>
-- Adicionamos a opção de abrir um arquivo aleatório da Minha biblioteca.
-- Corrigimos alguns erros no leitor de EPUB.
-- Adicionamos um tutorial.
-</pt-BR>
-<ro>
-- Am adăugat opțiunea de a deschide un fișier aleatoriu din Biblioteca mea.
-- Am remediat unele erori ale cititorului EPUB.
-- Am adăugat un tutorial.
-</ro>
-<ru-RU>
-- Добавлена возможность открыть случайный файл из раздела «Моя библиотека».
-- Исправлены некоторые ошибки в просмотрщике EPUB.
-- Добавлено руководство.
-</ru-RU>
-<th>
-- เพิ่มตัวเลือกเปิดไฟล์แบบสุ่มจากคลังของฉัน
-- แก้ไขข้อผิดพลาดบางส่วนในโปรแกรมอ่าน EPUB
-- เพิ่มบทแนะนำการใช้งาน
-</th>
-<tr-TR>
-- Kitaplığım’dan rastgele bir dosya açma seçeneği eklendi.
-- EPUB görüntüleyicideki bazı hatalar düzeltildi.
-- Bir eğitim eklendi.
-</tr-TR>
-<uk>
-- Додано можливість відкрити випадковий файл з розділу «Моя бібліотека».
-- Виправлено деякі помилки у переглядачі EPUB.
-- Додано посібник.
-</uk>
-<vi>
-- Đã thêm tùy chọn mở ngẫu nhiên một tệp trong Thư viện của tôi.
-- Đã sửa một số lỗi trong trình xem EPUB.
-- Đã thêm hướng dẫn.
-</vi>
 <zh-CN>
-- 新增从“我的书库”随机打开文件的功能。
-- 修复了 EPUB 阅读器中的一些问题。
-- 新增教程。
+- 点击较长的书签文字即可展开。
+- 在教程中禁用 TTS 时，媒体按钮也会禁用。
+- 在触控/控制中添加了向后跳转按钮。
+- 新增分格漫画图像和长条条漫图像的 TTS 播放。
+- 添加了百度的 PaddleOCR 引擎，可在阅读器设置 > 图像设置中切换。
 </zh-CN>
 <zh-HK>
-- 新增從「我的書庫」隨機開啟檔案的功能。
-- 修正 EPUB 閱讀器的部分問題。
-- 新增教學。
+- 點按較長的書籤文字即可展開。
+- 在教學中停用 TTS 時，媒體按鈕也會停用。
+- 在觸控／控制中新增向後跳轉按鈕。
+- 新增分格漫畫及長條網漫圖片的 TTS 播放。
+- 新增百度 PaddleOCR 引擎，可在閱讀器設定 > 圖片設定中切換。
 </zh-HK>
 <zh-TW>
-- 新增從「我的書庫」隨機開啟檔案的功能。
-- 修正 EPUB 閱讀器的部分問題。
-- 新增教學。
+- 點一下較長的書籤文字即可展開。
+- 在教學中停用 TTS 時，媒體按鈕也會停用。
+- 在觸控／控制中新增向後跳轉按鈕。
+- 新增分格漫畫及長條條漫圖片的 TTS 播放。
+- 新增百度 PaddleOCR 引擎，可在檢視器設定 > 圖片設定中切換。
 </zh-TW>
+<hi-IN>
+- लंबे बुकमार्क पाठ को फैलाने के लिए उस पर टैप करें।
+- ट्यूटोरियल में TTS बंद करने पर मीडिया बटन भी बंद हो जाते हैं।
+- टच/कंट्रोल में पीछे जाने का बटन जोड़ा गया।
+- पैनल में बँटी कॉमिक और लंबी वेबटून तस्वीरों के लिए TTS जोड़ा गया।
+- Baidu का PaddleOCR जोड़ा गया। व्यूअर सेटिंग > इमेज सेटिंग में बदलें।
+</hi-IN>
+<id>
+- Ketuk teks penanda yang panjang untuk membukanya.
+- Menonaktifkan TTS di tutorial juga menonaktifkan tombol media.
+- Menambahkan tombol lompat mundur di Sentuh/Kontrol.
+- Menambahkan TTS untuk komik per panel dan gambar webtoon panjang.
+- Menambahkan PaddleOCR dari Baidu. Ubah di Pengaturan Penampil > Pengaturan Gambar.
+</id>
+<it-IT>
+- Tocca il testo lungo di un segnalibro per espanderlo.
+- Disattivando TTS nel tutorial si disattivano anche i pulsanti multimediali.
+- Aggiunto un pulsante per tornare indietro in Tocco/Controlli.
+- Aggiunto TTS per fumetti divisi in vignette e immagini webtoon lunghe.
+- Aggiunto PaddleOCR di Baidu. Cambialo in Impostazioni lettore > Impostazioni immagini.
+</it-IT>
+<ms-MY>
+- Ketik teks penanda buku yang panjang untuk mengembangkannya.
+- Mematikan TTS dalam tutorial turut mematikan butang media.
+- Butang lompat ke belakang ditambah dalam Sentuh/Kawalan.
+- TTS ditambah untuk komik berpanel dan imej webtoon panjang.
+- PaddleOCR daripada Baidu ditambah. Tukar dalam Tetapan Pemapar > Tetapan Imej.
+</ms-MY>
+<nl-NL>
+- Tik op lange bladwijzertekst om deze uit te klappen.
+- TTS uitschakelen in de tutorial schakelt ook mediaknoppen uit.
+- Een knop om terug te springen toegevoegd bij Aanraking/Bediening.
+- TTS toegevoegd voor in vakken verdeelde strips en lange webtoonafbeeldingen.
+- Baidu PaddleOCR toegevoegd. Wijzig dit via Viewerinstellingen > Afbeeldingsinstellingen.
+</nl-NL>
+<no-NO>
+- Trykk på lang bokmerketekst for å utvide den.
+- Når TTS slås av i veiledningen, deaktiveres også medieknappene.
+- La til en knapp for å hoppe bakover i Berøring/Kontroller.
+- La til TTS for tegneserier delt i ruter og lange webtoon-bilder.
+- La til Baidus PaddleOCR. Bytt i Visningsinnstillinger > Bildeinnstillinger.
+</no-NO>
+<pl-PL>
+- Dotknij długiego tekstu zakładki, aby go rozwinąć.
+- Wyłączenie TTS w samouczku wyłącza też przyciski multimediów.
+- Dodano przycisk przeskoku wstecz w sekcji Dotyk/Sterowanie.
+- Dodano TTS dla komiksów podzielonych na kadry i długich obrazów webtoon.
+- Dodano PaddleOCR od Baidu. Zmień w Ustawienia czytnika > Ustawienia obrazu.
+</pl-PL>
+<pt-BR>
+- Toque no texto longo de um marcador para expandi-lo.
+- Desativar o TTS no tutorial também desativa os botões de mídia.
+- Adicionado botão para voltar em Toque/Controles.
+- Adicionado TTS para quadrinhos divididos em quadros e imagens longas de webtoon.
+- Adicionado PaddleOCR da Baidu. Altere em Configurações do visualizador > Configurações de imagem.
+</pt-BR>
+<ro>
+- Atingeți textul lung al unui semn de carte pentru a-l extinde.
+- Dezactivarea TTS în tutorial dezactivează și butoanele media.
+- Am adăugat un buton de salt înapoi în Atingere/Comenzi.
+- Am adăugat TTS pentru benzi desenate împărțite în cadre și imagini webtoon lungi.
+- Am adăugat PaddleOCR de la Baidu. Schimbați-l în Setări cititor > Setări imagini.
+</ro>
+<ru-RU>
+- Нажмите на длинный текст закладки, чтобы развернуть его.
+- Отключение TTS в обучении отключает и медиакнопки.
+- Добавлена кнопка перехода назад в разделе «Касания/Управление».
+- Добавлено TTS для комиксов с разделением на кадры и длинных изображений вебтунов.
+- Добавлен PaddleOCR от Baidu. Сменить движок можно в настройках просмотрщика > настройках изображений.
+</ru-RU>
+<th>
+- แตะข้อความบุ๊กมาร์กที่ยาวเพื่อขยาย
+- เมื่อปิด TTS ในบทแนะนำ ปุ่มสื่อจะถูกปิดด้วย
+- เพิ่มปุ่มข้ามย้อนกลับในส่วนสัมผัส/ควบคุม
+- เพิ่ม TTS สำหรับภาพการ์ตูนที่แบ่งเป็นช่องและภาพเว็บตูนแบบยาว
+- เพิ่ม PaddleOCR ของ Baidu เปลี่ยนได้ในตั้งค่าตัวอ่าน > ตั้งค่าภาพ
+</th>
+<tr-TR>
+- Uzun yer imi metnine dokunarak genişletebilirsiniz.
+- Eğitimde TTS kapatılınca medya düğmeleri de kapanır.
+- Dokunma/Kontroller bölümüne geri atlama düğmesi eklendi.
+- Panel panel ayrılmış çizgi romanlar ve uzun webtoon görselleri için TTS eklendi.
+- Baidu’nun PaddleOCR motoru eklendi. Görüntüleyici Ayarları > Görüntü Ayarları bölümünden değiştirin.
+</tr-TR>
+<uk>
+- Натисніть довгий текст закладки, щоб розгорнути його.
+- Вимкнення TTS у посібнику також вимикає медіакнопки.
+- Додано кнопку переходу назад у розділі «Дотик/Керування».
+- Додано TTS для коміксів із поділом на кадри та довгих зображень вебтунів.
+- Додано PaddleOCR від Baidu. Змініть у налаштуваннях переглядача > налаштуваннях зображень.
+</uk>
+<vi>
+- Chạm vào văn bản dấu trang dài để mở rộng.
+- Tắt TTS trong hướng dẫn cũng tắt các nút đa phương tiện.
+- Thêm nút lùi trong Cảm ứng/Điều khiển.
+- Thêm TTS cho truyện tranh chia khung và ảnh webtoon dài.
+- Thêm PaddleOCR của Baidu. Đổi trong Cài đặt trình xem > Cài đặt hình ảnh.
+</vi>
+<fa>
+- برای باز کردن متن بلند نشانک، روی آن بزنید.
+- با غیرفعال کردن TTS در آموزش، دکمه‌های رسانه نیز غیرفعال می‌شوند.
+- دکمه پرش به عقب به لمس/کنترل اضافه شد.
+- پخش TTS برای کمیک‌های بخش‌بندی‌شده و تصاویر بلند وب‌تون اضافه شد.
+- موتور PaddleOCR از Baidu اضافه شد. آن را در تنظیمات نمایشگر > تنظیمات تصویر تغییر دهید.
+</fa>
+<fil>
+- I-tap ang mahabang teksto ng bookmark para palawakin ito.
+- Kapag pinatay ang TTS sa tutorial, naka-off din ang mga media button.
+- Nagdagdag ng pindutang pabalik sa Touch/Controls.
+- Nagdagdag ng TTS para sa mga komiks na hinati sa panel at mahahabang webtoon image.
+- Idinagdag ang PaddleOCR ng Baidu. Palitan sa Viewer Settings > Image Settings.
+</fil>
+<mn-MN>
+- Урт хавчуургын текстийг товшиж дэлгэнэ.
+- Зааварт TTS-г унтраахад медиа товчлуурууд мөн унтарна.
+- Мэдрэгч/Удирдлагад буцаж алгасах товч нэмэв.
+- Хэсэгчилсэн комик болон урт вебтүүн зурагт TTS нэмэв.
+- Baidu-ийн PaddleOCR нэмэв. Уншигчийн тохиргоо > Зургийн тохиргооноос солино.
+</mn-MN>
