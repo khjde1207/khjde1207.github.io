@@ -1,189 +1,189 @@
 <ko-KR>
-- 북마크 내용이 길면 문구를 눌러 펼쳐 볼 수 있습니다.
-- 튜토리얼에서 TTS 사용 안 함을 선택하면 미디어 버튼도 비활성화됩니다.
-- 터치/컨트롤에 이전으로 건너뛰기 버튼을 추가했습니다.
-- 컷으로 분할된 만화 이미지와 긴 웹툰 이미지에서 TTS 재생을 지원합니다.
-- Baidu의 PaddleOCR 엔진을 추가했습니다. 뷰어 설정 > 이미지 설정에서 엔진을 변경할 수 있습니다.
+- GIF 이미지의 문자 인식 처리를 개선했습니다.
+- 압축 파일을 읽을 때 발생할 수 있는 메모리 누수를 수정했습니다.
+- 홈 화면 위젯의 동작 안정성을 개선했습니다.
+- 이미지 문자 인식 및 번역 기능의 호환성을 개선했습니다.
+- 압축 파일 처리 기능의 호환성을 개선했습니다.
 </ko-KR>
 <en-US>
-- Tap long bookmark text to expand it.
-- Selecting Disable TTS in the tutorial also disables media buttons.
-- Added a skip backward button to Touch/Controls.
-- Added TTS playback for panel-split comics and long webtoon images.
-- Added Baidu’s PaddleOCR engine. Change it in Viewer Settings > Image Settings.
+- Improved text recognition for GIF images.
+- Fixed a potential memory leak when reading archive files.
+- Improved the reliability of home screen widgets.
+- Improved compatibility for image text recognition and translation.
+- Improved compatibility for archive file handling.
 </en-US>
 <ar>
-- اضغط على نص العلامة المرجعية الطويل لتوسيعه.
-- عند تعطيل TTS في البرنامج التعليمي، تتعطل أزرار الوسائط أيضًا.
-- أضفنا زر التخطي للخلف في اللمس/التحكم.
-- أضفنا تشغيل TTS للقصص المصورة المقسمة إلى لوحات وصور الويب تون الطويلة.
-- أضفنا محرك PaddleOCR من Baidu. يمكن تغييره في إعدادات العارض > إعدادات الصور.
+- حسّنا التعرّف على النصوص في صور GIF.
+- أصلحنا تسربًا محتملًا للذاكرة عند قراءة الملفات المضغوطة.
+- حسّنا استقرار عمل أدوات الشاشة الرئيسية.
+- حسّنا توافق ميزتي التعرّف على النصوص في الصور والترجمة.
+- حسّنا توافق معالجة الملفات المضغوطة.
 </ar>
 <de-DE>
-- Langen Lesezeichentext antippen, um ihn auszuklappen.
-- Bei deaktiviertem TTS im Tutorial werden auch Medientasten deaktiviert.
-- Eine Zurückspringen-Taste wurde unter Touch/Steuerung ergänzt.
-- TTS für in Panels aufgeteilte Comics und lange Webtoon-Bilder hinzugefügt.
-- Baidu PaddleOCR wurde hinzugefügt. Wechsel unter Anzeigeeinstellungen > Bildeinstellungen.
+- Die Texterkennung in GIF-Bildern wurde verbessert.
+- Ein möglicher Speicherverlust beim Lesen von Archivdateien wurde behoben.
+- Die Zuverlässigkeit der Startbildschirm-Widgets wurde verbessert.
+- Die Kompatibilität der Texterkennung in Bildern und der Übersetzung wurde verbessert.
+- Die Kompatibilität bei der Verarbeitung von Archivdateien wurde verbessert.
 </de-DE>
 <es-ES>
-- Toca el texto largo de un marcador para expandirlo.
-- Al desactivar TTS en el tutorial, también se desactivan los botones multimedia.
-- Añadimos un botón para retroceder en Táctil/Controles.
-- Añadimos reproducción TTS para cómics divididos en viñetas e imágenes largas de webtoon.
-- Añadimos PaddleOCR de Baidu. Cámbialo en Ajustes del visor > Ajustes de imagen.
+- Mejoramos el reconocimiento de texto en imágenes GIF.
+- Corregimos una posible fuga de memoria al leer archivos comprimidos.
+- Mejoramos la estabilidad de los widgets de la pantalla de inicio.
+- Mejoramos la compatibilidad del reconocimiento de texto en imágenes y la traducción.
+- Mejoramos la compatibilidad con el procesamiento de archivos comprimidos.
 </es-ES>
 <fr-FR>
-- Touchez un long texte de signet pour le déplier.
-- Désactiver la synthèse vocale dans le tutoriel désactive aussi les boutons multimédias.
-- Ajout d’un bouton de retour dans Toucher/Commandes.
-- Lecture vocale ajoutée pour les BD découpées en cases et les longues images webtoon.
-- Ajout de PaddleOCR de Baidu, modifiable dans Paramètres du lecteur > Paramètres d’image.
+- Amélioration de la reconnaissance de texte dans les images GIF.
+- Correction d’une fuite de mémoire potentielle lors de la lecture d’archives.
+- Amélioration de la stabilité des widgets de l’écran d’accueil.
+- Amélioration de la compatibilité de la reconnaissance de texte dans les images et de la traduction.
+- Amélioration de la compatibilité du traitement des archives.
 </fr-FR>
 <ja-JP>
-- 長いブックマークの文をタップして展開できます。
-- チュートリアルでTTSを無効にすると、メディアボタンも無効になります。
-- タッチ／操作に前の位置に戻るボタンを追加しました。
-- コマ分割された漫画画像と縦長のウェブトゥーン画像でTTS再生に対応しました。
-- BaiduのPaddleOCRを追加しました。ビューア設定 > 画像設定で変更できます。
+- GIF画像の文字認識処理を改善しました。
+- 圧縮ファイルの読み込み時に発生する可能性があったメモリリークを修正しました。
+- ホーム画面ウィジェットの動作を安定させました。
+- 画像の文字認識と翻訳機能の互換性を改善しました。
+- 圧縮ファイルの処理機能の互換性を改善しました。
 </ja-JP>
 <zh-CN>
-- 点击较长的书签文字即可展开。
-- 在教程中禁用 TTS 时，媒体按钮也会禁用。
-- 在触控/控制中添加了向后跳转按钮。
-- 新增分格漫画图像和长条条漫图像的 TTS 播放。
-- 添加了百度的 PaddleOCR 引擎，可在阅读器设置 > 图像设置中切换。
+- 改进了 GIF 图片的文字识别处理。
+- 修复了读取压缩文件时可能出现的内存泄漏。
+- 提高了主屏幕小组件的运行稳定性。
+- 改进了图片文字识别和翻译功能的兼容性。
+- 改进了压缩文件处理功能的兼容性。
 </zh-CN>
 <zh-HK>
-- 點按較長的書籤文字即可展開。
-- 在教學中停用 TTS 時，媒體按鈕也會停用。
-- 在觸控／控制中新增向後跳轉按鈕。
-- 新增分格漫畫及長條網漫圖片的 TTS 播放。
-- 新增百度 PaddleOCR 引擎，可在閱讀器設定 > 圖片設定中切換。
+- 改善了 GIF 圖片的文字辨識處理。
+- 修正了讀取壓縮檔案時可能出現的記憶體洩漏。
+- 提升了主畫面小工具的運作穩定性。
+- 改善了圖片文字辨識及翻譯功能的兼容性。
+- 改善了壓縮檔案處理功能的兼容性。
 </zh-HK>
 <zh-TW>
-- 點一下較長的書籤文字即可展開。
-- 在教學中停用 TTS 時，媒體按鈕也會停用。
-- 在觸控／控制中新增向後跳轉按鈕。
-- 新增分格漫畫及長條條漫圖片的 TTS 播放。
-- 新增百度 PaddleOCR 引擎，可在檢視器設定 > 圖片設定中切換。
+- 改善了 GIF 圖片的文字辨識處理。
+- 修正了讀取壓縮檔案時可能發生的記憶體流失問題。
+- 提升了主畫面小工具的運作穩定性。
+- 改善了圖片文字辨識和翻譯功能的相容性。
+- 改善了壓縮檔案處理功能的相容性。
 </zh-TW>
 <hi-IN>
-- लंबे बुकमार्क पाठ को फैलाने के लिए उस पर टैप करें।
-- ट्यूटोरियल में TTS बंद करने पर मीडिया बटन भी बंद हो जाते हैं।
-- टच/कंट्रोल में पीछे जाने का बटन जोड़ा गया।
-- पैनल में बँटी कॉमिक और लंबी वेबटून तस्वीरों के लिए TTS जोड़ा गया।
-- Baidu का PaddleOCR जोड़ा गया। व्यूअर सेटिंग > इमेज सेटिंग में बदलें।
+- GIF चित्रों में टेक्स्ट पहचानने की प्रक्रिया बेहतर की गई।
+- संपीड़ित फ़ाइलें पढ़ते समय संभावित मेमोरी लीक को ठीक किया गया।
+- होम स्क्रीन विजेट के काम करने की स्थिरता बेहतर की गई।
+- चित्रों में टेक्स्ट पहचानने और अनुवाद करने की सुविधाओं की संगतता बेहतर की गई।
+- संपीड़ित फ़ाइलों को संसाधित करने की सुविधा की संगतता बेहतर की गई।
 </hi-IN>
 <id>
-- Ketuk teks penanda yang panjang untuk membukanya.
-- Menonaktifkan TTS di tutorial juga menonaktifkan tombol media.
-- Menambahkan tombol lompat mundur di Sentuh/Kontrol.
-- Menambahkan TTS untuk komik per panel dan gambar webtoon panjang.
-- Menambahkan PaddleOCR dari Baidu. Ubah di Pengaturan Penampil > Pengaturan Gambar.
+- Meningkatkan pengenalan teks pada gambar GIF.
+- Memperbaiki potensi kebocoran memori saat membaca berkas arsip.
+- Meningkatkan kestabilan widget layar utama.
+- Meningkatkan kompatibilitas pengenalan teks pada gambar dan penerjemahan.
+- Meningkatkan kompatibilitas pemrosesan berkas arsip.
 </id>
 <it-IT>
-- Tocca il testo lungo di un segnalibro per espanderlo.
-- Disattivando TTS nel tutorial si disattivano anche i pulsanti multimediali.
-- Aggiunto un pulsante per tornare indietro in Tocco/Controlli.
-- Aggiunto TTS per fumetti divisi in vignette e immagini webtoon lunghe.
-- Aggiunto PaddleOCR di Baidu. Cambialo in Impostazioni lettore > Impostazioni immagini.
+- Migliorato il riconoscimento del testo nelle immagini GIF.
+- Risolta una possibile perdita di memoria durante la lettura degli archivi.
+- Migliorata la stabilità dei widget della schermata iniziale.
+- Migliorata la compatibilità del riconoscimento del testo nelle immagini e della traduzione.
+- Migliorata la compatibilità della gestione degli archivi.
 </it-IT>
 <ms-MY>
-- Ketik teks penanda buku yang panjang untuk mengembangkannya.
-- Mematikan TTS dalam tutorial turut mematikan butang media.
-- Butang lompat ke belakang ditambah dalam Sentuh/Kawalan.
-- TTS ditambah untuk komik berpanel dan imej webtoon panjang.
-- PaddleOCR daripada Baidu ditambah. Tukar dalam Tetapan Pemapar > Tetapan Imej.
+- Menambah baik pengecaman teks dalam imej GIF.
+- Membaiki kemungkinan kebocoran memori semasa membaca fail arkib.
+- Meningkatkan kestabilan operasi widget skrin utama.
+- Menambah baik keserasian pengecaman teks dalam imej dan terjemahan.
+- Menambah baik keserasian pemprosesan fail arkib.
 </ms-MY>
 <nl-NL>
-- Tik op lange bladwijzertekst om deze uit te klappen.
-- TTS uitschakelen in de tutorial schakelt ook mediaknoppen uit.
-- Een knop om terug te springen toegevoegd bij Aanraking/Bediening.
-- TTS toegevoegd voor in vakken verdeelde strips en lange webtoonafbeeldingen.
-- Baidu PaddleOCR toegevoegd. Wijzig dit via Viewerinstellingen > Afbeeldingsinstellingen.
+- Tekstherkenning in GIF-afbeeldingen verbeterd.
+- Een mogelijk geheugenlek bij het lezen van archiefbestanden verholpen.
+- De werking van widgets op het startscherm gestabiliseerd.
+- De compatibiliteit van tekstherkenning in afbeeldingen en vertaling verbeterd.
+- De compatibiliteit van de verwerking van archiefbestanden verbeterd.
 </nl-NL>
 <no-NO>
-- Trykk på lang bokmerketekst for å utvide den.
-- Når TTS slås av i veiledningen, deaktiveres også medieknappene.
-- La til en knapp for å hoppe bakover i Berøring/Kontroller.
-- La til TTS for tegneserier delt i ruter og lange webtoon-bilder.
-- La til Baidus PaddleOCR. Bytt i Visningsinnstillinger > Bildeinnstillinger.
+- Forbedret tekstgjenkjenning i GIF-bilder.
+- Rettet en mulig minnelekkasje ved lesing av arkivfiler.
+- Forbedret stabiliteten til widgeter på startskjermen.
+- Forbedret kompatibiliteten for tekstgjenkjenning i bilder og oversettelse.
+- Forbedret kompatibiliteten ved behandling av arkivfiler.
 </no-NO>
 <pl-PL>
-- Dotknij długiego tekstu zakładki, aby go rozwinąć.
-- Wyłączenie TTS w samouczku wyłącza też przyciski multimediów.
-- Dodano przycisk przeskoku wstecz w sekcji Dotyk/Sterowanie.
-- Dodano TTS dla komiksów podzielonych na kadry i długich obrazów webtoon.
-- Dodano PaddleOCR od Baidu. Zmień w Ustawienia czytnika > Ustawienia obrazu.
+- Ulepszono rozpoznawanie tekstu na obrazach GIF.
+- Naprawiono możliwy wyciek pamięci podczas odczytywania archiwów.
+- Poprawiono stabilność działania widżetów ekranu głównego.
+- Poprawiono zgodność rozpoznawania tekstu na obrazach i tłumaczenia.
+- Poprawiono zgodność obsługi archiwów.
 </pl-PL>
 <pt-BR>
-- Toque no texto longo de um marcador para expandi-lo.
-- Desativar o TTS no tutorial também desativa os botões de mídia.
-- Adicionado botão para voltar em Toque/Controles.
-- Adicionado TTS para quadrinhos divididos em quadros e imagens longas de webtoon.
-- Adicionado PaddleOCR da Baidu. Altere em Configurações do visualizador > Configurações de imagem.
+- Melhoramos o reconhecimento de texto em imagens GIF.
+- Corrigimos um possível vazamento de memória ao ler arquivos compactados.
+- Melhoramos a estabilidade dos widgets da tela inicial.
+- Melhoramos a compatibilidade do reconhecimento de texto em imagens e da tradução.
+- Melhoramos a compatibilidade do processamento de arquivos compactados.
 </pt-BR>
 <ro>
-- Atingeți textul lung al unui semn de carte pentru a-l extinde.
-- Dezactivarea TTS în tutorial dezactivează și butoanele media.
-- Am adăugat un buton de salt înapoi în Atingere/Comenzi.
-- Am adăugat TTS pentru benzi desenate împărțite în cadre și imagini webtoon lungi.
-- Am adăugat PaddleOCR de la Baidu. Schimbați-l în Setări cititor > Setări imagini.
+- Am îmbunătățit recunoașterea textului din imaginile GIF.
+- Am remediat o posibilă scurgere de memorie la citirea arhivelor.
+- Am îmbunătățit stabilitatea widgeturilor de pe ecranul de pornire.
+- Am îmbunătățit compatibilitatea recunoașterii textului din imagini și a traducerii.
+- Am îmbunătățit compatibilitatea procesării arhivelor.
 </ro>
 <ru-RU>
-- Нажмите на длинный текст закладки, чтобы развернуть его.
-- Отключение TTS в обучении отключает и медиакнопки.
-- Добавлена кнопка перехода назад в разделе «Касания/Управление».
-- Добавлено TTS для комиксов с разделением на кадры и длинных изображений вебтунов.
-- Добавлен PaddleOCR от Baidu. Сменить движок можно в настройках просмотрщика > настройках изображений.
+- Улучшено распознавание текста на GIF-изображениях.
+- Исправлена возможная утечка памяти при чтении архивов.
+- Повышена стабильность работы виджетов главного экрана.
+- Улучшена совместимость распознавания текста на изображениях и перевода.
+- Улучшена совместимость обработки архивов.
 </ru-RU>
 <th>
-- แตะข้อความบุ๊กมาร์กที่ยาวเพื่อขยาย
-- เมื่อปิด TTS ในบทแนะนำ ปุ่มสื่อจะถูกปิดด้วย
-- เพิ่มปุ่มข้ามย้อนกลับในส่วนสัมผัส/ควบคุม
-- เพิ่ม TTS สำหรับภาพการ์ตูนที่แบ่งเป็นช่องและภาพเว็บตูนแบบยาว
-- เพิ่ม PaddleOCR ของ Baidu เปลี่ยนได้ในตั้งค่าตัวอ่าน > ตั้งค่าภาพ
+- ปรับปรุงการรู้จำข้อความในภาพ GIF
+- แก้ไขปัญหาหน่วยความจำรั่วที่อาจเกิดขึ้นเมื่ออ่านไฟล์บีบอัด
+- ปรับปรุงความเสถียรของการทำงานของวิดเจ็ตหน้าจอหลัก
+- ปรับปรุงความเข้ากันได้ของการรู้จำข้อความในภาพและการแปล
+- ปรับปรุงความเข้ากันได้ของการประมวลผลไฟล์บีบอัด
 </th>
 <tr-TR>
-- Uzun yer imi metnine dokunarak genişletebilirsiniz.
-- Eğitimde TTS kapatılınca medya düğmeleri de kapanır.
-- Dokunma/Kontroller bölümüne geri atlama düğmesi eklendi.
-- Panel panel ayrılmış çizgi romanlar ve uzun webtoon görselleri için TTS eklendi.
-- Baidu’nun PaddleOCR motoru eklendi. Görüntüleyici Ayarları > Görüntü Ayarları bölümünden değiştirin.
+- GIF görüntülerinde metin tanıma iyileştirildi.
+- Arşiv dosyalarını okurken oluşabilecek bir bellek sızıntısı düzeltildi.
+- Ana ekran widget’larının çalışma kararlılığı iyileştirildi.
+- Görüntüden metin tanıma ve çeviri özelliklerinin uyumluluğu iyileştirildi.
+- Arşiv dosyası işleme özelliğinin uyumluluğu iyileştirildi.
 </tr-TR>
 <uk>
-- Натисніть довгий текст закладки, щоб розгорнути його.
-- Вимкнення TTS у посібнику також вимикає медіакнопки.
-- Додано кнопку переходу назад у розділі «Дотик/Керування».
-- Додано TTS для коміксів із поділом на кадри та довгих зображень вебтунів.
-- Додано PaddleOCR від Baidu. Змініть у налаштуваннях переглядача > налаштуваннях зображень.
+- Поліпшено розпізнавання тексту на зображеннях GIF.
+- Виправлено можливий витік пам’яті під час читання архівів.
+- Підвищено стабільність роботи віджетів на головному екрані.
+- Поліпшено сумісність розпізнавання тексту на зображеннях і перекладу.
+- Поліпшено сумісність обробки архівів.
 </uk>
 <vi>
-- Chạm vào văn bản dấu trang dài để mở rộng.
-- Tắt TTS trong hướng dẫn cũng tắt các nút đa phương tiện.
-- Thêm nút lùi trong Cảm ứng/Điều khiển.
-- Thêm TTS cho truyện tranh chia khung và ảnh webtoon dài.
-- Thêm PaddleOCR của Baidu. Đổi trong Cài đặt trình xem > Cài đặt hình ảnh.
+- Cải thiện khả năng nhận dạng văn bản trong ảnh GIF.
+- Khắc phục lỗi rò rỉ bộ nhớ có thể xảy ra khi đọc tệp nén.
+- Cải thiện độ ổn định của tiện ích trên màn hình chính.
+- Cải thiện khả năng tương thích của tính năng nhận dạng văn bản trong ảnh và dịch thuật.
+- Cải thiện khả năng tương thích khi xử lý tệp nén.
 </vi>
 <fa>
-- برای باز کردن متن بلند نشانک، روی آن بزنید.
-- با غیرفعال کردن TTS در آموزش، دکمه‌های رسانه نیز غیرفعال می‌شوند.
-- دکمه پرش به عقب به لمس/کنترل اضافه شد.
-- پخش TTS برای کمیک‌های بخش‌بندی‌شده و تصاویر بلند وب‌تون اضافه شد.
-- موتور PaddleOCR از Baidu اضافه شد. آن را در تنظیمات نمایشگر > تنظیمات تصویر تغییر دهید.
+- تشخیص متن در تصاویر GIF بهبود یافت.
+- نشت احتمالی حافظه هنگام خواندن فایل‌های فشرده برطرف شد.
+- پایداری عملکرد ویجت‌های صفحه اصلی بهبود یافت.
+- سازگاری قابلیت‌های تشخیص متن در تصاویر و ترجمه بهبود یافت.
+- سازگاری پردازش فایل‌های فشرده بهبود یافت.
 </fa>
 <fil>
-- I-tap ang mahabang teksto ng bookmark para palawakin ito.
-- Kapag pinatay ang TTS sa tutorial, naka-off din ang mga media button.
-- Nagdagdag ng pindutang pabalik sa Touch/Controls.
-- Nagdagdag ng TTS para sa mga komiks na hinati sa panel at mahahabang webtoon image.
-- Idinagdag ang PaddleOCR ng Baidu. Palitan sa Viewer Settings > Image Settings.
+- Pinahusay ang pagkilala sa teksto sa mga GIF na larawan.
+- Inayos ang posibleng pagtagas ng memorya habang nagbabasa ng mga archive file.
+- Pinahusay ang pagiging maaasahan ng mga widget sa home screen.
+- Pinahusay ang compatibility ng pagkilala sa teksto sa larawan at pagsasalin.
+- Pinahusay ang compatibility ng pagproseso ng mga archive file.
 </fil>
 <mn-MN>
-- Урт хавчуургын текстийг товшиж дэлгэнэ.
-- Зааварт TTS-г унтраахад медиа товчлуурууд мөн унтарна.
-- Мэдрэгч/Удирдлагад буцаж алгасах товч нэмэв.
-- Хэсэгчилсэн комик болон урт вебтүүн зурагт TTS нэмэв.
-- Baidu-ийн PaddleOCR нэмэв. Уншигчийн тохиргоо > Зургийн тохиргооноос солино.
+- GIF зураг дээрх текст таних үйлдлийг сайжрууллаа.
+- Архив файлыг унших үед гарч болзошгүй санах ойн алдагдлыг заслаа.
+- Үндсэн дэлгэцийн виджетүүдийн ажиллагааны тогтвортой байдлыг сайжрууллаа.
+- Зураг дахь текст таних болон орчуулах функцийн нийцтэй байдлыг сайжрууллаа.
+- Архив файл боловсруулах функцийн нийцтэй байдлыг сайжрууллаа.
 </mn-MN>
