@@ -1,189 +1,162 @@
 <ko-KR>
-- GIF 이미지의 문자 인식 처리를 개선했습니다.
-- 압축 파일을 읽을 때 발생할 수 있는 메모리 누수를 수정했습니다.
-- 홈 화면 위젯의 동작 안정성을 개선했습니다.
-- 이미지 문자 인식 및 번역 기능의 호환성을 개선했습니다.
-- 압축 파일 처리 기능의 호환성을 개선했습니다.
+- 북마크에 더 긴 메모를 작성할 수 있습니다.
+- TTS 재생 중 현재 파일이 삭제되면 재생이 멈춥니다.
+- 편집기를 열 때 발생하던 내부 오류를 수정했습니다.
+- 설정 프로필 관리 화면의 오류를 수정했습니다.
 </ko-KR>
 <en-US>
-- Improved text recognition for GIF images.
-- Fixed a potential memory leak when reading archive files.
-- Improved the reliability of home screen widgets.
-- Improved compatibility for image text recognition and translation.
-- Improved compatibility for archive file handling.
+- You can now add longer notes to bookmarks.
+- TTS playback now stops if the file being read is deleted.
+- Fixed an internal error when opening the editor.
+- Fixed an issue on the screen for managing settings profiles.
 </en-US>
 <ar>
-- حسّنا التعرّف على النصوص في صور GIF.
-- أصلحنا تسربًا محتملًا للذاكرة عند قراءة الملفات المضغوطة.
-- حسّنا استقرار عمل أدوات الشاشة الرئيسية.
-- حسّنا توافق ميزتي التعرّف على النصوص في الصور والترجمة.
-- حسّنا توافق معالجة الملفات المضغوطة.
+- يمكنك الآن إضافة ملاحظات أطول إلى الإشارات المرجعية.
+- تتوقف القراءة الصوتية الآن عند حذف الملف الجاري قراءته.
+- أصلحنا خطأً داخليًا كان يحدث عند فتح المحرر.
+- أصلحنا مشكلة في شاشة إدارة ملفات تعريف الإعدادات.
 </ar>
 <de-DE>
-- Die Texterkennung in GIF-Bildern wurde verbessert.
-- Ein möglicher Speicherverlust beim Lesen von Archivdateien wurde behoben.
-- Die Zuverlässigkeit der Startbildschirm-Widgets wurde verbessert.
-- Die Kompatibilität der Texterkennung in Bildern und der Übersetzung wurde verbessert.
-- Die Kompatibilität bei der Verarbeitung von Archivdateien wurde verbessert.
+- Sie können jetzt längere Notizen zu Lesezeichen hinzufügen.
+- Die Sprachausgabe stoppt jetzt, wenn die gerade vorgelesene Datei gelöscht wird.
+- Ein interner Fehler beim Öffnen des Editors wurde behoben.
+- Ein Fehler in der Ansicht zur Verwaltung von Einstellungsprofilen wurde behoben.
 </de-DE>
 <es-ES>
-- Mejoramos el reconocimiento de texto en imágenes GIF.
-- Corregimos una posible fuga de memoria al leer archivos comprimidos.
-- Mejoramos la estabilidad de los widgets de la pantalla de inicio.
-- Mejoramos la compatibilidad del reconocimiento de texto en imágenes y la traducción.
-- Mejoramos la compatibilidad con el procesamiento de archivos comprimidos.
+- Ahora puedes añadir notas más largas a los marcadores.
+- La lectura en voz alta se detiene si se elimina el archivo que se está leyendo.
+- Se ha corregido un error interno al abrir el editor.
+- Se ha corregido un error en la pantalla de gestión de perfiles de configuración.
 </es-ES>
 <fr-FR>
-- Amélioration de la reconnaissance de texte dans les images GIF.
-- Correction d’une fuite de mémoire potentielle lors de la lecture d’archives.
-- Amélioration de la stabilité des widgets de l’écran d’accueil.
-- Amélioration de la compatibilité de la reconnaissance de texte dans les images et de la traduction.
-- Amélioration de la compatibilité du traitement des archives.
+- Vous pouvez désormais ajouter des notes plus longues aux signets.
+- La lecture à voix haute s’arrête si le fichier en cours de lecture est supprimé.
+- Correction d’une erreur interne à l’ouverture de l’éditeur.
+- Correction d’un problème sur l’écran de gestion des profils de paramètres.
 </fr-FR>
 <ja-JP>
-- GIF画像の文字認識処理を改善しました。
-- 圧縮ファイルの読み込み時に発生する可能性があったメモリリークを修正しました。
-- ホーム画面ウィジェットの動作を安定させました。
-- 画像の文字認識と翻訳機能の互換性を改善しました。
-- 圧縮ファイルの処理機能の互換性を改善しました。
+- ブックマークにより長いメモを追加できるようになりました。
+- 読み上げ中のファイルが削除されると、読み上げが停止するようになりました。
+- エディターを開く際に発生していた内部エラーを修正しました。
+- 設定プロファイルの管理画面の不具合を修正しました。
 </ja-JP>
 <zh-CN>
-- 改进了 GIF 图片的文字识别处理。
-- 修复了读取压缩文件时可能出现的内存泄漏。
-- 提高了主屏幕小组件的运行稳定性。
-- 改进了图片文字识别和翻译功能的兼容性。
-- 改进了压缩文件处理功能的兼容性。
+- 现在可以为书签添加更长的备注。
+- 删除正在朗读的文件时，朗读会自动停止。
+- 修复了打开编辑器时出现的内部错误。
+- 修复了管理应用设置配置文件的页面上的问题。
 </zh-CN>
 <zh-HK>
-- 改善了 GIF 圖片的文字辨識處理。
-- 修正了讀取壓縮檔案時可能出現的記憶體洩漏。
-- 提升了主畫面小工具的運作穩定性。
-- 改善了圖片文字辨識及翻譯功能的兼容性。
-- 改善了壓縮檔案處理功能的兼容性。
+- 現在可以為書籤加入更長的備註。
+- 刪除正在朗讀的檔案時，朗讀會自動停止。
+- 修正了開啟編輯器時出現的內部錯誤。
+- 修正了管理應用程式設定檔的畫面上的問題。
 </zh-HK>
 <zh-TW>
-- 改善了 GIF 圖片的文字辨識處理。
-- 修正了讀取壓縮檔案時可能發生的記憶體流失問題。
-- 提升了主畫面小工具的運作穩定性。
-- 改善了圖片文字辨識和翻譯功能的相容性。
-- 改善了壓縮檔案處理功能的相容性。
+- 現在可以為書籤新增更長的備註。
+- 刪除正在朗讀的檔案時，朗讀會自動停止。
+- 修正了開啟編輯器時發生的內部錯誤。
+- 修正了管理應用程式設定檔的畫面上的問題。
 </zh-TW>
 <hi-IN>
-- GIF चित्रों में टेक्स्ट पहचानने की प्रक्रिया बेहतर की गई।
-- संपीड़ित फ़ाइलें पढ़ते समय संभावित मेमोरी लीक को ठीक किया गया।
-- होम स्क्रीन विजेट के काम करने की स्थिरता बेहतर की गई।
-- चित्रों में टेक्स्ट पहचानने और अनुवाद करने की सुविधाओं की संगतता बेहतर की गई।
-- संपीड़ित फ़ाइलों को संसाधित करने की सुविधा की संगतता बेहतर की गई।
+- अब आप बुकमार्क में लंबे नोट जोड़ सकते हैं।
+- पढ़ी जा रही फ़ाइल मिटाए जाने पर अब टीटीएस प्लेबैक रुक जाता है।
+- एडिटर खोलते समय होने वाली आंतरिक त्रुटि ठीक की गई।
+- सेटिंग्स प्रोफ़ाइल प्रबंधित करने वाली स्क्रीन की समस्या ठीक की गई।
 </hi-IN>
 <id>
-- Meningkatkan pengenalan teks pada gambar GIF.
-- Memperbaiki potensi kebocoran memori saat membaca berkas arsip.
-- Meningkatkan kestabilan widget layar utama.
-- Meningkatkan kompatibilitas pengenalan teks pada gambar dan penerjemahan.
-- Meningkatkan kompatibilitas pemrosesan berkas arsip.
+- Kini Anda dapat menambahkan catatan yang lebih panjang ke markah.
+- Pembacaan teks berhenti jika file yang sedang dibacakan dihapus.
+- Memperbaiki kesalahan internal saat membuka editor.
+- Memperbaiki masalah pada layar pengelolaan profil pengaturan.
 </id>
 <it-IT>
-- Migliorato il riconoscimento del testo nelle immagini GIF.
-- Risolta una possibile perdita di memoria durante la lettura degli archivi.
-- Migliorata la stabilità dei widget della schermata iniziale.
-- Migliorata la compatibilità del riconoscimento del testo nelle immagini e della traduzione.
-- Migliorata la compatibilità della gestione degli archivi.
+- Ora puoi aggiungere note più lunghe ai segnalibri.
+- La lettura ad alta voce si interrompe se il file in lettura viene eliminato.
+- Corretto un errore interno all’apertura dell’editor.
+- Corretto un errore nella schermata di gestione dei profili delle impostazioni.
 </it-IT>
 <ms-MY>
-- Menambah baik pengecaman teks dalam imej GIF.
-- Membaiki kemungkinan kebocoran memori semasa membaca fail arkib.
-- Meningkatkan kestabilan operasi widget skrin utama.
-- Menambah baik keserasian pengecaman teks dalam imej dan terjemahan.
-- Menambah baik keserasian pemprosesan fail arkib.
+- Kini anda boleh menambah nota yang lebih panjang pada penanda buku.
+- Bacaan suara berhenti jika fail yang sedang dibaca dipadamkan.
+- Ralat dalaman semasa membuka penyunting telah dibetulkan.
+- Masalah pada skrin pengurusan profil tetapan telah dibetulkan.
 </ms-MY>
 <nl-NL>
-- Tekstherkenning in GIF-afbeeldingen verbeterd.
-- Een mogelijk geheugenlek bij het lezen van archiefbestanden verholpen.
-- De werking van widgets op het startscherm gestabiliseerd.
-- De compatibiliteit van tekstherkenning in afbeeldingen en vertaling verbeterd.
-- De compatibiliteit van de verwerking van archiefbestanden verbeterd.
+- Je kunt nu langere notities aan bladwijzers toevoegen.
+- Het voorlezen stopt als het bestand dat wordt voorgelezen wordt verwijderd.
+- Een interne fout bij het openen van de editor is verholpen.
+- Een fout op het scherm voor het beheren van instellingsprofielen is verholpen.
 </nl-NL>
 <no-NO>
-- Forbedret tekstgjenkjenning i GIF-bilder.
-- Rettet en mulig minnelekkasje ved lesing av arkivfiler.
-- Forbedret stabiliteten til widgeter på startskjermen.
-- Forbedret kompatibiliteten for tekstgjenkjenning i bilder og oversettelse.
-- Forbedret kompatibiliteten ved behandling av arkivfiler.
+- Du kan nå legge til lengre notater i bokmerker.
+- Høytlesingen stopper hvis filen som leses opp, slettes.
+- Rettet en intern feil som oppstod når redigeringsverktøyet ble åpnet.
+- Rettet en feil på skjermen for administrasjon av innstillingsprofiler.
 </no-NO>
 <pl-PL>
-- Ulepszono rozpoznawanie tekstu na obrazach GIF.
-- Naprawiono możliwy wyciek pamięci podczas odczytywania archiwów.
-- Poprawiono stabilność działania widżetów ekranu głównego.
-- Poprawiono zgodność rozpoznawania tekstu na obrazach i tłumaczenia.
-- Poprawiono zgodność obsługi archiwów.
+- Teraz możesz dodawać dłuższe notatki do zakładek.
+- Czytanie na głos zatrzymuje się po usunięciu odczytywanego pliku.
+- Naprawiono błąd wewnętrzny występujący podczas otwierania edytora.
+- Naprawiono błąd na ekranie zarządzania profilami ustawień.
 </pl-PL>
 <pt-BR>
-- Melhoramos o reconhecimento de texto em imagens GIF.
-- Corrigimos um possível vazamento de memória ao ler arquivos compactados.
-- Melhoramos a estabilidade dos widgets da tela inicial.
-- Melhoramos a compatibilidade do reconhecimento de texto em imagens e da tradução.
-- Melhoramos a compatibilidade do processamento de arquivos compactados.
+- Agora você pode adicionar notas mais longas aos marcadores.
+- A leitura em voz alta é interrompida se o arquivo em leitura for excluído.
+- Corrigimos um erro interno ao abrir o editor.
+- Corrigimos um problema na tela de gerenciamento de perfis de configurações.
 </pt-BR>
 <ro>
-- Am îmbunătățit recunoașterea textului din imaginile GIF.
-- Am remediat o posibilă scurgere de memorie la citirea arhivelor.
-- Am îmbunătățit stabilitatea widgeturilor de pe ecranul de pornire.
-- Am îmbunătățit compatibilitatea recunoașterii textului din imagini și a traducerii.
-- Am îmbunătățit compatibilitatea procesării arhivelor.
+- Acum poți adăuga note mai lungi la marcaje.
+- Citirea cu voce tare se oprește dacă fișierul citit este șters.
+- Am remediat o eroare internă la deschiderea editorului.
+- Am remediat o problemă pe ecranul de gestionare a profilurilor de configurare.
 </ro>
 <ru-RU>
-- Улучшено распознавание текста на GIF-изображениях.
-- Исправлена возможная утечка памяти при чтении архивов.
-- Повышена стабильность работы виджетов главного экрана.
-- Улучшена совместимость распознавания текста на изображениях и перевода.
-- Улучшена совместимость обработки архивов.
+- Теперь к закладкам можно добавлять более длинные заметки.
+- Чтение вслух останавливается при удалении озвучиваемого файла.
+- Исправлена внутренняя ошибка при открытии редактора.
+- Исправлена ошибка на экране управления профилями настроек.
 </ru-RU>
 <th>
-- ปรับปรุงการรู้จำข้อความในภาพ GIF
-- แก้ไขปัญหาหน่วยความจำรั่วที่อาจเกิดขึ้นเมื่ออ่านไฟล์บีบอัด
-- ปรับปรุงความเสถียรของการทำงานของวิดเจ็ตหน้าจอหลัก
-- ปรับปรุงความเข้ากันได้ของการรู้จำข้อความในภาพและการแปล
-- ปรับปรุงความเข้ากันได้ของการประมวลผลไฟล์บีบอัด
+- เพิ่มบันทึกที่ยาวขึ้นในบุ๊กมาร์กได้แล้ว
+- การอ่านออกเสียงจะหยุดเมื่อไฟล์ที่กำลังอ่านถูกลบ
+- แก้ไขข้อผิดพลาดภายในที่เกิดขึ้นเมื่อเปิดตัวแก้ไข
+- แก้ไขปัญหาในหน้าจัดการโปรไฟล์การตั้งค่า
 </th>
 <tr-TR>
-- GIF görüntülerinde metin tanıma iyileştirildi.
-- Arşiv dosyalarını okurken oluşabilecek bir bellek sızıntısı düzeltildi.
-- Ana ekran widget’larının çalışma kararlılığı iyileştirildi.
-- Görüntüden metin tanıma ve çeviri özelliklerinin uyumluluğu iyileştirildi.
-- Arşiv dosyası işleme özelliğinin uyumluluğu iyileştirildi.
+- Artık yer imlerine daha uzun notlar ekleyebilirsiniz.
+- Okunmakta olan dosya silinirse sesli okuma durur.
+- Düzenleyici açılırken oluşan dahili hata giderildi.
+- Ayar profillerini yönetme ekranındaki bir sorun giderildi.
 </tr-TR>
 <uk>
-- Поліпшено розпізнавання тексту на зображеннях GIF.
-- Виправлено можливий витік пам’яті під час читання архівів.
-- Підвищено стабільність роботи віджетів на головному екрані.
-- Поліпшено сумісність розпізнавання тексту на зображеннях і перекладу.
-- Поліпшено сумісність обробки архівів.
+- Тепер до закладок можна додавати довші нотатки.
+- Читання вголос зупиняється в разі видалення файлу, який озвучується.
+- Виправлено внутрішню помилку під час відкриття редактора.
+- Виправлено помилку на екрані керування профілями налаштувань.
 </uk>
 <vi>
-- Cải thiện khả năng nhận dạng văn bản trong ảnh GIF.
-- Khắc phục lỗi rò rỉ bộ nhớ có thể xảy ra khi đọc tệp nén.
-- Cải thiện độ ổn định của tiện ích trên màn hình chính.
-- Cải thiện khả năng tương thích của tính năng nhận dạng văn bản trong ảnh và dịch thuật.
-- Cải thiện khả năng tương thích khi xử lý tệp nén.
+- Giờ đây bạn có thể thêm ghi chú dài hơn vào dấu trang.
+- Tính năng đọc thành tiếng sẽ dừng nếu tệp đang được đọc bị xóa.
+- Đã sửa lỗi nội bộ khi mở trình chỉnh sửa.
+- Đã sửa lỗi trên màn hình quản lý cấu hình cài đặt.
 </vi>
 <fa>
-- تشخیص متن در تصاویر GIF بهبود یافت.
-- نشت احتمالی حافظه هنگام خواندن فایل‌های فشرده برطرف شد.
-- پایداری عملکرد ویجت‌های صفحه اصلی بهبود یافت.
-- سازگاری قابلیت‌های تشخیص متن در تصاویر و ترجمه بهبود یافت.
-- سازگاری پردازش فایل‌های فشرده بهبود یافت.
+- اکنون می‌توانید یادداشت‌های طولانی‌تری به نشانک‌ها اضافه کنید.
+- اگر فایل در حال خواندن حذف شود، خواندن با صدای بلند متوقف می‌شود.
+- خطای داخلی هنگام باز کردن ویرایشگر برطرف شد.
+- مشکلی در صفحهٔ مدیریت پروفایل‌های تنظیمات برطرف شد.
 </fa>
 <fil>
-- Pinahusay ang pagkilala sa teksto sa mga GIF na larawan.
-- Inayos ang posibleng pagtagas ng memorya habang nagbabasa ng mga archive file.
-- Pinahusay ang pagiging maaasahan ng mga widget sa home screen.
-- Pinahusay ang compatibility ng pagkilala sa teksto sa larawan at pagsasalin.
-- Pinahusay ang compatibility ng pagproseso ng mga archive file.
+- Maaari ka nang magdagdag ng mas mahahabang tala sa mga bookmark.
+- Hihinto ang pagbasa nang malakas kapag binura ang file na binabasa.
+- Inayos ang internal na error sa pagbukas ng editor.
+- Inayos ang problema sa screen para sa pamamahala ng mga profile ng setting.
 </fil>
 <mn-MN>
-- GIF зураг дээрх текст таних үйлдлийг сайжрууллаа.
-- Архив файлыг унших үед гарч болзошгүй санах ойн алдагдлыг заслаа.
-- Үндсэн дэлгэцийн виджетүүдийн ажиллагааны тогтвортой байдлыг сайжрууллаа.
-- Зураг дахь текст таних болон орчуулах функцийн нийцтэй байдлыг сайжрууллаа.
-- Архив файл боловсруулах функцийн нийцтэй байдлыг сайжрууллаа.
+- Одоо хавчуургад илүү урт тэмдэглэл нэмж болно.
+- Уншиж буй файлыг устгавал дуут уншлага зогсоно.
+- Засварлагчийг нээх үед гардаг дотоод алдааг заслаа.
+- Тохиргооны профайлуудыг удирдах дэлгэц дээрх алдааг заслаа.
 </mn-MN>
