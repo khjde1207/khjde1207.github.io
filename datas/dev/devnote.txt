@@ -1,162 +1,135 @@
 <ko-KR>
-- 북마크에 더 긴 메모를 작성할 수 있습니다.
-- TTS 재생 중 현재 파일이 삭제되면 재생이 멈춥니다.
-- 편집기를 열 때 발생하던 내부 오류를 수정했습니다.
-- 설정 프로필 관리 화면의 오류를 수정했습니다.
+- 일부 폰트에서 글자가 잘리는 문제를 수정했습니다.
+- 읽기 기록에 저장된 위치가 파일의 끝을 넘어가면 파일이 열리지 않는 문제를 수정했습니다.
+- 빈 텍스트 파일을 열 때 발생하던 오류를 수정했습니다.
 </ko-KR>
 <en-US>
-- You can now add longer notes to bookmarks.
-- TTS playback now stops if the file being read is deleted.
-- Fixed an internal error when opening the editor.
-- Fixed an issue on the screen for managing settings profiles.
+- Fixed an issue that cut off characters in some fonts.
+- Fixed an issue that prevented files from opening when the saved reading position was past the end of the file.
+- Fixed an error when opening empty text files.
 </en-US>
 <ar>
-- يمكنك الآن إضافة ملاحظات أطول إلى الإشارات المرجعية.
-- تتوقف القراءة الصوتية الآن عند حذف الملف الجاري قراءته.
-- أصلحنا خطأً داخليًا كان يحدث عند فتح المحرر.
-- أصلحنا مشكلة في شاشة إدارة ملفات تعريف الإعدادات.
+- أصلحنا مشكلة اقتطاع أجزاء من الأحرف في بعض الخطوط.
+- أصلحنا مشكلة كانت تمنع فتح الملف إذا تجاوز موضع القراءة المحفوظ نهاية الملف.
+- أصلحنا خطأ عند فتح ملفات نصية فارغة.
 </ar>
 <de-DE>
-- Sie können jetzt längere Notizen zu Lesezeichen hinzufügen.
-- Die Sprachausgabe stoppt jetzt, wenn die gerade vorgelesene Datei gelöscht wird.
-- Ein interner Fehler beim Öffnen des Editors wurde behoben.
-- Ein Fehler in der Ansicht zur Verwaltung von Einstellungsprofilen wurde behoben.
+- Bei einigen Schriftarten wurden Zeichen abgeschnitten. Das Problem wurde behoben.
+- Dateien lassen sich jetzt auch öffnen, wenn die gespeicherte Leseposition hinter dem Dateiende liegt.
+- Ein Fehler beim Öffnen leerer Textdateien wurde behoben.
 </de-DE>
 <es-ES>
-- Ahora puedes añadir notas más largas a los marcadores.
-- La lectura en voz alta se detiene si se elimina el archivo que se está leyendo.
-- Se ha corregido un error interno al abrir el editor.
-- Se ha corregido un error en la pantalla de gestión de perfiles de configuración.
+- Se corrigió un problema que recortaba los caracteres en algunas fuentes.
+- Ahora se pueden abrir archivos aunque la posición de lectura guardada supere el final del archivo.
+- Se corrigió un error al abrir archivos de texto vacíos.
 </es-ES>
 <fr-FR>
-- Vous pouvez désormais ajouter des notes plus longues aux signets.
-- La lecture à voix haute s’arrête si le fichier en cours de lecture est supprimé.
-- Correction d’une erreur interne à l’ouverture de l’éditeur.
-- Correction d’un problème sur l’écran de gestion des profils de paramètres.
+- Correction d’un problème qui tronquait les caractères avec certaines polices.
+- Les fichiers s’ouvrent désormais même si la position de lecture enregistrée dépasse la fin du fichier.
+- Correction d’une erreur à l’ouverture de fichiers texte vides.
 </fr-FR>
 <ja-JP>
-- ブックマークにより長いメモを追加できるようになりました。
-- 読み上げ中のファイルが削除されると、読み上げが停止するようになりました。
-- エディターを開く際に発生していた内部エラーを修正しました。
-- 設定プロファイルの管理画面の不具合を修正しました。
+- 一部のフォントで文字が欠ける問題を修正しました。
+- 保存された読書位置がファイルの末尾を超えているとファイルを開けない問題を修正しました。
+- 空のテキストファイルを開くとエラーが発生する問題を修正しました。
 </ja-JP>
 <zh-CN>
-- 现在可以为书签添加更长的备注。
-- 删除正在朗读的文件时，朗读会自动停止。
-- 修复了打开编辑器时出现的内部错误。
-- 修复了管理应用设置配置文件的页面上的问题。
+- 修复了使用部分字体时文字显示不全的问题。
+- 修复了保存的阅读位置超出文件末尾时无法打开文件的问题。
+- 修复了打开空文本文件时出现的错误。
 </zh-CN>
 <zh-HK>
-- 現在可以為書籤加入更長的備註。
-- 刪除正在朗讀的檔案時，朗讀會自動停止。
-- 修正了開啟編輯器時出現的內部錯誤。
-- 修正了管理應用程式設定檔的畫面上的問題。
+- 修正了使用部分字體時文字顯示不完整的問題。
+- 修正了已儲存的閱讀位置超出檔案末端時無法開啟檔案的問題。
+- 修正了開啟空白文字檔案時出現的錯誤。
 </zh-HK>
 <zh-TW>
-- 現在可以為書籤新增更長的備註。
-- 刪除正在朗讀的檔案時，朗讀會自動停止。
-- 修正了開啟編輯器時發生的內部錯誤。
-- 修正了管理應用程式設定檔的畫面上的問題。
+- 修正了使用部分字型時文字顯示不完整的問題。
+- 修正了已儲存的閱讀位置超出檔案結尾時無法開啟檔案的問題。
+- 修正了開啟空白文字檔時發生的錯誤。
 </zh-TW>
 <hi-IN>
-- अब आप बुकमार्क में लंबे नोट जोड़ सकते हैं।
-- पढ़ी जा रही फ़ाइल मिटाए जाने पर अब टीटीएस प्लेबैक रुक जाता है।
-- एडिटर खोलते समय होने वाली आंतरिक त्रुटि ठीक की गई।
-- सेटिंग्स प्रोफ़ाइल प्रबंधित करने वाली स्क्रीन की समस्या ठीक की गई।
+- कुछ फ़ॉन्ट में अक्षर कटने की समस्या ठीक की गई।
+- पढ़ने की सहेजी गई स्थिति फ़ाइल के अंत से आगे होने पर फ़ाइल न खुलने की समस्या ठीक की गई।
+- खाली टेक्स्ट फ़ाइलें खोलते समय होने वाली त्रुटि ठीक की गई।
 </hi-IN>
 <id>
-- Kini Anda dapat menambahkan catatan yang lebih panjang ke markah.
-- Pembacaan teks berhenti jika file yang sedang dibacakan dihapus.
-- Memperbaiki kesalahan internal saat membuka editor.
-- Memperbaiki masalah pada layar pengelolaan profil pengaturan.
+- Memperbaiki masalah karakter yang terpotong pada beberapa font.
+- File kini dapat dibuka meskipun posisi baca yang tersimpan melewati akhir file.
+- Memperbaiki kesalahan saat membuka file teks kosong.
 </id>
 <it-IT>
-- Ora puoi aggiungere note più lunghe ai segnalibri.
-- La lettura ad alta voce si interrompe se il file in lettura viene eliminato.
-- Corretto un errore interno all’apertura dell’editor.
-- Corretto un errore nella schermata di gestione dei profili delle impostazioni.
+- Risolto un problema che troncava i caratteri con alcuni font.
+- Ora i file si aprono anche se la posizione di lettura salvata supera la fine del file.
+- Risolto un errore durante l’apertura di file di testo vuoti.
 </it-IT>
 <ms-MY>
-- Kini anda boleh menambah nota yang lebih panjang pada penanda buku.
-- Bacaan suara berhenti jika fail yang sedang dibaca dipadamkan.
-- Ralat dalaman semasa membuka penyunting telah dibetulkan.
-- Masalah pada skrin pengurusan profil tetapan telah dibetulkan.
+- Masalah aksara terpotong pada sesetengah fon telah dibetulkan.
+- Fail kini boleh dibuka walaupun kedudukan bacaan yang disimpan melepasi penghujung fail.
+- Ralat semasa membuka fail teks kosong telah dibetulkan.
 </ms-MY>
 <nl-NL>
-- Je kunt nu langere notities aan bladwijzers toevoegen.
-- Het voorlezen stopt als het bestand dat wordt voorgelezen wordt verwijderd.
-- Een interne fout bij het openen van de editor is verholpen.
-- Een fout op het scherm voor het beheren van instellingsprofielen is verholpen.
+- Een probleem waardoor tekens bij sommige lettertypen werden afgesneden, is verholpen.
+- Bestanden openen nu ook als de opgeslagen leespositie voorbij het einde van het bestand ligt.
+- Een fout bij het openen van lege tekstbestanden is verholpen.
 </nl-NL>
 <no-NO>
-- Du kan nå legge til lengre notater i bokmerker.
-- Høytlesingen stopper hvis filen som leses opp, slettes.
-- Rettet en intern feil som oppstod når redigeringsverktøyet ble åpnet.
-- Rettet en feil på skjermen for administrasjon av innstillingsprofiler.
+- Rettet en feil som førte til at tegn ble kuttet av i enkelte skrifttyper.
+- Filer kan nå åpnes selv om den lagrede leseposisjonen er forbi slutten av filen.
+- Rettet en feil ved åpning av tomme tekstfiler.
 </no-NO>
 <pl-PL>
-- Teraz możesz dodawać dłuższe notatki do zakładek.
-- Czytanie na głos zatrzymuje się po usunięciu odczytywanego pliku.
-- Naprawiono błąd wewnętrzny występujący podczas otwierania edytora.
-- Naprawiono błąd na ekranie zarządzania profilami ustawień.
+- Naprawiono błąd powodujący przycinanie znaków w niektórych czcionkach.
+- Pliki można teraz otwierać, nawet jeśli zapisana pozycja czytania wykracza poza koniec pliku.
+- Naprawiono błąd występujący przy otwieraniu pustych plików tekstowych.
 </pl-PL>
 <pt-BR>
-- Agora você pode adicionar notas mais longas aos marcadores.
-- A leitura em voz alta é interrompida se o arquivo em leitura for excluído.
-- Corrigimos um erro interno ao abrir o editor.
-- Corrigimos um problema na tela de gerenciamento de perfis de configurações.
+- Corrigimos um problema que cortava caracteres em algumas fontes.
+- Agora é possível abrir arquivos mesmo quando a posição de leitura salva ultrapassa o fim do arquivo.
+- Corrigimos um erro ao abrir arquivos de texto vazios.
 </pt-BR>
 <ro>
-- Acum poți adăuga note mai lungi la marcaje.
-- Citirea cu voce tare se oprește dacă fișierul citit este șters.
-- Am remediat o eroare internă la deschiderea editorului.
-- Am remediat o problemă pe ecranul de gestionare a profilurilor de configurare.
+- Am remediat o problemă care ducea la afișarea parțială a caracterelor în unele fonturi.
+- Fișierele se deschid acum chiar dacă poziția de citire salvată depășește sfârșitul fișierului.
+- Am remediat o eroare la deschiderea fișierelor text goale.
 </ro>
 <ru-RU>
-- Теперь к закладкам можно добавлять более длинные заметки.
-- Чтение вслух останавливается при удалении озвучиваемого файла.
-- Исправлена внутренняя ошибка при открытии редактора.
-- Исправлена ошибка на экране управления профилями настроек.
+- Исправлена ошибка, из-за которой в некоторых шрифтах обрезались символы.
+- Теперь файлы открываются, даже если сохранённая позиция чтения выходит за пределы файла.
+- Исправлена ошибка при открытии пустых текстовых файлов.
 </ru-RU>
 <th>
-- เพิ่มบันทึกที่ยาวขึ้นในบุ๊กมาร์กได้แล้ว
-- การอ่านออกเสียงจะหยุดเมื่อไฟล์ที่กำลังอ่านถูกลบ
-- แก้ไขข้อผิดพลาดภายในที่เกิดขึ้นเมื่อเปิดตัวแก้ไข
-- แก้ไขปัญหาในหน้าจัดการโปรไฟล์การตั้งค่า
+- แก้ไขปัญหาตัวอักษรแสดงไม่ครบในบางแบบอักษร
+- แก้ไขปัญหาเปิดไฟล์ไม่ได้เมื่อตำแหน่งการอ่านที่บันทึกไว้เลยจุดสิ้นสุดของไฟล์
+- แก้ไขข้อผิดพลาดเมื่อเปิดไฟล์ข้อความเปล่า
 </th>
 <tr-TR>
-- Artık yer imlerine daha uzun notlar ekleyebilirsiniz.
-- Okunmakta olan dosya silinirse sesli okuma durur.
-- Düzenleyici açılırken oluşan dahili hata giderildi.
-- Ayar profillerini yönetme ekranındaki bir sorun giderildi.
+- Bazı yazı tiplerinde karakterlerin kesilmesi sorunu giderildi.
+- Kayıtlı okuma konumu dosyanın sonunu aştığında dosyanın açılmaması sorunu giderildi.
+- Boş metin dosyalarını açarken oluşan hata giderildi.
 </tr-TR>
 <uk>
-- Тепер до закладок можна додавати довші нотатки.
-- Читання вголос зупиняється в разі видалення файлу, який озвучується.
-- Виправлено внутрішню помилку під час відкриття редактора.
-- Виправлено помилку на екрані керування профілями налаштувань.
+- Виправлено помилку, через яку в деяких шрифтах обрізалися символи.
+- Тепер файли відкриваються, навіть якщо збережена позиція читання виходить за межі файлу.
+- Виправлено помилку під час відкриття порожніх текстових файлів.
 </uk>
 <vi>
-- Giờ đây bạn có thể thêm ghi chú dài hơn vào dấu trang.
-- Tính năng đọc thành tiếng sẽ dừng nếu tệp đang được đọc bị xóa.
-- Đã sửa lỗi nội bộ khi mở trình chỉnh sửa.
-- Đã sửa lỗi trên màn hình quản lý cấu hình cài đặt.
+- Đã sửa lỗi ký tự bị cắt ở một số phông chữ.
+- Đã sửa lỗi không mở được tệp khi vị trí đọc đã lưu vượt quá cuối tệp.
+- Đã sửa lỗi khi mở tệp văn bản trống.
 </vi>
 <fa>
-- اکنون می‌توانید یادداشت‌های طولانی‌تری به نشانک‌ها اضافه کنید.
-- اگر فایل در حال خواندن حذف شود، خواندن با صدای بلند متوقف می‌شود.
-- خطای داخلی هنگام باز کردن ویرایشگر برطرف شد.
-- مشکلی در صفحهٔ مدیریت پروفایل‌های تنظیمات برطرف شد.
+- مشکل بریده شدن نویسه‌ها در برخی قلم‌ها برطرف شد.
+- مشکلی که در صورت عبور موقعیت ذخیره‌شدهٔ مطالعه از انتهای فایل مانع باز شدن فایل می‌شد، برطرف شد.
+- خطای هنگام باز کردن فایل‌های متنی خالی برطرف شد.
 </fa>
 <fil>
-- Maaari ka nang magdagdag ng mas mahahabang tala sa mga bookmark.
-- Hihinto ang pagbasa nang malakas kapag binura ang file na binabasa.
-- Inayos ang internal na error sa pagbukas ng editor.
-- Inayos ang problema sa screen para sa pamamahala ng mga profile ng setting.
+- Inayos ang pagkaputol ng mga character sa ilang font.
+- Nabubuksan na ang file kahit lampas sa dulo nito ang naka-save na posisyon sa pagbabasa.
+- Inayos ang error sa pagbukas ng mga walang lamang text file.
 </fil>
 <mn-MN>
-- Одоо хавчуургад илүү урт тэмдэглэл нэмж болно.
-- Уншиж буй файлыг устгавал дуут уншлага зогсоно.
-- Засварлагчийг нээх үед гардаг дотоод алдааг заслаа.
-- Тохиргооны профайлуудыг удирдах дэлгэц дээрх алдааг заслаа.
+- Зарим фонтод үсэг тасарч харагддаг алдааг заслаа.
+- Хадгалсан унших байрлал файлын төгсгөлөөс хэтэрсэн үед файл нээгддэггүй алдааг заслаа.
+- Хоосон текст файл нээхэд гардаг алдааг заслаа.
 </mn-MN>
