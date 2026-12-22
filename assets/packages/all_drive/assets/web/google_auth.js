@@ -55,6 +55,7 @@
     const client = google.accounts.oauth2.initTokenClient({
       client_id: clientId,
       scope,
+      prompt: '',
       callback: (response) => {
         clearTimeout(retryTimer);
         if (response.error || !response.access_token) {
