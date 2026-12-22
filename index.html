@@ -13,6 +13,23 @@
     the `--base-href` argument provided to `flutter build`.
   -->
   <base href="/">
+  <script src="assets/packages/all_drive/assets/web/oauth_callback.js"></script>
+  <!-- Cross-origin isolation for the threaded AI TTS runtime. -->
+  <script>
+    window.coi = {
+      doReload: () => {
+        const workerUrl = new URL('coi-serviceworker.js', document.baseURI).href;
+        const reloadWhenControlled = () => {
+          if (navigator.serviceWorker.controller?.scriptURL !== workerUrl) return;
+          navigator.serviceWorker.removeEventListener('controllerchange', reloadWhenControlled);
+          window.location.reload();
+        };
+        navigator.serviceWorker.addEventListener('controllerchange', reloadWhenControlled);
+        reloadWhenControlled();
+      }
+    };
+  </script>
+  <script src="coi-serviceworker.js"></script>
   <script defer src="sql-wasm.js"></script>
 
   <meta charset="UTF-8">

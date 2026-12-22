@@ -1,0 +1,9 @@
+Sherpa ONNX WebAssembly runtime
+Sherpa ONNX 2.0.4, Copyright (c) Xiaomi Corporation, Apache License 2.0
+https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.4
+
+This build enables WebAssembly pthreads and initializes the ONNX Runtime
+global thread pool for Supertonic. ONNX Runtime 1.28.2 is distributed under
+the MIT License. Its third-party notices are included alongside this file.
+
+Built with Emscripten 4.0.23. See LICENSE-emscripten.txt.

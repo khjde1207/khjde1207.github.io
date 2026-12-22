@@ -1,135 +1,108 @@
 <ko-KR>
-- 일부 폰트에서 글자가 잘리는 문제를 수정했습니다.
-- 읽기 기록에 저장된 위치가 파일의 끝을 넘어가면 파일이 열리지 않는 문제를 수정했습니다.
-- 빈 텍스트 파일을 열 때 발생하던 오류를 수정했습니다.
+- TTS 엔진을 추가했습니다.
+- 내 서재에서 파일을 왼쪽이나 오른쪽으로 밀어 삭제할 수 있습니다.
 </ko-KR>
 <en-US>
-- Fixed an issue that cut off characters in some fonts.
-- Fixed an issue that prevented files from opening when the saved reading position was past the end of the file.
-- Fixed an error when opening empty text files.
+- Added a text-to-speech (TTS) engine.
+- You can now swipe left or right to delete files in My Library.
 </en-US>
 <ar>
-- أصلحنا مشكلة اقتطاع أجزاء من الأحرف في بعض الخطوط.
-- أصلحنا مشكلة كانت تمنع فتح الملف إذا تجاوز موضع القراءة المحفوظ نهاية الملف.
-- أصلحنا خطأ عند فتح ملفات نصية فارغة.
+- أضفنا محركًا لتحويل النص إلى كلام (TTS).
+- يمكنك الآن حذف الملفات في مكتبتي بالسحب إلى اليسار أو اليمين.
 </ar>
 <de-DE>
-- Bei einigen Schriftarten wurden Zeichen abgeschnitten. Das Problem wurde behoben.
-- Dateien lassen sich jetzt auch öffnen, wenn die gespeicherte Leseposition hinter dem Dateiende liegt.
-- Ein Fehler beim Öffnen leerer Textdateien wurde behoben.
+- Eine Text-to-Speech-Engine (TTS) wurde hinzugefügt.
+- In „Meine Bibliothek“ können Sie Dateien jetzt durch Wischen nach links oder rechts löschen.
 </de-DE>
 <es-ES>
-- Se corrigió un problema que recortaba los caracteres en algunas fuentes.
-- Ahora se pueden abrir archivos aunque la posición de lectura guardada supere el final del archivo.
-- Se corrigió un error al abrir archivos de texto vacíos.
+- Se añadió un motor de conversión de texto a voz (TTS).
+- Ahora puedes eliminar archivos en Mi biblioteca deslizando hacia la izquierda o la derecha.
 </es-ES>
 <fr-FR>
-- Correction d’un problème qui tronquait les caractères avec certaines polices.
-- Les fichiers s’ouvrent désormais même si la position de lecture enregistrée dépasse la fin du fichier.
-- Correction d’une erreur à l’ouverture de fichiers texte vides.
+- Ajout d’un moteur de synthèse vocale (TTS).
+- Vous pouvez désormais supprimer des fichiers dans Ma bibliothèque en balayant vers la gauche ou la droite.
 </fr-FR>
 <ja-JP>
-- 一部のフォントで文字が欠ける問題を修正しました。
-- 保存された読書位置がファイルの末尾を超えているとファイルを開けない問題を修正しました。
-- 空のテキストファイルを開くとエラーが発生する問題を修正しました。
+- 音声読み上げ（TTS）エンジンを追加しました。
+- マイライブラリで左右にスワイプしてファイルを削除できるようになりました。
 </ja-JP>
 <zh-CN>
-- 修复了使用部分字体时文字显示不全的问题。
-- 修复了保存的阅读位置超出文件末尾时无法打开文件的问题。
-- 修复了打开空文本文件时出现的错误。
+- 新增了文字转语音（TTS）引擎。
+- 现在可以在我的书库中向左或向右滑动来删除文件。
 </zh-CN>
 <zh-HK>
-- 修正了使用部分字體時文字顯示不完整的問題。
-- 修正了已儲存的閱讀位置超出檔案末端時無法開啟檔案的問題。
-- 修正了開啟空白文字檔案時出現的錯誤。
+- 新增了文字轉語音（TTS）引擎。
+- 現在可以在我的書庫中向左或向右滑動來刪除檔案。
 </zh-HK>
 <zh-TW>
-- 修正了使用部分字型時文字顯示不完整的問題。
-- 修正了已儲存的閱讀位置超出檔案結尾時無法開啟檔案的問題。
-- 修正了開啟空白文字檔時發生的錯誤。
+- 新增了文字轉語音（TTS）引擎。
+- 現在可以在我的書庫中向左或向右滑動來刪除檔案。
 </zh-TW>
 <hi-IN>
-- कुछ फ़ॉन्ट में अक्षर कटने की समस्या ठीक की गई।
-- पढ़ने की सहेजी गई स्थिति फ़ाइल के अंत से आगे होने पर फ़ाइल न खुलने की समस्या ठीक की गई।
-- खाली टेक्स्ट फ़ाइलें खोलते समय होने वाली त्रुटि ठीक की गई।
+- टेक्स्ट-टू-स्पीच (TTS) इंजन जोड़ा गया है।
+- अब मेरी लाइब्रेरी में बाएँ या दाएँ स्वाइप करके फ़ाइलें हटा सकते हैं।
 </hi-IN>
 <id>
-- Memperbaiki masalah karakter yang terpotong pada beberapa font.
-- File kini dapat dibuka meskipun posisi baca yang tersimpan melewati akhir file.
-- Memperbaiki kesalahan saat membuka file teks kosong.
+- Mesin text-to-speech (TTS) telah ditambahkan.
+- Kini Anda dapat menghapus file di Perpustakaan Saya dengan menggeser ke kiri atau kanan.
 </id>
 <it-IT>
-- Risolto un problema che troncava i caratteri con alcuni font.
-- Ora i file si aprono anche se la posizione di lettura salvata supera la fine del file.
-- Risolto un errore durante l’apertura di file di testo vuoti.
+- È stato aggiunto un motore di sintesi vocale (TTS).
+- Ora puoi eliminare i file nella Mia biblioteca scorrendo verso sinistra o destra.
 </it-IT>
 <ms-MY>
-- Masalah aksara terpotong pada sesetengah fon telah dibetulkan.
-- Fail kini boleh dibuka walaupun kedudukan bacaan yang disimpan melepasi penghujung fail.
-- Ralat semasa membuka fail teks kosong telah dibetulkan.
+- Enjin teks ke pertuturan (TTS) telah ditambah.
+- Kini anda boleh memadamkan fail dalam Pustaka Saya dengan meleret ke kiri atau kanan.
 </ms-MY>
 <nl-NL>
-- Een probleem waardoor tekens bij sommige lettertypen werden afgesneden, is verholpen.
-- Bestanden openen nu ook als de opgeslagen leespositie voorbij het einde van het bestand ligt.
-- Een fout bij het openen van lege tekstbestanden is verholpen.
+- Een tekst-naar-spraakengine (TTS) is toegevoegd.
+- Je kunt nu bestanden in Mijn bibliotheek verwijderen door naar links of rechts te vegen.
 </nl-NL>
 <no-NO>
-- Rettet en feil som førte til at tegn ble kuttet av i enkelte skrifttyper.
-- Filer kan nå åpnes selv om den lagrede leseposisjonen er forbi slutten av filen.
-- Rettet en feil ved åpning av tomme tekstfiler.
+- En motor for tekst-til-tale (TTS) er lagt til.
+- Du kan nå slette filer i Mitt bibliotek ved å sveipe mot venstre eller høyre.
 </no-NO>
 <pl-PL>
-- Naprawiono błąd powodujący przycinanie znaków w niektórych czcionkach.
-- Pliki można teraz otwierać, nawet jeśli zapisana pozycja czytania wykracza poza koniec pliku.
-- Naprawiono błąd występujący przy otwieraniu pustych plików tekstowych.
+- Dodano silnik syntezy mowy (TTS).
+- W Mojej bibliotece możesz teraz usuwać pliki, przesuwając je w lewo lub w prawo.
 </pl-PL>
 <pt-BR>
-- Corrigimos um problema que cortava caracteres em algumas fontes.
-- Agora é possível abrir arquivos mesmo quando a posição de leitura salva ultrapassa o fim do arquivo.
-- Corrigimos um erro ao abrir arquivos de texto vazios.
+- Adicionamos um mecanismo de conversão de texto em fala (TTS).
+- Agora você pode excluir arquivos na Minha biblioteca deslizando para a esquerda ou para a direita.
 </pt-BR>
 <ro>
-- Am remediat o problemă care ducea la afișarea parțială a caracterelor în unele fonturi.
-- Fișierele se deschid acum chiar dacă poziția de citire salvată depășește sfârșitul fișierului.
-- Am remediat o eroare la deschiderea fișierelor text goale.
+- Am adăugat un motor de sinteză vocală (TTS).
+- Acum poți șterge fișiere din Biblioteca mea glisând spre stânga sau spre dreapta.
 </ro>
 <ru-RU>
-- Исправлена ошибка, из-за которой в некоторых шрифтах обрезались символы.
-- Теперь файлы открываются, даже если сохранённая позиция чтения выходит за пределы файла.
-- Исправлена ошибка при открытии пустых текстовых файлов.
+- Добавлен движок синтеза речи (TTS).
+- Теперь в моей библиотеке можно удалять файлы, смахивая влево или вправо.
 </ru-RU>
 <th>
-- แก้ไขปัญหาตัวอักษรแสดงไม่ครบในบางแบบอักษร
-- แก้ไขปัญหาเปิดไฟล์ไม่ได้เมื่อตำแหน่งการอ่านที่บันทึกไว้เลยจุดสิ้นสุดของไฟล์
-- แก้ไขข้อผิดพลาดเมื่อเปิดไฟล์ข้อความเปล่า
+- เพิ่มเอนจินแปลงข้อความเป็นเสียง (TTS)
+- ตอนนี้คุณสามารถลบไฟล์ในคลังของฉันได้โดยปัดไปทางซ้ายหรือขวา
 </th>
 <tr-TR>
-- Bazı yazı tiplerinde karakterlerin kesilmesi sorunu giderildi.
-- Kayıtlı okuma konumu dosyanın sonunu aştığında dosyanın açılmaması sorunu giderildi.
-- Boş metin dosyalarını açarken oluşan hata giderildi.
+- Bir metin okuma (TTS) motoru eklendi.
+- Artık Kitaplığım’da sola veya sağa kaydırarak dosyaları silebilirsiniz.
 </tr-TR>
 <uk>
-- Виправлено помилку, через яку в деяких шрифтах обрізалися символи.
-- Тепер файли відкриваються, навіть якщо збережена позиція читання виходить за межі файлу.
-- Виправлено помилку під час відкриття порожніх текстових файлів.
+- Додано рушій синтезу мовлення (TTS).
+- Тепер у моїй бібліотеці можна видаляти файли, проводячи вліво або вправо.
 </uk>
 <vi>
-- Đã sửa lỗi ký tự bị cắt ở một số phông chữ.
-- Đã sửa lỗi không mở được tệp khi vị trí đọc đã lưu vượt quá cuối tệp.
-- Đã sửa lỗi khi mở tệp văn bản trống.
+- Đã thêm công cụ chuyển văn bản thành giọng nói (TTS).
+- Giờ đây bạn có thể xóa tệp trong Thư viện của tôi bằng cách vuốt sang trái hoặc phải.
 </vi>
 <fa>
-- مشکل بریده شدن نویسه‌ها در برخی قلم‌ها برطرف شد.
-- مشکلی که در صورت عبور موقعیت ذخیره‌شدهٔ مطالعه از انتهای فایل مانع باز شدن فایل می‌شد، برطرف شد.
-- خطای هنگام باز کردن فایل‌های متنی خالی برطرف شد.
+- یک موتور تبدیل متن به گفتار (TTS) اضافه شد.
+- اکنون می‌توانید با کشیدن به چپ یا راست، فایل‌ها را در کتابخانه من حذف کنید.
 </fa>
 <fil>
-- Inayos ang pagkaputol ng mga character sa ilang font.
-- Nabubuksan na ang file kahit lampas sa dulo nito ang naka-save na posisyon sa pagbabasa.
-- Inayos ang error sa pagbukas ng mga walang lamang text file.
+- Nagdagdag ng text-to-speech (TTS) engine.
+- Maaari mo nang burahin ang mga file sa Aking Library sa pamamagitan ng pag-swipe pakaliwa o pakanan.
 </fil>
 <mn-MN>
-- Зарим фонтод үсэг тасарч харагддаг алдааг заслаа.
-- Хадгалсан унших байрлал файлын төгсгөлөөс хэтэрсэн үед файл нээгддэггүй алдааг заслаа.
-- Хоосон текст файл нээхэд гардаг алдааг заслаа.
+- Текстийг яриа болгон унших (TTS) хөдөлгүүр нэмлээ.
+- Одоо Миний сан дахь файлуудыг зүүн эсвэл баруун тийш шударч устгаж болно.
 </mn-MN>
