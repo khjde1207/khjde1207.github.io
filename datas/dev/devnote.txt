@@ -1,108 +1,108 @@
 <ko-KR>
-- TTS 엔진을 추가했습니다.
-- 내 서재에서 파일을 왼쪽이나 오른쪽으로 밀어 삭제할 수 있습니다.
+- 내 서재, 외부 저장소, 드라이브의 성능을 개선했습니다.
+- 밀어서 삭제할 때 ‘다시 묻지 않기’ 옵션을 추가했습니다.
 </ko-KR>
 <en-US>
-- Added a text-to-speech (TTS) engine.
-- You can now swipe left or right to delete files in My Library.
+- Improved performance in My Library, external storage, and cloud drives.
+- Added a “Don’t ask again” option when deleting by swiping.
 </en-US>
 <ar>
-- أضفنا محركًا لتحويل النص إلى كلام (TTS).
-- يمكنك الآن حذف الملفات في مكتبتي بالسحب إلى اليسار أو اليمين.
+- حسّنا الأداء في مكتبتي ووحدات التخزين الخارجية ومحركات الأقراص السحابية.
+- أضفنا خيار «عدم السؤال مجددًا» عند الحذف بالسحب.
 </ar>
 <de-DE>
-- Eine Text-to-Speech-Engine (TTS) wurde hinzugefügt.
-- In „Meine Bibliothek“ können Sie Dateien jetzt durch Wischen nach links oder rechts löschen.
+- Die Leistung in „Meine Bibliothek“, im externen Speicher und bei Cloud-Laufwerken wurde verbessert.
+- Beim Löschen per Wischen gibt es jetzt die Option „Nicht erneut fragen“.
 </de-DE>
 <es-ES>
-- Se añadió un motor de conversión de texto a voz (TTS).
-- Ahora puedes eliminar archivos en Mi biblioteca deslizando hacia la izquierda o la derecha.
+- Se ha mejorado el rendimiento en Mi biblioteca, el almacenamiento externo y las unidades en la nube.
+- Se añadió la opción «No volver a preguntar» al eliminar deslizando.
 </es-ES>
 <fr-FR>
-- Ajout d’un moteur de synthèse vocale (TTS).
-- Vous pouvez désormais supprimer des fichiers dans Ma bibliothèque en balayant vers la gauche ou la droite.
+- Les performances de Ma bibliothèque, du stockage externe et des lecteurs cloud ont été améliorées.
+- Ajout de l’option « Ne plus demander » lors de la suppression par balayage.
 </fr-FR>
 <ja-JP>
-- 音声読み上げ（TTS）エンジンを追加しました。
-- マイライブラリで左右にスワイプしてファイルを削除できるようになりました。
+- ライブラリ、外部ストレージ、クラウドドライブの動作を改善しました。
+- スワイプで削除するときに「次回から確認しない」オプションを追加しました。
 </ja-JP>
 <zh-CN>
-- 新增了文字转语音（TTS）引擎。
-- 现在可以在我的书库中向左或向右滑动来删除文件。
+- 优化了我的书库、外部存储和云端硬盘的性能。
+- 在滑动删除时新增了“不再询问”选项。
 </zh-CN>
 <zh-HK>
-- 新增了文字轉語音（TTS）引擎。
-- 現在可以在我的書庫中向左或向右滑動來刪除檔案。
+- 改善了我的書庫、外部儲存空間和雲端硬碟的效能。
+- 滑動刪除時新增了「不再詢問」選項。
 </zh-HK>
 <zh-TW>
-- 新增了文字轉語音（TTS）引擎。
-- 現在可以在我的書庫中向左或向右滑動來刪除檔案。
+- 改善了我的書庫、外部儲存空間和雲端硬碟的效能。
+- 滑動刪除時新增了「不要再詢問」選項。
 </zh-TW>
 <hi-IN>
-- टेक्स्ट-टू-स्पीच (TTS) इंजन जोड़ा गया है।
-- अब मेरी लाइब्रेरी में बाएँ या दाएँ स्वाइप करके फ़ाइलें हटा सकते हैं।
+- मेरी लाइब्रेरी, बाहरी स्टोरेज और क्लाउड ड्राइव का प्रदर्शन बेहतर किया गया है।
+- स्वाइप करके हटाते समय ‘फिर से न पूछें’ विकल्प जोड़ा गया है।
 </hi-IN>
 <id>
-- Mesin text-to-speech (TTS) telah ditambahkan.
-- Kini Anda dapat menghapus file di Perpustakaan Saya dengan menggeser ke kiri atau kanan.
+- Kinerja di Perpustakaan Saya, penyimpanan eksternal, dan drive cloud ditingkatkan.
+- Opsi “Jangan tanya lagi” ditambahkan saat menghapus dengan menggeser.
 </id>
 <it-IT>
-- È stato aggiunto un motore di sintesi vocale (TTS).
-- Ora puoi eliminare i file nella Mia biblioteca scorrendo verso sinistra o destra.
+- Sono state migliorate le prestazioni di Mia biblioteca, dell’archiviazione esterna e delle unità cloud.
+- Aggiunta l’opzione «Non chiedere più» quando si elimina con uno scorrimento.
 </it-IT>
 <ms-MY>
-- Enjin teks ke pertuturan (TTS) telah ditambah.
-- Kini anda boleh memadamkan fail dalam Pustaka Saya dengan meleret ke kiri atau kanan.
+- Prestasi dalam Pustaka Saya, storan luaran dan pemacu awan telah dipertingkatkan.
+- Pilihan “Jangan tanya lagi” ditambah apabila memadam dengan meleret.
 </ms-MY>
 <nl-NL>
-- Een tekst-naar-spraakengine (TTS) is toegevoegd.
-- Je kunt nu bestanden in Mijn bibliotheek verwijderen door naar links of rechts te vegen.
+- De prestaties van Mijn bibliotheek, externe opslag en clouddrives zijn verbeterd.
+- Bij verwijderen door te vegen is de optie ‘Niet opnieuw vragen’ toegevoegd.
 </nl-NL>
 <no-NO>
-- En motor for tekst-til-tale (TTS) er lagt til.
-- Du kan nå slette filer i Mitt bibliotek ved å sveipe mot venstre eller høyre.
+- Ytelsen i Mitt bibliotek, ekstern lagring og skydisker er forbedret.
+- Lagt til valget «Ikke spør igjen» når du sletter ved å sveipe.
 </no-NO>
 <pl-PL>
-- Dodano silnik syntezy mowy (TTS).
-- W Mojej bibliotece możesz teraz usuwać pliki, przesuwając je w lewo lub w prawo.
+- Poprawiono wydajność biblioteki, pamięci zewnętrznej i dysków w chmurze.
+- Dodano opcję „Nie pytaj ponownie” podczas usuwania przez przesunięcie.
 </pl-PL>
 <pt-BR>
-- Adicionamos um mecanismo de conversão de texto em fala (TTS).
-- Agora você pode excluir arquivos na Minha biblioteca deslizando para a esquerda ou para a direita.
+- Melhoramos o desempenho da Minha biblioteca, do armazenamento externo e das unidades na nuvem.
+- Adicionamos a opção “Não perguntar novamente” ao excluir deslizando.
 </pt-BR>
 <ro>
-- Am adăugat un motor de sinteză vocală (TTS).
-- Acum poți șterge fișiere din Biblioteca mea glisând spre stânga sau spre dreapta.
+- Am îmbunătățit performanța Bibliotecii mele, a stocării externe și a unităților din cloud.
+- Am adăugat opțiunea „Nu mai întreba” la ștergerea prin glisare.
 </ro>
 <ru-RU>
-- Добавлен движок синтеза речи (TTS).
-- Теперь в моей библиотеке можно удалять файлы, смахивая влево или вправо.
+- Улучшена работа библиотеки, внешнего хранилища и облачных дисков.
+- При удалении смахиванием добавлена опция «Больше не спрашивать».
 </ru-RU>
 <th>
-- เพิ่มเอนจินแปลงข้อความเป็นเสียง (TTS)
-- ตอนนี้คุณสามารถลบไฟล์ในคลังของฉันได้โดยปัดไปทางซ้ายหรือขวา
+- ปรับปรุงประสิทธิภาพของคลังของฉัน พื้นที่จัดเก็บภายนอก และไดรฟ์บนคลาวด์
+- เพิ่มตัวเลือก “ไม่ต้องถามอีก” เมื่อลบด้วยการปัด
 </th>
 <tr-TR>
-- Bir metin okuma (TTS) motoru eklendi.
-- Artık Kitaplığım’da sola veya sağa kaydırarak dosyaları silebilirsiniz.
+- Kitaplığım, harici depolama ve bulut sürücülerinin performansı iyileştirildi.
+- Kaydırarak silerken “Bir daha sorma” seçeneği eklendi.
 </tr-TR>
 <uk>
-- Додано рушій синтезу мовлення (TTS).
-- Тепер у моїй бібліотеці можна видаляти файли, проводячи вліво або вправо.
+- Покращено роботу бібліотеки, зовнішнього сховища та хмарних дисків.
+- Під час видалення свайпом додано опцію «Більше не запитувати».
 </uk>
 <vi>
-- Đã thêm công cụ chuyển văn bản thành giọng nói (TTS).
-- Giờ đây bạn có thể xóa tệp trong Thư viện của tôi bằng cách vuốt sang trái hoặc phải.
+- Đã cải thiện hiệu suất của Thư viện của tôi, bộ nhớ ngoài và ổ đĩa đám mây.
+- Đã thêm tùy chọn “Không hỏi lại” khi vuốt để xóa.
 </vi>
 <fa>
-- یک موتور تبدیل متن به گفتار (TTS) اضافه شد.
-- اکنون می‌توانید با کشیدن به چپ یا راست، فایل‌ها را در کتابخانه من حذف کنید.
+- عملکرد کتابخانه من، فضای ذخیره‌سازی خارجی و درایوهای ابری بهبود یافت.
+- گزینه «دیگر نپرس» هنگام حذف با کشیدن اضافه شد.
 </fa>
 <fil>
-- Nagdagdag ng text-to-speech (TTS) engine.
-- Maaari mo nang burahin ang mga file sa Aking Library sa pamamagitan ng pag-swipe pakaliwa o pakanan.
+- Pinahusay ang pagganap ng Aking Library, panlabas na storage, at mga cloud drive.
+- Idinagdag ang opsyong “Huwag nang itanong muli” kapag nagde-delete sa pamamagitan ng pag-swipe.
 </fil>
 <mn-MN>
-- Текстийг яриа болгон унших (TTS) хөдөлгүүр нэмлээ.
-- Одоо Миний сан дахь файлуудыг зүүн эсвэл баруун тийш шударч устгаж болно.
+- Миний сан, гадаад хадгалалт болон үүлэн дискийн ажиллагааг сайжрууллаа.
+- Шударч устгах үед «Дахин бүү асуу» сонголтыг нэмлээ.
 </mn-MN>

@@ -1,4 +1,6 @@
 {
+  "밀어서 삭제 시 묻기": "Pytaj przed usunięciem przez przesunięcie",
+  "다시 묻지 않기": "Nie pytaj ponownie",
   "모델 삭제": "Usuń model",
   "기기 가속": "Przyspieszanie urządzenia",
   "CPU 동시 처리 수": "Wątki CPU",

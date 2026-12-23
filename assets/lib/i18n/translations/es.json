@@ -1,4 +1,6 @@
 {
+  "밀어서 삭제 시 묻기": "Preguntar antes de eliminar al deslizar",
+  "다시 묻지 않기": "No volver a preguntar",
   "모델 삭제": "Eliminar modelo",
   "기기 가속": "Aceleración del dispositivo",
   "CPU 동시 처리 수": "Hilos de CPU",
