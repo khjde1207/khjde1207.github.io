@@ -1,108 +1,162 @@
 <ko-KR>
-- 내 서재, 외부 저장소, 드라이브의 성능을 개선했습니다.
-- 밀어서 삭제할 때 ‘다시 묻지 않기’ 옵션을 추가했습니다.
+- ‘글자·아이콘 크기’를 변경해도 일부 아이콘 크기가 바뀌지 않던 문제를 수정했습니다.
+- 툴바 항목을 더 쉽게 누를 수 있도록 터치 영역을 넓혔습니다.
+- 일부 페이지 넘김 방식에서 화면을 탭해도 반응이 없던 문제를 수정했습니다.
+- 탭을 닫은 뒤에도 TTS가 해당 탭의 내용을 계속 읽던 문제를 수정했습니다.
 </ko-KR>
 <en-US>
-- Improved performance in My Library, external storage, and cloud drives.
-- Added a “Don’t ask again” option when deleting by swiping.
+- Fixed an issue where some icons stayed the same size after you changed “Text and icon size”.
+- Enlarged the touch target for each toolbar item.
+- Fixed an issue where taps stopped working with certain page-turning settings.
+- Fixed an issue where text-to-speech kept reading from a closed tab.
 </en-US>
 <ar>
-- حسّنا الأداء في مكتبتي ووحدات التخزين الخارجية ومحركات الأقراص السحابية.
-- أضفنا خيار «عدم السؤال مجددًا» عند الحذف بالسحب.
+- أصلحنا مشكلة بقاء بعض الأيقونات بحجمها السابق بعد تغيير حجم النص والأيقونات.
+- وسّعنا مساحة اللمس لكل عنصر في شريط الأدوات.
+- أصلحنا مشكلة عدم استجابة الشاشة للنقر مع بعض طرق تقليب الصفحات.
+- أصلحنا مشكلة استمرار القراءة الصوتية لمحتوى علامة التبويب بعد إغلاقها.
 </ar>
 <de-DE>
-- Die Leistung in „Meine Bibliothek“, im externen Speicher und bei Cloud-Laufwerken wurde verbessert.
-- Beim Löschen per Wischen gibt es jetzt die Option „Nicht erneut fragen“.
+- Einige Symbole behielten beim Ändern der Text- und Symbolgröße ihre bisherige Größe. Das wurde behoben.
+- Die Schaltflächen der Symbolleiste lassen sich dank größerer Berührungsflächen leichter antippen.
+- Bei bestimmten Einstellungen zum Umblättern reagiert der Bildschirm jetzt wieder auf Tippen.
+- Die Sprachausgabe liest den Inhalt eines Tabs nach dem Schließen nicht mehr vor.
 </de-DE>
 <es-ES>
-- Se ha mejorado el rendimiento en Mi biblioteca, el almacenamiento externo y las unidades en la nube.
-- Se añadió la opción «No volver a preguntar» al eliminar deslizando.
+- Corregimos un error que impedía que algunos iconos cambiaran de tamaño al ajustar el tamaño del texto y los iconos.
+- Ampliamos el área táctil de cada elemento de la barra de herramientas.
+- Corregimos un error que impedía que la pantalla respondiera a los toques con ciertos métodos de cambio de página.
+- La lectura en voz alta ya no continúa en una pestaña después de cerrarla.
 </es-ES>
 <fr-FR>
-- Les performances de Ma bibliothèque, du stockage externe et des lecteurs cloud ont été améliorées.
-- Ajout de l’option « Ne plus demander » lors de la suppression par balayage.
+- Certaines icônes conservaient leur taille après un réglage de la taille du texte et des icônes. Ce problème est résolu.
+- Nous avons agrandi la zone tactile de chaque élément de la barre d’outils.
+- L’écran réagit de nouveau aux pressions avec les modes de changement de page concernés.
+- La synthèse vocale ne continue plus à lire le contenu d’un onglet après sa fermeture.
 </fr-FR>
 <ja-JP>
-- ライブラリ、外部ストレージ、クラウドドライブの動作を改善しました。
-- スワイプで削除するときに「次回から確認しない」オプションを追加しました。
+- 文字とアイコンのサイズを変更しても、一部のアイコンの大きさが変わらない問題を修正しました。
+- ツールバーの各項目を押しやすいように、タップできる範囲を広げました。
+- ページのめくり方によっては、画面をタップしても反応しない問題を修正しました。
+- タブを閉じても、そのタブの内容が読み上げられ続ける問題を修正しました。
 </ja-JP>
 <zh-CN>
-- 优化了我的书库、外部存储和云端硬盘的性能。
-- 在滑动删除时新增了“不再询问”选项。
+- 修复了调整文字和图标大小后部分图标大小不变的问题。
+- 扩大了工具栏各项的可点击区域，方便点按。
+- 修复了在某些翻页方式下点击屏幕无响应的问题。
+- 修复了关闭标签页后仍会继续朗读该页内容的问题。
 </zh-CN>
 <zh-HK>
-- 改善了我的書庫、外部儲存空間和雲端硬碟的效能。
-- 滑動刪除時新增了「不再詢問」選項。
+- 修正了調整文字及圖示大小後，部分圖示大小不變的問題。
+- 擴大了工具列各項目的觸控範圍，方便點按。
+- 修正了使用某些翻頁方式時，點按螢幕沒有反應的問題。
+- 修正了關閉分頁後仍會繼續朗讀該分頁內容的問題。
 </zh-HK>
 <zh-TW>
-- 改善了我的書庫、外部儲存空間和雲端硬碟的效能。
-- 滑動刪除時新增了「不要再詢問」選項。
+- 修正了調整文字與圖示大小後，部分圖示大小未變更的問題。
+- 擴大工具列各項目的觸控範圍，讓點選更容易。
+- 修正了使用某些翻頁方式時，輕觸螢幕沒有反應的問題。
+- 修正了關閉分頁後仍會繼續朗讀該分頁內容的問題。
 </zh-TW>
 <hi-IN>
-- मेरी लाइब्रेरी, बाहरी स्टोरेज और क्लाउड ड्राइव का प्रदर्शन बेहतर किया गया है।
-- स्वाइप करके हटाते समय ‘फिर से न पूछें’ विकल्प जोड़ा गया है।
+- टेक्स्ट और आइकन का आकार बदलने पर कुछ आइकन का आकार नहीं बदलता था। यह समस्या ठीक कर दी गई है।
+- टूलबार के हर आइटम पर टैप करने का क्षेत्र बढ़ाया गया है।
+- पेज पलटने के कुछ तरीकों में स्क्रीन पर टैप करने से कोई प्रतिक्रिया नहीं मिलती थी। यह समस्या ठीक कर दी गई है।
+- अब टैब बंद करने के बाद भी टेक्स्ट-टू-स्पीच उस टैब की सामग्री पढ़ना जारी नहीं रखता।
 </hi-IN>
 <id>
-- Kinerja di Perpustakaan Saya, penyimpanan eksternal, dan drive cloud ditingkatkan.
-- Opsi “Jangan tanya lagi” ditambahkan saat menghapus dengan menggeser.
+- Memperbaiki masalah yang membuat ukuran beberapa ikon tetap sama saat ukuran teks dan ikon diubah.
+- Memperluas area sentuh setiap item di bilah alat.
+- Memperbaiki masalah layar yang tidak merespons ketukan saat menggunakan metode tertentu untuk membalik halaman.
+- Memperbaiki masalah TTS yang terus membacakan isi tab setelah tab ditutup.
 </id>
 <it-IT>
-- Sono state migliorate le prestazioni di Mia biblioteca, dell’archiviazione esterna e delle unità cloud.
-- Aggiunta l’opzione «Non chiedere più» quando si elimina con uno scorrimento.
+- Ora, quando si modificano le dimensioni del testo e delle icone, tutte le icone si ridimensionano correttamente.
+- Abbiamo ampliato l’area di tocco di ogni elemento della barra degli strumenti.
+- Lo schermo torna a rispondere ai tocchi anche con le modalità di cambio pagina che causavano il problema.
+- La sintesi vocale non continua più a leggere il contenuto di una scheda dopo la chiusura.
 </it-IT>
 <ms-MY>
-- Prestasi dalam Pustaka Saya, storan luaran dan pemacu awan telah dipertingkatkan.
-- Pilihan “Jangan tanya lagi” ditambah apabila memadam dengan meleret.
+- Membetulkan masalah saiz sesetengah ikon yang kekal sama apabila saiz teks dan ikon diubah.
+- Meluaskan kawasan sentuhan setiap item pada bar alat.
+- Membetulkan masalah skrin yang tidak bertindak balas terhadap ketikan apabila menggunakan kaedah tertentu untuk menyelak halaman.
+- Membetulkan masalah TTS yang terus membacakan kandungan tab selepas tab ditutup.
 </ms-MY>
 <nl-NL>
-- De prestaties van Mijn bibliotheek, externe opslag en clouddrives zijn verbeterd.
-- Bij verwijderen door te vegen is de optie ‘Niet opnieuw vragen’ toegevoegd.
+- Sommige pictogrammen bleven even groot na het aanpassen van de tekst- en pictogramgrootte. Dit is opgelost.
+- Elk onderdeel van de werkbalk heeft een groter aanraakgebied gekregen.
+- Bij bepaalde instellingen voor het omslaan van pagina’s reageert het scherm weer op tikken.
+- De voorleesfunctie leest de inhoud van een gesloten tabblad niet meer voor.
 </nl-NL>
 <no-NO>
-- Ytelsen i Mitt bibliotek, ekstern lagring og skydisker er forbedret.
-- Lagt til valget «Ikke spør igjen» når du sletter ved å sveipe.
+- Rettet en feil som gjorde at enkelte ikoner beholdt størrelsen når du endret tekst- og ikonstørrelsen.
+- Utvidet trykkflaten for hvert element på verktøylinjen.
+- Rettet en feil som gjorde at skjermen ikke reagerte på trykk ved bruk av enkelte metoder for sidevending.
+- Rettet en feil som gjorde at opplesingen fortsatte fra en fane etter at den ble lukket.
 </no-NO>
 <pl-PL>
-- Poprawiono wydajność biblioteki, pamięci zewnętrznej i dysków w chmurze.
-- Dodano opcję „Nie pytaj ponownie” podczas usuwania przez przesunięcie.
+- Naprawiono błąd, przez który niektóre ikony zachowywały poprzedni rozmiar po zmianie rozmiaru tekstu i ikon.
+- Powiększono obszar dotykowy każdego elementu paska narzędzi.
+- Naprawiono błąd, przez który ekran nie reagował na stuknięcia przy niektórych sposobach zmiany stron.
+- Po zamknięciu karty syntezator mowy nie czyta już dalej jej treści.
 </pl-PL>
 <pt-BR>
-- Melhoramos o desempenho da Minha biblioteca, do armazenamento externo e das unidades na nuvem.
-- Adicionamos a opção “Não perguntar novamente” ao excluir deslizando.
+- Corrigimos um erro que impedia alguns ícones de mudar de tamanho ao ajustar o tamanho do texto e dos ícones.
+- Ampliamos a área de toque de cada item da barra de ferramentas.
+- Corrigimos um erro que fazia a tela parar de responder a toques com certos modos de virar a página.
+- A leitura em voz alta não continua mais após o fechamento da aba que estava sendo lida.
 </pt-BR>
 <ro>
-- Am îmbunătățit performanța Bibliotecii mele, a stocării externe și a unităților din cloud.
-- Am adăugat opțiunea „Nu mai întreba” la ștergerea prin glisare.
+- Am remediat o eroare din cauza căreia unele pictograme își păstrau dimensiunea după ajustarea dimensiunii textului și a pictogramelor.
+- Am mărit zona tactilă a fiecărui element din bara de instrumente.
+- Am remediat o eroare care făcea ca ecranul să nu răspundă la atingeri în anumite moduri de întoarcere a paginilor.
+- Sinteza vocală nu mai continuă să citească dintr-o filă după închiderea acesteia.
 </ro>
 <ru-RU>
-- Улучшена работа библиотеки, внешнего хранилища и облачных дисков.
-- При удалении смахиванием добавлена опция «Больше не спрашивать».
+- Исправлена ошибка, из-за которой при изменении размера текста и значков некоторые значки оставались прежнего размера.
+- Увеличена область нажатия для каждого элемента панели инструментов.
+- Исправлена ошибка, из-за которой при некоторых способах перелистывания страниц экран не реагировал на касания.
+- Синтезатор речи больше не продолжает читать содержимое вкладки после её закрытия.
 </ru-RU>
 <th>
-- ปรับปรุงประสิทธิภาพของคลังของฉัน พื้นที่จัดเก็บภายนอก และไดรฟ์บนคลาวด์
-- เพิ่มตัวเลือก “ไม่ต้องถามอีก” เมื่อลบด้วยการปัด
+- แก้ไขปัญหาไอคอนบางรายการยังคงมีขนาดเท่าเดิมหลังปรับขนาดข้อความและไอคอน
+- ขยายพื้นที่สัมผัสของแต่ละรายการบนแถบเครื่องมือให้แตะได้ง่ายขึ้น
+- แก้ไขปัญหาหน้าจอไม่ตอบสนองต่อการแตะเมื่อใช้วิธีพลิกหน้าบางแบบ
+- แก้ไขปัญหาที่ระบบอ่านออกเสียงยังคงอ่านเนื้อหาในแท็บหลังจากปิดแท็บแล้ว
 </th>
 <tr-TR>
-- Kitaplığım, harici depolama ve bulut sürücülerinin performansı iyileştirildi.
-- Kaydırarak silerken “Bir daha sorma” seçeneği eklendi.
+- Metin ve simge boyutu değiştirildiğinde bazı simgelerin aynı boyutta kalmasına neden olan hata düzeltildi.
+- Araç çubuğundaki her öğenin dokunma alanı genişletildi.
+- Bazı sayfa çevirme yöntemlerinde ekranın dokunuşlara yanıt vermemesine neden olan hata düzeltildi.
+- Bir sekme kapatıldıktan sonra metin okuma özelliğinin o sekmenin içeriğini okumaya devam etmesi sorunu giderildi.
 </tr-TR>
 <uk>
-- Покращено роботу бібліотеки, зовнішнього сховища та хмарних дисків.
-- Під час видалення свайпом додано опцію «Більше не запитувати».
+- Виправлено помилку, через яку деякі піктограми зберігали попередній розмір після зміни розміру тексту й піктограм.
+- Збільшено область натискання кожного елемента панелі інструментів.
+- Виправлено помилку, через яку екран не реагував на дотики за деяких способів гортання сторінок.
+- Синтезатор мовлення більше не читає вміст вкладки після її закриття.
 </uk>
 <vi>
-- Đã cải thiện hiệu suất của Thư viện của tôi, bộ nhớ ngoài và ổ đĩa đám mây.
-- Đã thêm tùy chọn “Không hỏi lại” khi vuốt để xóa.
+- Đã khắc phục lỗi một số biểu tượng vẫn giữ nguyên kích thước khi thay đổi kích thước văn bản và biểu tượng.
+- Đã mở rộng vùng chạm của từng mục trên thanh công cụ.
+- Đã khắc phục lỗi màn hình không phản hồi khi chạm nếu dùng một số cách lật trang.
+- Đã khắc phục lỗi tính năng đọc thành tiếng tiếp tục đọc nội dung của thẻ sau khi đóng thẻ.
 </vi>
 <fa>
-- عملکرد کتابخانه من، فضای ذخیره‌سازی خارجی و درایوهای ابری بهبود یافت.
-- گزینه «دیگر نپرس» هنگام حذف با کشیدن اضافه شد.
+- مشکل ثابت ماندن اندازهٔ برخی نمادها پس از تغییر اندازهٔ متن و نمادها برطرف شد.
+- محدودهٔ لمس هر مورد در نوار ابزار بزرگ‌تر شد.
+- مشکل پاسخ ندادن صفحه به ضربه‌ها در برخی روش‌های ورق زدن برطرف شد.
+- مشکل ادامه یافتن خواندن محتوای برگه پس از بستن آن در قابلیت تبدیل متن به گفتار برطرف شد.
 </fa>
 <fil>
-- Pinahusay ang pagganap ng Aking Library, panlabas na storage, at mga cloud drive.
-- Idinagdag ang opsyong “Huwag nang itanong muli” kapag nagde-delete sa pamamagitan ng pag-swipe.
+- Inayos ang isyu kung saan hindi nagbabago ang laki ng ilang icon kapag binago ang laki ng teksto at mga icon.
+- Pinalawak ang bahaging puwedeng i-tap sa bawat item sa toolbar.
+- Inayos ang isyu kung saan hindi tumutugon ang screen sa mga tap kapag gumagamit ng ilang paraan ng paglipat ng pahina.
+- Inayos ang isyu kung saan patuloy na binabasa ng TTS ang nilalaman ng tab kahit naisara na ito.
 </fil>
 <mn-MN>
-- Миний сан, гадаад хадгалалт болон үүлэн дискийн ажиллагааг сайжрууллаа.
-- Шударч устгах үед «Дахин бүү асуу» сонголтыг нэмлээ.
+- Текст болон дүрсний хэмжээг өөрчлөхөд зарим дүрсний хэмжээ өөрчлөгддөггүй байсныг заслаа.
+- Хэрэгслийн мөрийн зүйл бүрийн товших талбайг томрууллаа.
+- Хуудас эргүүлэх зарим горимд дэлгэц дээр товшиход хариу үйлдэл үзүүлэхгүй байсныг заслаа.
+- Табыг хаасны дараа ч TTS тухайн табын агуулгыг үргэлжлүүлэн уншдаг байсныг заслаа.
 </mn-MN>
