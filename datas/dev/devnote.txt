@@ -1,162 +1,162 @@
 <ko-KR>
-- ‘글자·아이콘 크기’를 변경해도 일부 아이콘 크기가 바뀌지 않던 문제를 수정했습니다.
-- 툴바 항목을 더 쉽게 누를 수 있도록 터치 영역을 넓혔습니다.
-- 일부 페이지 넘김 방식에서 화면을 탭해도 반응이 없던 문제를 수정했습니다.
-- 탭을 닫은 뒤에도 TTS가 해당 탭의 내용을 계속 읽던 문제를 수정했습니다.
+- TTS 재생 준비 작업을 병렬로 처리해 읽기가 더 빨리 시작됩니다.
+- 띄어쓰기 없는 긴 글이 한 줄에 맞춰 강제로 축소되던 문제를 수정했습니다.
+- 히스토리에 없는 파일에도 메모와 태그를 추가할 수 있습니다.
+- 툴바에 화면 밝기와 음량을 조절하는 단축키를 추가할 수 있습니다.
 </ko-KR>
 <en-US>
-- Fixed an issue where some icons stayed the same size after you changed “Text and icon size”.
-- Enlarged the touch target for each toolbar item.
-- Fixed an issue where taps stopped working with certain page-turning settings.
-- Fixed an issue where text-to-speech kept reading from a closed tab.
+- Text-to-speech starts faster by running setup tasks in parallel.
+- Fixed an issue that shrank long stretches of text without spaces to fit on one line.
+- You can now add notes and tags to files even if they’re not in your history.
+- You can now add shortcuts for screen brightness and volume to the toolbar.
 </en-US>
 <ar>
-- أصلحنا مشكلة بقاء بعض الأيقونات بحجمها السابق بعد تغيير حجم النص والأيقونات.
-- وسّعنا مساحة اللمس لكل عنصر في شريط الأدوات.
-- أصلحنا مشكلة عدم استجابة الشاشة للنقر مع بعض طرق تقليب الصفحات.
-- أصلحنا مشكلة استمرار القراءة الصوتية لمحتوى علامة التبويب بعد إغلاقها.
+- تبدأ القراءة الصوتية بسرعة أكبر بفضل تنفيذ مهام الإعداد بالتوازي.
+- أصلحنا مشكلة كانت تؤدي إلى تصغير النصوص الطويلة التي لا تحتوي على مسافات لتتسع في سطر واحد.
+- يمكنك الآن إضافة ملاحظات وعلامات إلى الملفات حتى لو لم تكن في السجل.
+- يمكنك الآن إضافة اختصارات لضبط سطوع الشاشة ومستوى الصوت إلى شريط الأدوات.
 </ar>
 <de-DE>
-- Einige Symbole behielten beim Ändern der Text- und Symbolgröße ihre bisherige Größe. Das wurde behoben.
-- Die Schaltflächen der Symbolleiste lassen sich dank größerer Berührungsflächen leichter antippen.
-- Bei bestimmten Einstellungen zum Umblättern reagiert der Bildschirm jetzt wieder auf Tippen.
-- Die Sprachausgabe liest den Inhalt eines Tabs nach dem Schließen nicht mehr vor.
+- Die Sprachausgabe startet schneller, da die Vorbereitungsschritte parallel ablaufen.
+- Lange Texte ohne Leerzeichen werden nicht mehr verkleinert, um in eine Zeile zu passen.
+- Sie können jetzt auch Dateien, die nicht im Verlauf stehen, mit Notizen und Schlagwörtern versehen.
+- Sie können der Symbolleiste nun Steuerelemente für Bildschirmhelligkeit und Lautstärke hinzufügen.
 </de-DE>
 <es-ES>
-- Corregimos un error que impedía que algunos iconos cambiaran de tamaño al ajustar el tamaño del texto y los iconos.
-- Ampliamos el área táctil de cada elemento de la barra de herramientas.
-- Corregimos un error que impedía que la pantalla respondiera a los toques con ciertos métodos de cambio de página.
-- La lectura en voz alta ya no continúa en una pestaña después de cerrarla.
+- La lectura en voz alta empieza antes porque las tareas de preparación se ejecutan en paralelo.
+- Corregimos un error que reducía el tamaño de los textos largos sin espacios para que cupieran en una sola línea.
+- Ahora puedes añadir notas y etiquetas a archivos que no estén en el historial.
+- Puedes añadir a la barra de herramientas accesos directos para ajustar el brillo de la pantalla y el volumen.
 </es-ES>
 <fr-FR>
-- Certaines icônes conservaient leur taille après un réglage de la taille du texte et des icônes. Ce problème est résolu.
-- Nous avons agrandi la zone tactile de chaque élément de la barre d’outils.
-- L’écran réagit de nouveau aux pressions avec les modes de changement de page concernés.
-- La synthèse vocale ne continue plus à lire le contenu d’un onglet après sa fermeture.
+- La synthèse vocale démarre plus vite grâce à l’exécution en parallèle des tâches de préparation.
+- Les longs textes sans espaces ne sont plus réduits pour tenir sur une seule ligne.
+- Vous pouvez désormais ajouter des notes et des balises aux fichiers absents de l’historique.
+- Vous pouvez ajouter à la barre d’outils des raccourcis pour régler la luminosité de l’écran et le volume.
 </fr-FR>
 <ja-JP>
-- 文字とアイコンのサイズを変更しても、一部のアイコンの大きさが変わらない問題を修正しました。
-- ツールバーの各項目を押しやすいように、タップできる範囲を広げました。
-- ページのめくり方によっては、画面をタップしても反応しない問題を修正しました。
-- タブを閉じても、そのタブの内容が読み上げられ続ける問題を修正しました。
+- 読み上げの準備処理を並行して行うことで、読み上げの開始が早くなりました。
+- 空白のない長い文章が1行に収まるように縮小されてしまう問題を修正しました。
+- 履歴にないファイルにもメモやタグを追加できるようになりました。
+- 画面の明るさと音量を調整するショートカットをツールバーに追加できるようになりました。
 </ja-JP>
 <zh-CN>
-- 修复了调整文字和图标大小后部分图标大小不变的问题。
-- 扩大了工具栏各项的可点击区域，方便点按。
-- 修复了在某些翻页方式下点击屏幕无响应的问题。
-- 修复了关闭标签页后仍会继续朗读该页内容的问题。
+- 朗读前的准备工作改为并行处理，朗读启动更快。
+- 修复了不含空格的长文本被强行缩小以挤在一行内显示的问题。
+- 现在也可以为不在历史记录中的文件添加备注和标签。
+- 现在可以在工具栏中添加调节屏幕亮度和音量的快捷按钮。
 </zh-CN>
 <zh-HK>
-- 修正了調整文字及圖示大小後，部分圖示大小不變的問題。
-- 擴大了工具列各項目的觸控範圍，方便點按。
-- 修正了使用某些翻頁方式時，點按螢幕沒有反應的問題。
-- 修正了關閉分頁後仍會繼續朗讀該分頁內容的問題。
+- 朗讀前的準備工作改為同步進行，朗讀啟動更快。
+- 修正了沒有空格的長段文字被強行縮小以顯示在同一行的問題。
+- 現在亦可為不在歷史記錄中的檔案加入備註和標籤。
+- 現在可在工具列加入調校螢幕亮度和音量的快捷鍵。
 </zh-HK>
 <zh-TW>
-- 修正了調整文字與圖示大小後，部分圖示大小未變更的問題。
-- 擴大工具列各項目的觸控範圍，讓點選更容易。
-- 修正了使用某些翻頁方式時，輕觸螢幕沒有反應的問題。
-- 修正了關閉分頁後仍會繼續朗讀該分頁內容的問題。
+- 改為並行處理朗讀前的準備工作，讓朗讀更快開始。
+- 修正了沒有空格的長段文字被強制縮小以塞進單行的問題。
+- 現在也能為不在歷史紀錄中的檔案新增備註和標籤。
+- 現在可在工具列新增調整螢幕亮度和音量的快捷鍵。
 </zh-TW>
 <hi-IN>
-- टेक्स्ट और आइकन का आकार बदलने पर कुछ आइकन का आकार नहीं बदलता था। यह समस्या ठीक कर दी गई है।
-- टूलबार के हर आइटम पर टैप करने का क्षेत्र बढ़ाया गया है।
-- पेज पलटने के कुछ तरीकों में स्क्रीन पर टैप करने से कोई प्रतिक्रिया नहीं मिलती थी। यह समस्या ठीक कर दी गई है।
-- अब टैब बंद करने के बाद भी टेक्स्ट-टू-स्पीच उस टैब की सामग्री पढ़ना जारी नहीं रखता।
+- तैयारी के काम एक साथ होने से अब टेक्स्ट पढ़कर सुनाना जल्दी शुरू होता है।
+- लंबे टेक्स्ट में स्पेस न होने पर उसे एक ही लाइन में फ़िट करने के लिए छोटा कर दिया जाता था। यह समस्या ठीक कर दी गई है।
+- अब आप उन फ़ाइलों में भी नोट और टैग जोड़ सकते हैं जो इतिहास में नहीं हैं।
+- अब आप स्क्रीन की चमक और आवाज़ का स्तर बदलने के लिए टूलबार में शॉर्टकट जोड़ सकते हैं।
 </hi-IN>
 <id>
-- Memperbaiki masalah yang membuat ukuran beberapa ikon tetap sama saat ukuran teks dan ikon diubah.
-- Memperluas area sentuh setiap item di bilah alat.
-- Memperbaiki masalah layar yang tidak merespons ketukan saat menggunakan metode tertentu untuk membalik halaman.
-- Memperbaiki masalah TTS yang terus membacakan isi tab setelah tab ditutup.
+- Pembacaan teks dimulai lebih cepat karena proses persiapan berjalan secara paralel.
+- Teks panjang tanpa spasi tidak lagi diperkecil agar muat dalam satu baris.
+- Kini Anda bisa menambahkan catatan dan tag ke file yang tidak ada di riwayat.
+- Anda bisa menambahkan pintasan ke bilah alat untuk mengatur kecerahan layar dan volume.
 </id>
 <it-IT>
-- Ora, quando si modificano le dimensioni del testo e delle icone, tutte le icone si ridimensionano correttamente.
-- Abbiamo ampliato l’area di tocco di ogni elemento della barra degli strumenti.
-- Lo schermo torna a rispondere ai tocchi anche con le modalità di cambio pagina che causavano il problema.
-- La sintesi vocale non continua più a leggere il contenuto di una scheda dopo la chiusura.
+- La lettura ad alta voce inizia prima grazie all’esecuzione in parallelo delle attività di preparazione.
+- I testi lunghi senza spazi non vengono più rimpiccioliti per stare su una sola riga.
+- Ora puoi aggiungere note e tag anche ai file che non sono nella cronologia.
+- Puoi aggiungere alla barra degli strumenti scorciatoie per regolare la luminosità dello schermo e il volume.
 </it-IT>
 <ms-MY>
-- Membetulkan masalah saiz sesetengah ikon yang kekal sama apabila saiz teks dan ikon diubah.
-- Meluaskan kawasan sentuhan setiap item pada bar alat.
-- Membetulkan masalah skrin yang tidak bertindak balas terhadap ketikan apabila menggunakan kaedah tertentu untuk menyelak halaman.
-- Membetulkan masalah TTS yang terus membacakan kandungan tab selepas tab ditutup.
+- Bacaan teks bermula lebih cepat kerana tugas persediaan dijalankan serentak.
+- Teks panjang tanpa ruang tidak lagi dikecilkan supaya muat dalam satu baris.
+- Kini anda boleh menambah nota dan tag pada fail yang tiada dalam sejarah bacaan.
+- Anda boleh menambah pintasan pada bar alat untuk melaraskan kecerahan skrin dan kelantangan.
 </ms-MY>
 <nl-NL>
-- Sommige pictogrammen bleven even groot na het aanpassen van de tekst- en pictogramgrootte. Dit is opgelost.
-- Elk onderdeel van de werkbalk heeft een groter aanraakgebied gekregen.
-- Bij bepaalde instellingen voor het omslaan van pagina’s reageert het scherm weer op tikken.
-- De voorleesfunctie leest de inhoud van een gesloten tabblad niet meer voor.
+- Het voorlezen begint sneller doordat de voorbereidingstaken tegelijk worden uitgevoerd.
+- Lange stukken tekst zonder spaties worden niet meer verkleind om op één regel te passen.
+- Je kunt nu ook notities en labels toevoegen aan bestanden die niet in je geschiedenis staan.
+- Je kunt snelkoppelingen aan de werkbalk toevoegen om de schermhelderheid en het volume aan te passen.
 </nl-NL>
 <no-NO>
-- Rettet en feil som gjorde at enkelte ikoner beholdt størrelsen når du endret tekst- og ikonstørrelsen.
-- Utvidet trykkflaten for hvert element på verktøylinjen.
-- Rettet en feil som gjorde at skjermen ikke reagerte på trykk ved bruk av enkelte metoder for sidevending.
-- Rettet en feil som gjorde at opplesingen fortsatte fra en fane etter at den ble lukket.
+- Høytlesingen starter raskere fordi forberedelsene skjer parallelt.
+- Lang tekst uten mellomrom blir ikke lenger krympet for å få plass på én linje.
+- Du kan nå legge til notater og tagger også i filer som ikke er i historikken.
+- Du kan legge til snarveier på verktøylinjen for å justere lysstyrken på skjermen og volumet.
 </no-NO>
 <pl-PL>
-- Naprawiono błąd, przez który niektóre ikony zachowywały poprzedni rozmiar po zmianie rozmiaru tekstu i ikon.
-- Powiększono obszar dotykowy każdego elementu paska narzędzi.
-- Naprawiono błąd, przez który ekran nie reagował na stuknięcia przy niektórych sposobach zmiany stron.
-- Po zamknięciu karty syntezator mowy nie czyta już dalej jej treści.
+- Odczytywanie tekstu zaczyna się szybciej, ponieważ przygotowania przebiegają równolegle.
+- Długie fragmenty tekstu bez spacji nie są już zmniejszane, by zmieściły się w jednym wierszu.
+- Możesz teraz dodawać notatki i tagi także do plików spoza historii.
+- Na pasku narzędzi możesz dodać skróty do regulacji jasności ekranu i głośności.
 </pl-PL>
 <pt-BR>
-- Corrigimos um erro que impedia alguns ícones de mudar de tamanho ao ajustar o tamanho do texto e dos ícones.
-- Ampliamos a área de toque de cada item da barra de ferramentas.
-- Corrigimos um erro que fazia a tela parar de responder a toques com certos modos de virar a página.
-- A leitura em voz alta não continua mais após o fechamento da aba que estava sendo lida.
+- A leitura em voz alta começa mais rápido porque as tarefas de preparação são executadas em paralelo.
+- Corrigimos um erro que reduzia o tamanho de textos longos sem espaços para que coubessem em uma única linha.
+- Agora você pode adicionar notas e etiquetas a arquivos que não estão no histórico.
+- Você pode adicionar atalhos à barra de ferramentas para ajustar o brilho da tela e o volume.
 </pt-BR>
 <ro>
-- Am remediat o eroare din cauza căreia unele pictograme își păstrau dimensiunea după ajustarea dimensiunii textului și a pictogramelor.
-- Am mărit zona tactilă a fiecărui element din bara de instrumente.
-- Am remediat o eroare care făcea ca ecranul să nu răspundă la atingeri în anumite moduri de întoarcere a paginilor.
-- Sinteza vocală nu mai continuă să citească dintr-o filă după închiderea acesteia.
+- Citirea cu voce tare începe mai repede deoarece pregătirile se fac în paralel.
+- Textele lungi fără spații nu mai sunt micșorate pentru a încăpea pe un singur rând.
+- Acum poți adăuga note și etichete și la fișierele care nu apar în istoric.
+- Poți adăuga în bara de instrumente comenzi rapide pentru a regla luminozitatea ecranului și volumul.
 </ro>
 <ru-RU>
-- Исправлена ошибка, из-за которой при изменении размера текста и значков некоторые значки оставались прежнего размера.
-- Увеличена область нажатия для каждого элемента панели инструментов.
-- Исправлена ошибка, из-за которой при некоторых способах перелистывания страниц экран не реагировал на касания.
-- Синтезатор речи больше не продолжает читать содержимое вкладки после её закрытия.
+- Чтение вслух начинается быстрее благодаря параллельной подготовке к воспроизведению.
+- Длинный текст без пробелов больше не уменьшается до размера одной строки.
+- Теперь можно добавлять заметки и теги даже к файлам, которых нет в истории.
+- На панель инструментов можно добавить кнопки для регулировки яркости экрана и громкости.
 </ru-RU>
 <th>
-- แก้ไขปัญหาไอคอนบางรายการยังคงมีขนาดเท่าเดิมหลังปรับขนาดข้อความและไอคอน
-- ขยายพื้นที่สัมผัสของแต่ละรายการบนแถบเครื่องมือให้แตะได้ง่ายขึ้น
-- แก้ไขปัญหาหน้าจอไม่ตอบสนองต่อการแตะเมื่อใช้วิธีพลิกหน้าบางแบบ
-- แก้ไขปัญหาที่ระบบอ่านออกเสียงยังคงอ่านเนื้อหาในแท็บหลังจากปิดแท็บแล้ว
+- การอ่านออกเสียงเริ่มเร็วขึ้นเพราะระบบเตรียมงานหลายอย่างพร้อมกัน
+- แก้ไขปัญหาที่ข้อความยาวซึ่งไม่มีช่องว่างถูกย่อให้พอดีกับบรรทัดเดียว
+- เพิ่มบันทึกและแท็กให้ไฟล์ที่ไม่ได้อยู่ในประวัติได้แล้ว
+- เพิ่มทางลัดสำหรับปรับความสว่างหน้าจอและระดับเสียงลงในแถบเครื่องมือได้แล้ว
 </th>
 <tr-TR>
-- Metin ve simge boyutu değiştirildiğinde bazı simgelerin aynı boyutta kalmasına neden olan hata düzeltildi.
-- Araç çubuğundaki her öğenin dokunma alanı genişletildi.
-- Bazı sayfa çevirme yöntemlerinde ekranın dokunuşlara yanıt vermemesine neden olan hata düzeltildi.
-- Bir sekme kapatıldıktan sonra metin okuma özelliğinin o sekmenin içeriğini okumaya devam etmesi sorunu giderildi.
+- Hazırlık işlemleri paralel yürütüldüğü için sesli okuma daha hızlı başlıyor.
+- Boşluk içermeyen uzun metinlerin tek satıra sığacak şekilde küçültülmesi sorunu giderildi.
+- Artık geçmişte yer almayan dosyalara da not ve etiket ekleyebilirsiniz.
+- Araç çubuğuna ekran parlaklığını ve ses düzeyini ayarlamak için kısayollar ekleyebilirsiniz.
 </tr-TR>
 <uk>
-- Виправлено помилку, через яку деякі піктограми зберігали попередній розмір після зміни розміру тексту й піктограм.
-- Збільшено область натискання кожного елемента панелі інструментів.
-- Виправлено помилку, через яку екран не реагував на дотики за деяких способів гортання сторінок.
-- Синтезатор мовлення більше не читає вміст вкладки після її закриття.
+- Читання вголос починається швидше, оскільки підготовчі завдання виконуються паралельно.
+- Довгий текст без пробілів більше не зменшується, щоб уміститися в один рядок.
+- Тепер можна додавати нотатки й теги навіть до файлів, яких немає в історії.
+- На панель інструментів можна додати кнопки для регулювання яскравості екрана й гучності.
 </uk>
 <vi>
-- Đã khắc phục lỗi một số biểu tượng vẫn giữ nguyên kích thước khi thay đổi kích thước văn bản và biểu tượng.
-- Đã mở rộng vùng chạm của từng mục trên thanh công cụ.
-- Đã khắc phục lỗi màn hình không phản hồi khi chạm nếu dùng một số cách lật trang.
-- Đã khắc phục lỗi tính năng đọc thành tiếng tiếp tục đọc nội dung của thẻ sau khi đóng thẻ.
+- Tính năng đọc văn bản thành tiếng khởi động nhanh hơn nhờ xử lý song song các bước chuẩn bị.
+- Đã sửa lỗi thu nhỏ đoạn văn bản dài không có khoảng trắng để vừa một dòng.
+- Giờ đây, bạn có thể thêm ghi chú và thẻ cho cả những tệp không có trong lịch sử.
+- Bạn có thể thêm lối tắt vào thanh công cụ để điều chỉnh độ sáng màn hình và âm lượng.
 </vi>
 <fa>
-- مشکل ثابت ماندن اندازهٔ برخی نمادها پس از تغییر اندازهٔ متن و نمادها برطرف شد.
-- محدودهٔ لمس هر مورد در نوار ابزار بزرگ‌تر شد.
-- مشکل پاسخ ندادن صفحه به ضربه‌ها در برخی روش‌های ورق زدن برطرف شد.
-- مشکل ادامه یافتن خواندن محتوای برگه پس از بستن آن در قابلیت تبدیل متن به گفتار برطرف شد.
+- با اجرای هم‌زمان کارهای آماده‌سازی، خواندن متن با صدای بلند سریع‌تر شروع می‌شود.
+- مشکل کوچک شدن متن‌های طولانی بدون فاصله برای جا شدن در یک خط برطرف شد.
+- اکنون می‌توانید به فایل‌هایی که در تاریخچه نیستند هم یادداشت و برچسب اضافه کنید.
+- می‌توانید میان‌برهای تنظیم روشنایی صفحه و بلندی صدا را به نوار ابزار اضافه کنید.
 </fa>
 <fil>
-- Inayos ang isyu kung saan hindi nagbabago ang laki ng ilang icon kapag binago ang laki ng teksto at mga icon.
-- Pinalawak ang bahaging puwedeng i-tap sa bawat item sa toolbar.
-- Inayos ang isyu kung saan hindi tumutugon ang screen sa mga tap kapag gumagamit ng ilang paraan ng paglipat ng pahina.
-- Inayos ang isyu kung saan patuloy na binabasa ng TTS ang nilalaman ng tab kahit naisara na ito.
+- Mas mabilis nang magsimula ang pagbasa nang malakas dahil sabay-sabay na ginagawa ang mga paghahanda.
+- Inayos ang pagliit ng mahabang tekstong walang espasyo para magkasya sa iisang linya.
+- Maaari ka nang magdagdag ng mga tala at tag kahit sa mga file na wala sa iyong history.
+- Maaari kang magdagdag ng mga shortcut sa toolbar para ayusin ang liwanag ng screen at lakas ng tunog.
 </fil>
 <mn-MN>
-- Текст болон дүрсний хэмжээг өөрчлөхөд зарим дүрсний хэмжээ өөрчлөгддөггүй байсныг заслаа.
-- Хэрэгслийн мөрийн зүйл бүрийн товших талбайг томрууллаа.
-- Хуудас эргүүлэх зарим горимд дэлгэц дээр товшиход хариу үйлдэл үзүүлэхгүй байсныг заслаа.
-- Табыг хаасны дараа ч TTS тухайн табын агуулгыг үргэлжлүүлэн уншдаг байсныг заслаа.
+- Бэлтгэл ажлуудыг зэрэг гүйцэтгэдэг болсноор текстийг дуугаар унших үйлдэл илүү хурдан эхэлдэг боллоо.
+- Зайгүй урт текстийг нэг мөрөнд багтаахын тулд жижигрүүлдэг алдааг заслаа.
+- Түүхэнд байхгүй файлд ч тэмдэглэл болон шошго нэмэх боломжтой боллоо.
+- Дэлгэцийн гэрэлтүүлэг болон дууны түвшнийг тохируулах товчлолуудыг хэрэгслийн мөрөнд нэмж болно.
 </mn-MN>
