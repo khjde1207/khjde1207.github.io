@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>간단한 모의투자 | 개인정보처리방침</title>
+<style>
+:root{--bg:#f5f8f7;--paper:white;--ink:#162d30;--sub:#456263;--accent:#00695f;--line:#d6e4e1}
+@media(prefers-color-scheme:dark){:root{--bg:#101c20;--paper:#16282c;--ink:#edf5f3;--sub:#bbcdca;--accent:#6bdfc8;--line:#365154}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.8 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:48rem;margin:0 auto;background:var(--paper);padding:clamp(1.25rem,5vw,3.5rem);border-top:5px solid var(--accent)}
+h1,h2{line-height:1.4;margin:.45em 0}h1{font-size:clamp(1.8rem,5vw,2.4rem)}h2{font-size:1.24rem}
+section,footer{border-top:1px solid var(--line);margin-top:1.7rem;padding-top:1rem}
+header strong,a{color:var(--accent)}a{text-underline-offset:.2em}small,footer{color:var(--sub);font-size:.93rem}
+ul{padding-left:1.2em}li+li{margin-top:.55em}p,ul{margin:.7em 0}
+</style>
+</head>
+<body>
+<main>
+<header>
+<strong>간단한 모의투자 · Android / iOS</strong>
+<h1>개인정보처리방침</h1>
+<small>시행일 <time datetime="2026-12-30">2026년 12월 30일</time> · 자유해결사 (개발자 홍현준)</small>
+<p>간단한 모의투자는 과거 시세와 가상 자금으로 연습하는 앱입니다. 이용을 위해 실명, 전화번호, 증권 계좌나 은행 계좌를 입력할 필요가 없습니다. 앱에서 표시하는 금액은 실제 금융자산이 아닙니다.</p>
+<p>일반 투자 기록은 기기에 저장됩니다. <strong>랭킹에 참여하면 닉네임과 랭킹 금액이 다른 이용자에게 공개됩니다.</strong> 닉네임이나 기기 이름에는 실명과 연락처를 넣지 마세요.</p>
+<nav aria-label="바로가기"><a href="#ranking">랭킹</a> · <a href="#transfer">기기 이전</a> · <a href="#ads">광고</a> · <a href="#rights">삭제 요청 및 문의</a></nav>
+</header>
+<section>
+<h2>1. 기기에 저장하는 정보와 시세 조회</h2>
+<p>투자 이어하기와 설정 유지를 위해 기기에 종목, 주문·체결 내역, 보유 자금, 차트 설정과 시세 캐시 등을 저장합니다. 앱 데이터를 삭제하면 기기에만 저장된 기록은 복구할 수 없습니다. 앱을 삭제해도 서버에 있는 랭킹 정보가 즉시 삭제되지는 않습니다.</p>
+<p>시세를 불러올 때 공공데이터포털과 코인 거래소(코인원·빗썸·업비트 등)에 종목, 조회 기간 등 요청 조건을 보냅니다. 해당 서비스는 통신 과정에서 IP 주소 등 접속 정보를 처리할 수 있습니다.</p>
+</section>
+<section id="ranking">
+<h2>2. 랭킹과 계정</h2>
+<p>랭킹과 계정 복원 서비스를 위해 Cloudflare의 서버와 데이터 저장소를 사용합니다. 설치한 버전과 사용하는 기능에 따라 처리 항목이 다릅니다.</p>
+<ul>
+<li><strong>기존 버전(V1)</strong>은 순위 표시와 계정 관리를 위해 닉네임, 주식 랭킹 금액, 마지막 접속 시각을 저장합니다.</li>
+<li><strong>새 버전(V2)</strong>은 계정 생성·인증, 중복 방지와 순위 계산을 위해 계정 ID, 자동 생성하거나 직접 정한 닉네임, 인증 토큰의 해시값, 주식·코인별 랭킹 금액과 갱신 버전, 마지막 접속 시각을 저장합니다. 해시값은 원문 대신 일치 여부를 확인하는 값입니다.</li>
+<li>기존 계정을 이전할 때는 기존 닉네임, 랭킹 현금과 남은 매입 원금 등을 전송해 금액을 계산하고 기존 계정과 연결합니다. 일반 투자 전체 거래 내역은 랭킹에 공개하지 않습니다.</li>
+</ul>
+<p>순위표에 표시되는 정보는 닉네임, 시장별 랭킹 금액과 순위입니다. V2에서는 계정 조회나 로그인 상태의 순위 조회 시에도 접속 시각을 갱신합니다.</p>
+</section>
+<section id="transfer">
+<h2>3. 기기 이전과 복구 코드 (V2)</h2>
+<p>이 기능을 선택하면 닉네임과 랭킹 자금을 이어 쓰고 일반 보유 자금을 복원할 수 있습니다. 쿠폰, 설정, 개별 투자 기록은 이전 대상에 포함되지 않습니다.</p>
+<ul>
+<li>기기 이전 시 이전 요청 ID, 이전 코드와 인증 토큰의 해시값, 확인 번호, 새 기기의 표시 이름, 만료 시각과 일반 자금 정보를 처리합니다. 기존 기기에서 요청 기기 이름과 확인 번호를 대조할 수 있습니다.</li>
+<li>복구 코드를 발급하면 코드의 해시값과 발급 시점의 일반 보유 자금을 저장합니다. 재발급하거나 복구에 사용하면 이전 코드는 무효가 됩니다.</li>
+<li>무단 요청을 방지하기 위해 접속 IP 주소에서 만든 해시값, 시도 횟수와 제한 시각을 기록합니다. 중복 요청을 확인하기 위해 요청별 임의 값과 만료 시각도 처리합니다.</li>
+</ul>
+</section>
+<section id="ads">
+<h2>4. 광고와 이용 분석</h2>
+<p>배너와 보상형 광고 등을 제공하기 위해 Google AdMob을 사용합니다. 버전과 광고 설정에 따라 Meta, AppLovin, Pangle, Liftoff Monetize 등의 광고 네트워크가 참여할 수 있습니다. 기존 버전은 Firebase Analytics로 앱 실행 등 이용 현황도 분석합니다.</p>
+<p>광고 및 분석 서비스는 광고 제공·맞춤설정, 노출 빈도 관리, 성과 측정, 오류 진단과 부정 사용 방지를 위해 IP 주소와 이를 바탕으로 추정한 대략적인 위치, 광고 ID 등 기기 식별자, 기기·운영체제 정보, 앱과 광고 상호작용, 진단 정보를 수집하거나 공유할 수 있습니다. 실제 처리 항목은 서비스, 기기와 동의 설정에 따라 다릅니다.</p>
+<ul>
+<li><strong>Android</strong>에서는 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 메뉴 이름은 기기에 따라 다릅니다.</li>
+<li><strong>iOS</strong>에서는 다른 회사의 앱·웹사이트에 걸친 추적과 광고 식별자(IDFA) 사용에 필요한 권한을 요청합니다. 설정 → 개인정보 보호 및 보안 → 추적에서 허용 여부를 변경할 수 있습니다. 허용하지 않아도 모의투자를 이용할 수 있습니다.</li>
+</ul>
+<p>광고 추적을 제한해도 광고가 표시될 수 있습니다. 외부 서비스의 정보 처리 및 보관 기준은 각 제공자의 정책에서 확인할 수 있습니다.</p>
+<p><a href="https://policies.google.com/technologies/ads?hl=ko">Google 광고</a> · <a href="https://firebase.google.com/support/privacy?hl=ko">Firebase</a> · <a href="https://www.facebook.com/privacy/policy/">Meta</a> · <a href="https://www.applovin.com/privacy/">AppLovin</a> · <a href="https://www.pangleglobal.com/privacy">Pangle</a> · <a href="https://liftoff.io/privacy-policy/">Liftoff</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></p>
+</section>
+<section>
+<h2>5. 보관 기간과 삭제</h2>
+<ul>
+<li>매주 월요일 오전 9시(한국 시간) 정리 시점에 마지막 접속 후 V1은 8일, V2는 14일을 초과한 미접속 계정을 삭제합니다. 두 버전의 기록은 각각 관리합니다.</li>
+<li>V2의 백업 자금과 복구 정보는 새 정보로 교체되거나 계정이 삭제될 때까지 보관할 수 있습니다. 이전 요청은 5분간 유효합니다. 승인·취소하면 확인 번호와 기기 이름 등을 지우며, 승인 결과 확인용 이전 ID는 남을 수 있습니다. 만료만 된 요청 정보는 새 요청으로 덮어쓰거나 계정을 삭제할 때까지 남을 수 있습니다.</li>
+<li>이전 요청의 시도 횟수 제한은 5분 단위로 적용됩니다. 제한 기록은 계정과 별도로 관리하며, 제한 시간이 지나면 다음 시도 때 횟수를 초기화합니다. IP 해시값은 제한 종료 시 자동으로 삭제되지 않습니다. 만료된 중복 요청 확인용 임의 값은 후속 요청 처리 중 정리합니다.</li>
+</ul>
+<p>서버의 계정 삭제 시 해당 계정 기록을 데이터 저장소에서 제거합니다. 계정 인증 정보와 복구 코드 등은 순위표에 공개하지 않습니다.</p>
+</section>
+<section id="rights">
+<h2>6. 열람·정정·삭제 및 문의</h2>
+<p>개인정보 열람, 정정, 삭제, 처리 정지, 동의 철회 또는 랭킹 계정 삭제를 요청하려면 아래 연락처로 문의해 주세요. 계정 삭제 요청에는 앱 이름, 랭킹 닉네임과 요청 내용을 적어 주세요. 계정 소유 여부 확인을 위해 필요한 정보를 추가로 요청할 수 있습니다.</p>
+<p><strong>인증 토큰, 복구 코드, 이전 코드나 확인 번호는 이메일로 보내지 마세요.</strong></p>
+<p>개인정보 보호 담당자 홍현준 (자유해결사)<br><a href="mailto:khjde1207@gmail.com">khjde1207@gmail.com</a></p>
+</section>
+<footer>이 방침을 변경할 때는 이 페이지에 변경 내용과 시행일을 안내합니다.<br>2026년 12월 30일 · 간단한 모의투자 전용 방침 게시</footer>
+</main>
+</body>
+</html>
